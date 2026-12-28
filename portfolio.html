@@ -185,6 +185,20 @@
             object-position: left top;
         }
         .caption { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
+        .caption code { word-break: break-all; }
+
+        /* ---------- CC6: the card that opens the dashboard page ---------- */
+        .open-card {
+            display: block;
+            padding: 2.5rem;
+            border: 2px solid var(--ink);
+            border-radius: 1rem;
+            background: rgba(255, 255, 255, 0.55);
+            text-decoration: none;
+        }
+        .open-card:hover { background: rgba(29, 52, 69, 0.08); }
+        .open-title { display: block; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+        .open-text { display: block; margin-top: 0.5rem; color: var(--ink-soft); }
 
         /* ---------- CC4, step 8: replication and improved version ---------- */
         /* Side by side when there is room (about 30rem each), stacked when there is not */
@@ -254,7 +268,7 @@
             <a class="jump" href="#step-5">CC3</a>
             <a class="jump" href="#step-7">CC4</a>
             <a class="jump" href="#step-9">CC5</a>
-            <a class="jump" href="DevolutionDashboard.html">CC6</a>
+            <a class="jump" href="#step-CC6">CC6</a>
             <a class="ext" href="index.html">Home</a>
             <a class="ext" href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
             <a class="ext" href="https://www.github.com/ALatrofa">GitHub</a>
@@ -276,14 +290,14 @@
             <div class="left">
 
                 <!-- MENU. Each link jumps to the first text block of that group.
-                     NEW GROUP? Add a link, e.g. <a href="#step-9" data-group="CC5">CC5</a> -->
+                     NEW GROUP? Add a link, e.g. <a href="#step-cc7" data-group="CC7">CC7</a> -->
                 <nav class="menu" aria-label="Chapters">
                     <a href="#step-1" data-group="CC1">CC1</a>
                     <a href="#step-3" data-group="CC2">CC2</a>
                     <a href="#step-5" data-group="CC3">CC3</a>
                     <a href="#step-7" data-group="CC4">CC4</a>
                     <a href="#step-9" data-group="CC5">CC5</a>
-                    <a href="DevolutionDashboard.html">CC6</a>
+                    <a href="#step-CC6" data-group="CC6">CC6</a>
                     <span class="menu-count" id="menu-count" aria-live="polite"></span>
                 </nav>
 
@@ -325,25 +339,17 @@
                     </p>
                 </section>
 
+                <!-- CC3: a policy topic (max 25 words) and a comment on each chart (max 25 words each) -->
                 <section class="step" id="step-5" data-chart="Location5" data-group="CC3">
                     <p class="step-label">CC3</p>
-                    <h3>Italy–EU Comparison of Young People's Pay</h3>
-                    <p>
-                        This graph compares the mean hourly earnings of young people (under 30s) in Italy vs in the other 27 EU countries.
-                        The pay has also been adjusted for prices (PPS), and comes from the Eurostat Structure of earnings survey. In 2006 young
-                        Italians used to earn above EU average until 2014, as wages did not grow with the same intensity as they did in most of the EU.
-                        The survey covers young employees of all education levels.
-                    </p>
+                    <h3>Young People's Pay: Italy vs the EU</h3>
+                    <p><strong>Policy debate:</strong> Should Italy do more to raise young people's pay and keep graduates from emigrating?</p>
+                    <p>Young Italians earned more per hour than the EU average in 2006, but less by 2022: the gap opened after 2014.</p>
                 </section>
 
                 <section class="step" id="step-6" data-chart="Location6" data-group="CC3">
                     <h3>Italian Graduates Emigration</h3>
-                    <p>
-                        The graph shows the percentage of Italian citizens, between the ages of 25 and 34, that emigrate abroad.
-                        The amount increase from 2013 to 2025, with a peak in 2023 (source: ISTAT).
-                        It can be argued that the low wages offered to young graduates in Italy are a push factor for emigration,
-                        especially in light of better opportunities elsewhere in Europe.
-                    </p>
+                    <p>Graduates rose from 30.5% of Italians aged 25-34 who emigrate in 2013 to about 46% in 2025, peaking at 50.9% in 2023.</p>
                 </section>
 
                 <!-- CC4, step 7: the original picture -->
@@ -358,25 +364,31 @@
                     </p>
                 </section>
 
-                <!-- CC4, step 8: your two graphs -->
+                <!-- CC4, step 8: your two graphs (explanation: max 25 words) -->
                 <section class="step" id="step-8" data-chart="Location8" data-group="CC4">
                     <h3>Replication and New Version</h3>
-                    <p>These two are graphs made by me:</p>
-                    <ul>
-                        <li>The graph above replicates the original.</li>
-                        <li>The graph below shows the same data and keeps the overall style, with minor improvements that I believe to be useful: I used the realistic
-                            world map, and I added the option to use arrows to visualize migration flows from one country to another (multiple as well).
-                        </li>
-                    </ul>
+                    <p>The first map replicates the original. The second uses an equal-area projection, softer colours and clickable arrows showing migration between countries.</p>
                 </section>
+
+                <!-- CC5: API -->
                 <section class="step" id="step-9" data-chart="Location9" data-group="CC5">
-    <p class="step-label">CC5</p>
-    <h3>Accessing data: a live API</h3>
-    <p>
-        This chart shows the temperature of Longyearbyen (Svalbard) live from the Open-Meteo API.
-        Svalbard is one of the fastest-warming places on Earth, as the increase in average yearly temperatures show.
-    </p>
-</section>
+                    <p class="step-label">CC5</p>
+                    <h3>Accessing data: a live API</h3>
+                    <p>
+                        This chart shows the temperature of Longyearbyen (Svalbard) live from the Open-Meteo API.
+                        Svalbard is one of the fastest-warming places on Earth, as the increase in average yearly temperatures shows.
+                    </p>
+                </section>
+
+                <!-- CC6: the dashboard is its own page -->
+                <section class="step" id="step-CC6" data-chart="LocationCC6" data-group="CC6">
+                    <p class="step-label">CC6</p>
+                    <h3>UK Devolution Dashboard</h3>
+                    <p>
+                        Six charts compare unemployment in Scotland, Wales, Northern Ireland and three English regions with the UK since 1992.
+                        It has its own page: <a href="devolution_dashboard.html">open the dashboard</a>.
+                    </p>
+                </section>
 
             </div>
 
@@ -392,7 +404,7 @@
                 <!-- Step 7: the original picture -->
                 <figure class="stage-fig" id="Location7">
                     <a href="CC4/migrant-stock-total.png" target="_blank" rel="noopener">
-    <img src="CC4/migrant-stock-total.png"
+                        <img src="CC4/migrant-stock-total.png"
                              alt="Our World in Data chart of the total number of international immigrants in 2024: people living in a country they were not born in">
                     </a>
                     <p class="caption">Original: Our World in Data. Data: United Nations Department of Economic and Social Affairs (2024), with minor processing by Our World in Data. Licensed under CC BY. Click the image to open it in full size.</p>
@@ -401,22 +413,31 @@
                 <!-- Step 8: your replication and your improved version -->
                 <div class="stage-fig duo" id="Location8">
                     <div class="panel">
-                        <!-- Your replication. Either a picture made in Python:
-                             <a href="replication.png" target="_blank" rel="noopener"><img src="replication.png" alt="..."></a>
-                             or an Altair chart saved as json (then add it to the "charts" list in the script). -->
                         <div id="Location8a"><p class="placeholder">My replication will go here.</p></div>
                         <p class="caption">My replication of the map. Data: United Nations Department of Economic and Social Affairs, International Migrant Stock 2024. Hover over a country for its number.</p>
                     </div>
                     <div class="panel">
                         <div id="Location8b"><p class="placeholder">My improved version will go here.</p></div>
-                        <p class="caption">My improved version: click two or more countries to see how many people born in one live in the other (people living abroad, not yearly moves). Drag to move, zoom with the slider or Ctrl/⌘ + scroll, double-click to reset. Data: United Nations Department of Economic and Social Affairs, International Migrant Stock 2024.</p>
+                        <p class="caption">My improved version: click two or more countries to see arrows. Drag to move, Ctrl/⌘ + scroll to zoom, double-click to reset. Data: United Nations Department of Economic and Social Affairs, International Migrant Stock 2024.</p>
                     </div>
                 </div>
+
+                <!-- Step 9: the API chart and its functional description -->
                 <figure class="stage-fig" id="Location9">
-    <div id="Location9a"></div>
-    <p class="caption"><strong>URL:</strong> <code>https://archive-api.open-meteo.com/v1/archive?latitude=78.22&amp;longitude=15.65&amp;start_date=1950-01-01&amp;end_date=2025-12-31&amp;daily=temperature_2m_mean&amp;timezone=auto</code></p>
-    <p class="caption">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>.</p>
-</figure>
+                    <div id="Location9a"></div>
+                    <p class="caption"><strong>Base URL:</strong> <code>https://archive-api.open-meteo.com/v1/archive</code></p>
+                    <p class="caption"><strong>Elements needed to call the data:</strong> <code>latitude</code> and <code>longitude</code> (here 78.22 and 15.65, Longyearbyen), <code>start_date</code> and <code>end_date</code> (YYYY-MM-DD), <code>daily</code> (the variable, here <code>temperature_2m_mean</code>) and <code>timezone</code> (required with daily variables). No API key is needed.</p>
+                    <p class="caption"><strong>Data returned:</strong> JSON: metadata plus a <code>daily</code> object with two parallel lists (<code>time</code> and <code>temperature_2m_mean</code>). It is not in tidy format: the chart uses <code>flatten</code> to get one row per day, then averages by year. Values come from reanalysis models (ERA5), not from a weather station.</p>
+                    <p class="caption"><strong>Full URL used:</strong> <code>https://archive-api.open-meteo.com/v1/archive?latitude=78.22&amp;longitude=15.65&amp;start_date=1950-01-01&amp;end_date=2025-12-31&amp;daily=temperature_2m_mean&amp;timezone=auto</code></p>
+                    <p class="caption">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>.</p>
+                </figure>
+
+                <figure class="stage-fig" id="LocationCC6">
+                    <a class="open-card" href="devolution_dashboard.html">
+                        <span class="open-title">UK Devolution Dashboard</span>
+                        <span class="open-text">Six time-series charts on one page. Open the dashboard &rarr;</span>
+                    </a>
+                </figure>
             </div>
 
         </div>
@@ -432,16 +453,16 @@
         // 1) Charts: each line is "figure id": "json file next to this page".
         //    (The picture in step 7 is not listed here: it is placed directly in the HTML above.)
         const charts = {
-    "Location1": "CC1/wk1_chart1_new.json",
-    "Location2": "CC1/gdp_pc_chart.json",
-    "Location3": "CC2/wine_cons_chart.json",
-    "Location4": "CC2/jpn_ex_im.json",
-    "Location5": "CC3/ita_eu_wages.json",
-    "Location6": "CC3/grad_leaving_ita.json",
-    "Location8a": "CC4/migration_copy.json",
-    "Location8b": "CC4/migration_improved.json",
-    "Location9a": "CC5/longyearbyen_temperature.json"
-};
+            "Location1": "CC1/wk1_chart1_new.json",
+            "Location2": "CC1/gdp_pc_chart.json",
+            "Location3": "CC2/wine_cons_chart.json",
+            "Location4": "CC2/jpn_ex_im.json",
+            "Location5": "CC3/ita_eu_wages.json",
+            "Location6": "CC3/grad_leaving_ita.json",
+            "Location8a": "CC4/migration_copy.json",
+            "Location8b": "CC4/migration_improved.json",
+            "Location9a": "CC5/longyearbyen_temperature.json"
+        };
 
         for (const [id, spec] of Object.entries(charts)) {
             const el = document.getElementById(id);
@@ -458,7 +479,7 @@
         }
 
         // 2) Scrolling: the text block in the middle of the screen decides which chart
-        //    is shown, which menu button is highlighted and the "1 / 7" counter.
+        //    is shown, which menu button is highlighted and the "1 / 10" counter.
         const steps = [...document.querySelectorAll('.step')];
         const figs = [...document.querySelectorAll('.stage-fig')];
         const pills = [...document.querySelectorAll('.menu a[data-group]')];
