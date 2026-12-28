@@ -1,0 +1,169 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Greater Manchester: where the trains stop",
+    "subtitle": [
+      "National Rail stations in the ten boroughs, by distance from Manchester Piccadilly",
+      "Metrolink tram stops are not included. Source: UK railway stations (David Wheatley), ONS boundaries"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": "container",
+  "height": 430,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "projection": {"type": "mercator"},
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_boroughs.geojson",
+        "format": {"property": "features"}
+      },
+      "mark": {"type": "geoshape", "fill": "#dfe9e6", "stroke": "#ffffff", "strokeWidth": 1.6},
+      "encoding": {"tooltip": [{"field": "properties.borough", "title": "Borough"}]}
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_boroughs.geojson",
+        "format": {"property": "features"}
+      },
+      "mark": {"type": "text", "fontSize": 10, "fontWeight": "bold", "color": "#8aa3a0", "opacity": 0.95},
+      "encoding": {
+        "longitude": {"field": "properties.lon", "type": "quantitative"},
+        "latitude": {"field": "properties.lat", "type": "quantitative"},
+        "text": {"field": "properties.borough", "type": "nominal"}
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_stations.csv",
+        "format": {"type": "csv", "parse": {"lat": "number", "lon": "number", "km_from_piccadilly": "number"}}
+      },
+      "transform": [
+        {
+          "calculate": "datum.km_from_piccadilly < 5 ? 'Under 5 km' : datum.km_from_piccadilly < 10 ? '5 to 10 km' : datum.km_from_piccadilly < 20 ? '10 to 20 km' : '20 km or more'",
+          "as": "band"
+        }
+      ],
+      "mark": {"type": "circle", "size": 95, "stroke": "#ffffff", "strokeWidth": 1, "opacity": 0.95},
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "color": {
+          "field": "band",
+          "type": "ordinal",
+          "title": "Distance from Piccadilly",
+          "sort": ["Under 5 km", "5 to 10 km", "10 to 20 km", "20 km or more"],
+          "scale": {
+            "domain": ["Under 5 km", "5 to 10 km", "10 to 20 km", "20 km or more"],
+            "range": ["#1d3445", "#3f7f8f", "#7fb8b0", "#cfe3de"]
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "symbolType": "circle",
+            "titleFontSize": 11,
+            "labelFontSize": 11,
+            "titleLimit": 320
+          }
+        },
+        "tooltip": [
+          {"field": "station", "title": "Station"},
+          {"field": "borough", "title": "Borough"},
+          {"field": "km_from_piccadilly", "type": "quantitative", "title": "Km from Piccadilly", "format": ".1f"}
+        ]
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_stations.csv",
+        "format": {"type": "csv", "parse": {"lat": "number", "lon": "number"}}
+      },
+      "transform": [{"filter": "indexof([\"Manchester Victoria\", \"Bolton\", \"Rochdale\"], datum.station) >= 0"}],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#1d3445",
+        "dy": -12,
+        "align": "center",
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "text": {"field": "station", "type": "nominal"}
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_stations.csv",
+        "format": {"type": "csv", "parse": {"lat": "number", "lon": "number"}}
+      },
+      "transform": [{"filter": "indexof([\"Manchester Piccadilly\"], datum.station) >= 0"}],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#1d3445",
+        "dx": 10,
+        "dy": 14,
+        "align": "left",
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "text": {"field": "station", "type": "nominal"}
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_stations.csv",
+        "format": {"type": "csv", "parse": {"lat": "number", "lon": "number"}}
+      },
+      "transform": [{"filter": "indexof([\"Stockport\"], datum.station) >= 0"}],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#1d3445",
+        "dx": 10,
+        "dy": 4,
+        "align": "left",
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "text": {"field": "station", "type": "nominal"}
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_stations.csv",
+        "format": {"type": "csv", "parse": {"lat": "number", "lon": "number"}}
+      },
+      "transform": [{"filter": "indexof([\"Wigan North Western\"], datum.station) >= 0"}],
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#1d3445",
+        "dx": 10,
+        "dy": -4,
+        "align": "left",
+        "clip": true
+      },
+      "encoding": {
+        "longitude": {"field": "lon", "type": "quantitative"},
+        "latitude": {"field": "lat", "type": "quantitative"},
+        "text": {"field": "station", "type": "nominal"}
+      }
+    }
+  ]
+}

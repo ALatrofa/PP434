@@ -1,0 +1,92 @@
+station,crs,lat,lon,borough,km_from_piccadilly
+Blackrod,BLK,53.59152,-2.56954,Bolton,25.8
+Bolton,BON,53.57352,-2.42513,Bolton,16.8
+Bromley Cross,BMC,53.61395,-2.41084,Bolton,19.3
+Daisy Hill,DSY,53.53936,-2.51518,Bolton,20.1
+Farnworth,FNW,53.55046,-2.38853,Bolton,13.3
+Hall i' th' Wood,HID,53.59745,-2.41308,Bolton,18.0
+Horwich Parkway,HWI,53.57798,-2.53973,Bolton,23.3
+Kearsley,KSL,53.54419,-2.37503,Bolton,12.1
+Lostock,LOT,53.57297,-2.49428,Bolton,20.5
+Moses Gate,MSS,53.55604,-2.40093,Bolton,14.3
+Westhoughton,WHG,53.55577,-2.52377,Bolton,21.3
+Ardwick,ADK,53.47134,-2.21389,Manchester,1.3
+Ashburys,ABY,53.47176,-2.19499,Manchester,2.4
+Belle Vue,BLV,53.46147,-2.18007,Manchester,3.7
+Burnage,BNA,53.42213,-2.21516,Manchester,6.2
+Deansgate,DGT,53.4741,-2.25106,Manchester,1.4
+East Didsbury,EDY,53.40931,-2.222,Manchester,7.6
+Gorton,GTO,53.46871,-2.16718,Manchester,4.3
+Levenshulme,LVM,53.4449,-2.19296,Manchester,4.4
+Manchester Airport,MIA,53.36518,-2.27204,Manchester,12.8
+Manchester Oxford Road,MCO,53.47398,-2.24253,Manchester,0.9
+Manchester Piccadilly,MAN,53.47722,-2.23014,Manchester,0.0
+Manchester Victoria,MCV,53.48797,-2.24248,Manchester,1.4
+Mauldeth Road,MAU,53.43366,-2.20895,Manchester,5.0
+Moston,MSO,53.52325,-2.17103,Manchester,6.4
+Ryder Brow,RRB,53.45695,-2.17395,Manchester,4.3
+Greenfield,GNF,53.53883,-2.01419,Oldham,15.8
+Castleton,CAS,53.59274,-2.17772,Rochdale,13.3
+Littleborough,LTL,53.64299,-2.0947,Rochdale,20.5
+Mills Hill,MIH,53.55086,-2.17147,Rochdale,9.1
+Rochdale,RCD,53.61057,-2.15284,Rochdale,15.7
+Smithy Bridge,SMB,53.63285,-2.11406,Rochdale,18.9
+Clifton,CLI,53.52231,-2.31412,Salford,7.5
+Eccles,ECC,53.48553,-2.33405,Salford,6.9
+Irlam,IRL,53.43417,-2.43299,Salford,14.3
+Moorside,MSD,53.51636,-2.35275,Salford,9.2
+Patricroft,PAT,53.48474,-2.35792,Salford,8.5
+Salford Central,SFD,53.48288,-2.25552,Salford,1.8
+Salford Crescent,SLD,53.48646,-2.27571,Salford,3.2
+Swinton (Manchester),SNN,53.51482,-2.33738,Salford,8.2
+Walkden,WKD,53.51979,-2.39575,Salford,11.9
+Bramhall,BML,53.35996,-2.16225,Stockport,13.8
+Bredbury,BDY,53.42294,-2.10982,Stockport,10.0
+Brinnington,BNT,53.43188,-2.1341,Stockport,8.1
+Cheadle Hulme,CHU,53.37596,-2.18812,Stockport,11.6
+Davenport,DVN,53.39073,-2.15216,Stockport,10.9
+Gatley,GTY,53.39324,-2.23066,Stockport,9.3
+Hazel Grove,HAZ,53.37741,-2.12212,Stockport,13.2
+Heald Green,HDG,53.36925,-2.23653,Stockport,12.0
+Heaton Chapel,HTC,53.42599,-2.17929,Stockport,6.6
+Marple,MPL,53.40076,-2.05717,Stockport,14.3
+Middlewood,MDL,53.36006,-2.08353,Stockport,16.3
+Reddish North,RDN,53.44974,-2.15676,Stockport,5.7
+Reddish South,RDS,53.43587,-2.15903,Stockport,6.6
+Romiley,RML,53.41403,-2.08931,Stockport,11.7
+Rose Hill Marple,RSH,53.39618,-2.0765,Stockport,13.6
+Stockport,SPT,53.40545,-2.16304,Stockport,9.1
+Woodley,WLY,53.42925,-2.09328,Stockport,10.5
+Woodsmoor,WSR,53.38605,-2.1413,Stockport,11.7
+Ashton-Under-Lyne,AHN,53.49126,-2.09341,Tameside,9.2
+Broadbottom,BDB,53.44097,-2.01653,Tameside,14.7
+Denton,DTN,53.4574,-2.13094,Tameside,6.9
+Fairfield,FRF,53.47132,-2.14492,Tameside,5.7
+Flowery Field,FLF,53.46139,-2.08011,Tameside,10.1
+Godley,GDL,53.45225,-2.05564,Tameside,11.9
+Guide Bridge,GUI,53.47417,-2.11296,Tameside,7.8
+Hattersley,HTY,53.44494,-2.03944,Tameside,13.1
+Hyde Central,HYC,53.45168,-2.08515,Tameside,10.0
+Hyde North,HYT,53.46446,-2.08503,Tameside,9.7
+Mossley (Manchester),MSL,53.51496,-2.04126,Tameside,13.2
+Newton for Hyde,NWN,53.4567,-2.06753,Tameside,11.0
+Stalybridge,SYB,53.48414,-2.06422,Tameside,11.0
+Altrincham,ALT,53.3874,-2.34721,Trafford,12.6
+Chassen Road,CSR,53.44605,-2.36817,Trafford,9.8
+Flixton,FLI,53.44375,-2.38388,Trafford,10.8
+Hale,HAL,53.37867,-2.34738,Trafford,13.4
+Humphrey Park,HUP,53.45232,-2.32736,Trafford,7.0
+Manchester United Football Club,MUF,53.46306,-2.29139,Trafford,4.3
+Navigation Road,NVR,53.39541,-2.3435,Trafford,11.8
+Trafford Park,TRA,53.45478,-2.3117,Trafford,5.9
+Urmston,URM,53.4482,-2.35344,Trafford,8.8
+Atherton,ATN,53.52908,-2.47783,Wigan,17.4
+Bryn,BYN,53.49989,-2.64723,Wigan,27.7
+Gathurst,GST,53.5594,-2.69442,Wigan,32.0
+Hag Fold,HGF,53.53344,-2.49374,Wigan,18.5
+Hindley,HIN,53.54205,-2.57491,Wigan,23.9
+Ince,INC,53.5391,-2.61274,Wigan,26.2
+Orrell,ORR,53.53055,-2.70903,Wigan,32.2
+Pemberton,PEM,53.53043,-2.67022,Wigan,29.7
+Wigan North Western,WGN,53.5434,-2.633,Wigan,27.6
+Wigan Wallgate,WGW,53.54535,-2.63381,Wigan,27.7

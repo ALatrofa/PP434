@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Unemployment across the UK nations and regions",
+    "subtitle": [
+      "ILO unemployment rate, aged 16 and over, latest three months. Thick outline: the three devolved nations",
+      "Source: ONS Labour Force Survey; boundaries: ONS ITL1 (2021)"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": 380,
+  "height": 520,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "projection": {"type": "mercator"},
+  "layer": [
+    {
+      "mark": {"type": "geoshape", "strokeJoin": "round"},
+      "encoding": {
+        "fill": {
+          "field": "rate",
+          "type": "quantitative",
+          "title": "Unemployment rate (%)",
+          "scale": {"domain": [2, 6.5], "range": ["#e8f1ee", "#9bcdc0", "#5fa89c", "#2f7d74", "#1d3445"]},
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "gradientLength": 220,
+            "gradientThickness": 12,
+            "titleFontSize": 11,
+            "labelFontSize": 11,
+            "titleLimit": 260,
+            "format": ".0f"
+          }
+        },
+        "stroke": {
+          "condition": {"test": "indexof(['TLL', 'TLM', 'TLN'], datum.properties.code) >= 0", "value": "#1d3445"},
+          "value": "#ffffff"
+        },
+        "strokeWidth": {
+          "condition": {"test": "indexof(['TLL', 'TLM', 'TLN'], datum.properties.code) >= 0", "value": 2.2},
+          "value": 0.8
+        },
+        "tooltip": [
+          {"field": "properties.region", "title": "Region"},
+          {"field": "rate", "type": "quantitative", "title": "Unemployment rate (%)", "format": ".1f"},
+          {"field": "period", "title": "Three months"}
+        ]
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/itl1_regions.geojson",
+        "format": {"property": "features"}
+      },
+      "transform": [
+        {
+          "lookup": "properties.code",
+          "from": {
+            "data": {"url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/unemployment_itl1.json"},
+            "key": "code",
+            "fields": ["rate", "period"]
+          }
+        }
+      ]
+    },
+    {
+      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold"},
+      "transform": [
+        {
+          "lookup": "properties.code",
+          "from": {
+            "data": {"url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/unemployment_itl1.json"},
+            "key": "code",
+            "fields": ["rate", "period"]
+          }
+        },
+        {"calculate": "format(datum.rate, '.1f') + '%'", "as": "label"},
+        {"calculate": "datum.properties.code == 'TLJ' ? -0.95 : datum.properties.lon", "as": "lx"},
+        {"calculate": "datum.properties.code == 'TLJ' ? 51.05 : datum.properties.lat", "as": "ly"}
+      ],
+      "encoding": {
+        "longitude": {"field": "lx", "type": "quantitative"},
+        "latitude": {"field": "ly", "type": "quantitative"},
+        "text": {"field": "label", "type": "nominal"},
+        "color": {"condition": {"test": "datum.rate > 4.6", "value": "#ffffff"}, "value": "#1d3445"}
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/itl1_regions.geojson",
+        "format": {"property": "features"}
+      }
+    }
+  ]
+}
