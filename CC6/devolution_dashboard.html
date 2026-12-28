@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Devolution Dashboard | Ania Latrofa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Vega-Lite packages used to draw the charts -->
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <style>
+        :root {
+            --bg: #edf3f1;
+            --ink: #1d3445;
+            --ink-soft: #3f566a;
+            --line: rgba(29, 52, 69, 0.14);
+            --pad: max(1.25rem, calc((100vw - 76rem) / 2));
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: inherit; }
+
+        .site-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 3.6rem;
+            padding: 0 var(--pad);
+        }
+        .site-header .brand { font-weight: 800; text-decoration: none; }
+        .site-header nav { display: flex; gap: 1.25rem; }
+        .site-header nav a { color: var(--ink-soft); text-decoration: none; }
+        .site-header nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+        .intro { padding: 2rem var(--pad) 1rem; }
+        .intro h1 {
+            margin: 0;
+            font-size: clamp(2.2rem, 6vw, 4rem);
+            line-height: 1;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+        }
+        .intro p { max-width: 46rem; margin: 1rem 0 0; font-size: 1.1rem; color: var(--ink-soft); }
+
+        /* The dashboard: a grid of 3 columns x 2 rows (2 x 3 on a tablet, 1 column on a phone) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.25rem;
+            padding: 1rem var(--pad);
+        }
+        .card {
+            min-width: 0;
+            padding: 0.75rem 0.5rem 0.25rem;
+            background: rgba(255, 255, 255, 0.55);
+            border: 1px solid var(--line);
+            border-radius: 0.75rem;
+        }
+        .card .vega-embed { width: 100%; }
+        .error { padding: 1rem; color: var(--ink-soft); font-size: 0.9rem; }
+
+        .notes { padding: 0.5rem var(--pad) 3rem; color: var(--ink-soft); font-size: 0.92rem; max-width: 62rem; }
+        .notes p { margin: 0.5rem 0; }
+
+        @media (max-width: 70rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        @media (max-width: 42rem) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">Ania Latrofa</a>
+        <nav aria-label="Main">
+            <a href="portfolio.html">Portfolio</a>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Devolution dashboard</h1>
+            <p>
+                Do the places that run their own affairs have different jobs outcomes? Each chart shows the unemployment rate
+                of one nation or region (coloured line) against the UK (grey line). Scotland, Wales and Northern Ireland
+                have had their own parliament or assembly since 1999.
+            </p>
+        </section>
+
+        <!-- The six charts are added here by the loop in the script below -->
+        <div class="grid" id="grid"></div>
+
+        <section class="notes">
+            <p>
+                <strong>Data:</strong> Office for National Statistics, Labour Force Survey (Labour market statistics time series).
+                ILO unemployment rate, aged 16 and over, seasonally adjusted, three-month rolling average.
+                Series: Scotland YCNN, Wales YCNM, Northern Ireland ZSFB, North East YCNC, North West YCND, West Midlands YCNG, UK MGSX.
+                Each nation or region is a survey estimate, so small moves can be noise.
+            </p>
+            <p>
+                <strong>How the data got here:</strong> a loop in a Python notebook downloads the seven series as JSON files from the ONS,
+                cleans them into tidy format and saves them to GitHub. Each chart below reads its file from GitHub as a "raw" file, and a loop
+                in this page's JavaScript embeds the six charts.
+            </p>
+            <p>
+                <strong>Notebook:</strong>
+                <a href="https://colab.research.google.com/drive/1QsvwKQKJruaoTUF2ClEuB9XY5UEa5UTl?usp=sharing" target="_blank" rel="noopener">Google Colab notebook (public)</a>
+            </p>
+        </section>
+    </main>
+
+    <script>
+        // 1) Where the data lives: the raw files on GitHub (folder CC6). Change this one line if the folder or the repository changes.
+        const RAW = "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC6/";
+
+        // 2) The six areas. One line each: the file, the name, the colour, and the year devolution started (nations only).
+        const AREAS = [
+            { file: "scotland.json",         name: "Scotland",         color: "#1d3445", devolved: 1999 },
+            { file: "wales.json",            name: "Wales",            color: "#5b8db0", devolved: 1999 },
+            { file: "northern_ireland.json", name: "Northern Ireland", color: "#c98a7f", devolved: 1999 },
+            { file: "north_east.json",       name: "North East",       color: "#5fa89c" },
+            { file: "north_west.json",       name: "North West",       color: "#8a7fb0" },
+            { file: "west_midlands.json",    name: "West Midlands",    color: "#b0a05f" }
+        ];
+
+        // 3) The chart is described ONCE, as a function of the area.
+        function makeSpec(area) {
+            const parse = { type: "json", parse: { date: "date" } };
+            const x = {
+                field: "date", type: "temporal", title: null,
+                scale: { padding: 24 },
+                axis: { format: "%Y", values: [{ year: 1995 }, { year: 2005 }, { year: 2015 }, { year: 2025 }], grid: false, labelFontSize: 10 }
+            };
+            const y = {
+                field: "rate", type: "quantitative", title: null,
+                scale: { domain: [0, 15], nice: false },
+                axis: { labelExpr: "datum.value + '%'", values: [0, 5, 10, 15], gridOpacity: 0.4, labelFontSize: 10, ticks: false }
+            };
+            const layers = [
+                // the UK, as a grey reference line
+                { data: { url: RAW + "uk.json", format: parse },
+                  mark: { type: "line", color: "#b9c6c3", strokeWidth: 2 },
+                  encoding: { x: x, y: y } },
+                // the area itself
+                { data: { url: RAW + area.file, format: parse },
+                  mark: { type: "line", color: area.color, strokeWidth: 2.5 },
+                  encoding: { x: x, y: y, tooltip: [
+                      { field: "area", title: "Area" },
+                      { field: "period", title: "Three months" },
+                      { field: "rate", type: "quantitative", title: "Unemployment rate (%)", format: ".1f" } ] } },
+                // the latest value, written at the end of the line
+                { data: { url: RAW + area.file, format: parse },
+                  transform: [
+                      { joinaggregate: [{ op: "max", field: "date", as: "last" }] },
+                      { filter: "datum.date == datum.last" },
+                      { calculate: "format(datum.rate, '.1f') + '%'", as: "label" } ],
+                  mark: { type: "text", align: "left", dx: 6, fontSize: 11, fontWeight: "bold", color: area.color },
+                  encoding: { x: x, y: y, text: { field: "label", type: "nominal" } } }
+            ];
+            if (area.devolved) {                       // a dashed line where devolution started
+                layers.push({
+                    data: { values: [{ date: area.devolved + "-01-01", label: "Devolution " + area.devolved }], format: parse },
+                    mark: { type: "rule", color: "#6f8196", strokeDash: [4, 4] },
+                    encoding: { x: { field: "date", type: "temporal" } } });
+                layers.push({
+                    data: { values: [{ date: area.devolved + "-01-01", label: "Devolution " + area.devolved }], format: parse },
+                    mark: { type: "text", align: "left", dx: 4, dy: 8, baseline: "top", fontSize: 10, color: "#3f566a" },
+                    encoding: { x: { field: "date", type: "temporal" }, y: { value: 0 }, text: { field: "label", type: "nominal" } } });
+            }
+            return {
+                $schema: "https://vega.github.io/schema/vega-lite/v5.json",
+                title: { text: area.name, anchor: "start", fontSize: 15, color: "#1d3445" },
+                width: "container", height: 180,
+                autosize: { type: "fit", contains: "padding" },
+                background: null, view: { stroke: null },
+                layer: layers
+            };
+        }
+
+        // 4) The LOOP: the embed function is written once and runs six times.
+        const grid = document.getElementById("grid");
+        for (const area of AREAS) {
+            const card = document.createElement("div");
+            card.className = "card";
+            grid.appendChild(card);
+            vegaEmbed(card, makeSpec(area), { actions: false }).catch((error) => {
+                console.error("Could not draw " + area.name, error);
+                card.innerHTML = '<p class="error">Could not load ' + area.file + ': ' + (error && error.message ? error.message : error) + '</p>';
+            });
+        }
+    </script>
+
+</body>
+</html>
