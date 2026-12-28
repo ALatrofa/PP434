@@ -16,7 +16,7 @@
   "background": null,
   "view": {"stroke": null},
   "data": {
-  "url": "cc1/chart2_GDP_pc_6_countries.csv",
+  "url": "CC1/chart2_GDP_pc_6_countries.csv",
   "format": {"type": "csv", "parse": {"Year": "date"}}
 },
   "transform": [
