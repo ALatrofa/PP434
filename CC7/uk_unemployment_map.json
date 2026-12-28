@@ -1,25 +1,31 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "Unemployment across the UK nations and regions",
+    "text": "Unemployment: UK nations and regions",
     "subtitle": [
-      "ILO unemployment rate, aged 16 and over, latest three months. Thick outline: the three devolved nations",
-      "Source: ONS Labour Force Survey; boundaries: ONS ITL1 (2021)"
+      "ILO unemployment rate, aged 16 and over, latest 3 months",
+      "Thick outline: the three devolved nations",
+      "Source: ONS Labour Force Survey; ONS ITL1 (2021) boundaries"
     ],
     "subtitleFontSize": 11,
     "anchor": "start",
     "color": "black"
   },
-  "width": 380,
-  "height": 520,
+  "width": 460,
+  "height": 540,
   "autosize": {"type": "fit", "contains": "padding"},
   "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
   "background": null,
   "view": {"stroke": null},
-  "projection": {"type": "mercator"},
+  "projection": {
+    "type": "mercator",
+    "center": [-3.45, 55.75],
+    "scale": {"expr": "min(width / 0.1817, height / 0.3402) * 0.94 * zoom"},
+    "translate": {"expr": "[width / 2 + pan[0], height / 2 + pan[1]]"}
+  },
   "layer": [
     {
-      "mark": {"type": "geoshape", "strokeJoin": "round"},
+      "mark": {"type": "geoshape", "strokeJoin": "round", "clip": true},
       "encoding": {
         "fill": {
           "field": "rate",
@@ -67,7 +73,7 @@
       ]
     },
     {
-      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold"},
+      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold", "clip": true},
       "transform": [
         {
           "lookup": "properties.code",
@@ -91,6 +97,45 @@
         "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/itl1_regions.geojson",
         "format": {"property": "features"}
       }
+    },
+    {
+      "data": {"values": [{"note": 1}]},
+      "mark": {
+        "type": "text",
+        "text": ["Scroll to zoom,", "drag to move,", "double-click to reset"],
+        "align": "left",
+        "baseline": "top",
+        "dx": 4,
+        "dy": 4,
+        "fontSize": 11,
+        "lineHeight": 14,
+        "color": "#3f566a",
+        "clip": false
+      },
+      "encoding": {"x": {"value": 0}, "y": {"value": 0}}
+    }
+  ],
+  "params": [
+    {
+      "name": "zoom",
+      "value": 1,
+      "on": [
+        {"events": {"type": "wheel", "consume": true}, "update": "clamp(zoom * pow(1.003, -event.deltaY), 1, 12)"},
+        {"events": "dblclick", "update": "1"}
+      ]
+    },
+    {"name": "downXY", "value": [0, 0], "on": [{"events": "pointerdown", "update": "[x(), y()]"}]},
+    {"name": "panStart", "value": [0, 0], "on": [{"events": "pointerdown", "update": "pan"}]},
+    {
+      "name": "pan",
+      "value": [0, 0],
+      "on": [
+        {
+          "events": "[pointerdown, window:pointerup] > window:pointermove",
+          "update": "[clamp(panStart[0] + x() - downXY[0], -(zoom - 1) * width / 2 - 40, (zoom - 1) * width / 2 + 40), clamp(panStart[1] + y() - downXY[1], -(zoom - 1) * height / 2 - 40, (zoom - 1) * height / 2 + 40)]"
+        },
+        {"events": "dblclick", "update": "[0, 0]"}
+      ]
     }
   ]
 }
