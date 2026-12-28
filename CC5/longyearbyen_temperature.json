@@ -1,0 +1,137 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Longyearbyen, Svalbard: annual mean temperature",
+    "subtitle": [
+      "Mean temperature annually, 1950-2025",
+      "Source: Open-Meteo Historical Weather API"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": "container",
+  "height": 300,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "data": {
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=78.22&longitude=15.65&start_date=1950-01-01&end_date=2025-12-31&daily=temperature_2m_mean&timezone=auto",
+    "format": {"type": "json", "property": "daily"}
+  },
+  "transform": [
+    {"flatten": ["time", "temperature_2m_mean"]},
+    {"calculate": "toNumber(substring(datum.time, 0, 4))", "as": "year"},
+    {
+      "aggregate": [
+        {"op": "mean", "field": "temperature_2m_mean", "as": "temp"}
+      ],
+      "groupby": ["year"]
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [1950, 2025]},
+      "axis": {"format": "d", "grid": false, "labelAngle": 0, "tickCount": 8}
+    },
+    "y": {
+      "field": "temp",
+      "type": "quantitative",
+      "title": "Mean temperature (°C)",
+      "scale": {"zero": false},
+      "axis": {
+        "gridOpacity": 0.4,
+        "format": ".0f",
+        "titleFontSize": 11,
+        "tickMinStep": 1
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#1d3445",
+        "strokeWidth": 2,
+        "opacity": 0.55,
+        "point": {"filled": true, "size": 28, "color": "#1d3445"}
+      }
+    },
+    {
+      "transform": [{"regression": "temp", "on": "year"}],
+      "mark": {
+        "type": "line",
+        "color": "#5fa89c",
+        "strokeWidth": 3,
+        "strokeDash": [7, 4]
+      }
+    },
+    {
+      "mark": {"type": "rule", "color": "#1d3445", "strokeWidth": 1.5},
+      "encoding": {
+        "y": {"value": 0},
+        "y2": {"value": "height"},
+        "opacity": {
+          "condition": {"param": "hover", "empty": false, "value": 0.4},
+          "value": 0
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "color": "#1d3445",
+        "stroke": "#ffffff",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "size": {
+          "condition": {"param": "hover", "empty": false, "value": 160},
+          "value": 0
+        }
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": {
+            "type": "point",
+            "fields": ["year"],
+            "on": "pointerover",
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "strokeWidth": {"expr": "width / 75"},
+        "opacity": 0.001
+      },
+      "encoding": {
+        "y": {"value": 0},
+        "y2": {"value": "height"},
+        "tooltip": [
+          {
+            "field": "year",
+            "type": "quantitative",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "temp",
+            "type": "quantitative",
+            "title": "Mean temperature (°C)",
+            "format": ".2f"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {}
+}

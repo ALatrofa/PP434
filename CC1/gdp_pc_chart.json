@@ -1,0 +1,129 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "GDP Per Capita",
+    "subtitle": [
+      "Time series of GDP per capita in 6 selected countries (1990 – 2022)"
+    ],
+    "subtitleFontSize": 10,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": "container",
+  "height": 320,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 130, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "data": {
+  "url": "cc1/chart2_GDP_pc_6_countries.csv",
+  "format": {"type": "csv", "parse": {"Year": "date"}}
+},
+  "transform": [
+    {"calculate": "year(datum.Year)", "as": "year"},
+    {"filter": "datum.year > 1980"}
+  ],
+  
+  "encoding": {
+    
+    "x": {
+      "field": "Year",
+      "type": "temporal",
+      "title": null,
+      "axis": {"gridOpacity": 0.4, "tickSize": 3, "labelFontSize": 11, "ticks": false, "labelPadding": 5}
+    },
+    "y": {
+      "field": "GDP pc",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [0, 85000], "nice": false},
+      "axis": {"format": "$,.0f", "gridOpacity": 0.4, "tickSize": 3, "labelFontSize": 11, "ticks": false, "labelPadding": 5}
+    }
+  },
+  "layer": [
+    {
+      "params": [
+        {"name": "zoom", "select": {"type": "interval", "encodings": ["x"]}, "bind": "scales"},
+        {"name": "countrySel", "select": {"type": "point", "fields": ["Country Name"]}}
+      ],
+      "mark": {"type": "line", "interpolate": "linear", "strokeWidth": 3, "clip": true},
+      "encoding": {
+        "color": {
+          "condition": {
+            "param": "countrySel",
+            "field": "Country Name",
+            "type": "nominal",
+            "title": null,
+            "legend": null,
+            "scale": {
+              "scheme": "viridis",
+              "domain": ["China", "Congo, Dem. Rep.", "India", "Nigeria", "United Kingdom", "United States"]
+            }
+          },
+          "value": "#c9d1cf"
+        }
+      }
+    },
+    {
+      "transform": [{"filter": {"param": "countrySel", "empty": false}}],
+      "mark": {"type": "line", "interpolate": "linear", "strokeWidth": 4, "clip": true},
+      "encoding": {
+        "color": {
+          "field": "Country Name",
+          "type": "nominal",
+          "title": null,
+          "legend": null,
+          "scale": {
+            "scheme": "viridis",
+            "domain": ["China", "Congo, Dem. Rep.", "India", "Nigeria", "United Kingdom", "United States"]
+          }
+        }
+      }
+    },
+    {
+      "mark": {"type": "point", "size": 200, "opacity": 0, "clip": true},
+      "encoding": {
+        "tooltip": [
+          {"field": "Country Name", "title": "Country"},
+          {"field": "Year", "type": "temporal", "title": "Year", "format": "%Y"},
+          {"field": "GDP pc", "type": "quantitative", "title": "GDP per capita", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "transform": [
+        {"filter": "!isArray(zoom_Year) || length(zoom_Year) < 2 || time(datum.Year) <= zoom_Year[1]"},
+        {"joinaggregate": [{"op": "max", "field": "year", "as": "lastYear", "groupby": ["Country Name"]}]},
+        {"filter": "datum.year == datum.lastYear"}
+      ],
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 10, "clip": false},
+      "encoding": {
+        "x": {"value": "width"},
+        "text": {"field": "Country Name"},
+        "color": {"value": "black"},
+        "opacity": {"condition": {"param": "countrySel", "value": 1}, "value": 0.35}
+      }
+    },
+    {
+      "data": {"values": [{"note": 1}]},
+      "mark": {
+        "type": "text",
+        "text": [
+          "Scroll to zoom into a period, drag to move, click a line to highlight it",
+          "Double-click to reset"
+        ],
+        "align": "left",
+        "baseline": "top",
+        "dy": 34,
+        "fontSize": 12,
+        "lineHeight": 15,
+        "color": "#3f566a",
+        "clip": false
+      },
+      "encoding": {
+        "x": {"value": 0},
+        "y": {"value": "height"}
+      }
+    }
+  ]
+}

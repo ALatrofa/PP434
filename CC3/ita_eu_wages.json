@@ -1,0 +1,124 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Italy's early career pay is behind EU mean",
+    "subtitle": [
+      "Mean gross hourly earnings of employees under 30, based on purchasing power standards",
+      "Italy vs European average, employees of all education levels",
+      "Source: Eurostat, Structure of earnings survey (earn_ses_hourly)"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": "container",
+  "height": 300,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "data": {
+    "values": [
+      {"year": 2006, "area": "Italy", "pps": 9.14, "eur": 9.35},
+      {"year": 2010, "area": "Italy", "pps": 9.65, "eur": 9.87},
+      {"year": 2014, "area": "Italy", "pps": 10.2, "eur": 10.5},
+      {"year": 2018, "area": "Italy", "pps": 10.56, "eur": 10.93},
+      {"year": 2022, "area": "Italy", "pps": 12.21, "eur": 11.72},
+      {"year": 2006, "area": "EU-27", "pps": 8.65, "eur": 8.59},
+      {"year": 2010, "area": "EU-27", "pps": 9.25, "eur": 9.38},
+      {"year": 2014, "area": "EU-27", "pps": 10.16, "eur": 10.24},
+      {"year": 2018, "area": "EU-27", "pps": 11.6, "eur": 11.6},
+      {"year": 2022, "area": "EU-27", "pps": 13.39, "eur": 13.39}
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [2006, 2025], "padding": 26},
+      "axis": {"values": [2006, 2010, 2014, 2018, 2022, 2025], "format": "d", "grid": false, "labelAngle": 0, "ticks": false}
+    },
+    "y": {
+      "field": "pps",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [7, 15], "nice": false},
+      "axis": {
+        "format": ".0f",
+        "gridOpacity": 0.4,
+        "tickSize": 3,
+        "labelFontSize": 11,
+        "ticks": false,
+        "labelPadding": 5,
+        "values": [7, 8, 9, 10, 11, 12, 13, 14, 15]
+      }
+    },
+    "color": {
+      "field": "area",
+      "type": "nominal",
+      "legend": null,
+      "scale": {"domain": ["Italy", "EU-27"], "range": ["#1d3445", "#5fa89c"]}
+    }
+  },
+  "layer": [
+    {"mark": {"type": "line", "strokeWidth": 3, "point": {"filled": true, "size": 70}, "clip": true}},
+    {
+      "transform": [
+        {"joinaggregate": [{"op": "max", "field": "pps", "as": "top"}], "groupby": ["year"]},
+        {"filter": "datum.pps == datum.top && (datum.year == 2006 || datum.year == 2022)"}
+      ],
+      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold", "dy": -12},
+      "encoding": {"text": {"field": "pps", "type": "quantitative", "format": ".2f"}}
+    },
+    {
+      "transform": [
+        {"joinaggregate": [{"op": "max", "field": "pps", "as": "top"}], "groupby": ["year"]},
+        {"filter": "datum.pps < datum.top && (datum.year == 2006 || datum.year == 2022)"}
+      ],
+      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold", "dy": 15},
+      "encoding": {"text": {"field": "pps", "type": "quantitative", "format": ".2f"}}
+    },
+    {
+      "transform": [{"filter": "datum.year == 2022"}],
+      "mark": {"type": "text", "align": "left", "dx": 10, "fontSize": 12, "fontWeight": "bold"},
+      "encoding": {"text": {"field": "area"}}
+    },
+    {
+      "transform": [
+        {"calculate": "datum.area == 'Italy' ? datum.pps : 0", "as": "ip"},
+        {"calculate": "datum.area == 'Italy' ? datum.eur : 0", "as": "ie"},
+        {"calculate": "datum.area == 'EU-27' ? datum.pps : 0", "as": "ep"},
+        {"calculate": "datum.area == 'EU-27' ? datum.eur : 0", "as": "ee"},
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "ip", "as": "ita_pps"},
+            {"op": "sum", "field": "ie", "as": "ita_eur"},
+            {"op": "sum", "field": "ep", "as": "eu_pps"},
+            {"op": "sum", "field": "ee", "as": "eu_eur"}
+          ],
+          "groupby": ["year"]
+        },
+        {"filter": "datum.area == 'Italy'"},
+        {
+          "calculate": "format(datum.ita_pps, '.2f') + ' PPS  /  ' + format(datum.ita_eur, '.2f') + ' EUR'",
+          "as": "ita_txt"
+        },
+        {
+          "calculate": "format(datum.eu_pps, '.2f') + ' PPS  /  ' + format(datum.eu_eur, '.2f') + ' EUR'",
+          "as": "eu_txt"
+        }
+      ],
+      "mark": {"type": "rule", "strokeWidth": 44, "opacity": 0.001},
+      "encoding": {
+        "y": {"datum": 7},
+        "y2": {"datum": 15},
+        "color": {"value": "#000000"},
+        "tooltip": [
+          {"field": "ita_txt", "type": "nominal", "title": "Italy"},
+          {"field": "eu_txt", "type": "nominal", "title": "EU-27"}
+        ]
+      }
+    }
+  ]
+}

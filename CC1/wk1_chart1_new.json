@@ -1,0 +1,123 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "config": {"view": {"strokeOpacity": 0}},
+  "title": {
+    "text": "GDP and Life Expectancy",
+    "subtitle": [
+      "Life expectancy: in years. Source: UN Population Prospects 2022",
+      "GDP: per capita PPP (international $). Source: World Bank"
+    ],
+    "subtitleFontStyle": "normal",
+    "subtitleFontSize": 12,
+    "anchor": "start",
+    "fontSize": 16
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/datasets/simple/UN_living_standards.csv"
+  },
+  "width": "container",
+  "height": 380,
+  "padding": {"left": 5, "top": 5, "right": 5, "bottom": 10},
+  "autosize": {"type": "fit", "contains": "padding"},
+  "background": null,
+  "layer": [
+    {
+      "params": [
+        {"name": "zoom", "select": "interval", "bind": "scales"},
+        {
+          "name": "continentSel",
+          "select": {"type": "point", "fields": ["Continent"], "toggle": "true"},
+          "bind": "legend"
+        }
+      ],
+      "mark": {"type": "circle", "size": 150, "opacity": 0.8, "clip": true},
+      "encoding": {
+        "x": {
+          "field": "GDP per capita (PPP)",
+          "type": "quantitative",
+          "title": "GDP (log scale)",
+          "scale": {"type": "log", "domain": [1000, 140000]},
+          "axis": {
+            "tickCount": 6,
+            "format": "$,",
+            "gridOpacity": 0.4,
+            "tickSize": 3,
+            "labelFontSize": 11,
+            "ticks": false,
+            "labelPadding": 5,
+            "titleFontWeight": "bold",
+            "titlePadding": 6
+          }
+        },
+        "y": {
+          "field": "Life Expectancy",
+          "type": "quantitative",
+          "title": "Life Expectancy",
+          "scale": {"domain": [50, 87]},
+          "axis": {
+            "tickCount": 8,
+            "ticks": false,
+            "labelFontSize": 11,
+            "labelPadding": 5,
+            "titleFontWeight": "bold",
+            "gridOpacity": 0.4,
+            "titlePadding": 6
+          }
+        },
+        "color": {
+          "condition": {
+            "param": "continentSel",
+            "field": "Continent",
+            "type": "nominal",
+            "title": null,
+            "legend": {
+              "orient": "none",
+              "direction": "horizontal",
+              "legendX": 5,
+              "legendY": 0,
+              "title": null,
+              "offset": 10,
+              "labelFontSize": 11
+            }
+          },
+          "value": "#d4dcda"
+        },
+        "order": {
+          "condition": {"param": "continentSel", "value": 1},
+          "value": 0
+        },
+        "size": {
+          "field": "Population",
+          "type": "quantitative",
+          "scale": {"range": [12, 600]},
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Country"},
+          {"field": "Population", "format": ",d"},
+          {"field": "GDP per capita (PPP)", "title": "GDP per capita", "format": "$,d"},
+          {"field": "Life Expectancy", "format": "d"}
+        ]
+      }
+    },
+    {
+      "data": {"values": [{"note": 1}]},
+      "mark": {
+        "type": "text",
+        "text": [
+          "Click continents in the legend to highlight them.",
+          "Double-click to reset. Scroll to zoom."
+        ],
+        "align": "left",
+        "baseline": "top",
+        "x": 0,
+        "y": "height",
+        "dy": 52,
+        "fontSize": 12,
+        "lineHeight": 15,
+        "color": "#3f566a",
+        "clip": false
+      }
+    }
+  ]
+}
