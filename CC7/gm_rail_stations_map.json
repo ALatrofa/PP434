@@ -16,14 +16,19 @@
   "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
   "background": null,
   "view": {"stroke": null},
-  "projection": {"type": "mercator"},
+  "projection": {
+    "type": "mercator",
+    "center": [-2.32, 53.51],
+    "scale": {"expr": "min(width / 0.0150, height / 0.0112) * 0.92 * zoom"},
+    "translate": {"expr": "[width / 2 + pan[0], height / 2 + pan[1]]"}
+  },
   "layer": [
     {
       "data": {
         "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_boroughs.geojson",
         "format": {"property": "features"}
       },
-      "mark": {"type": "geoshape", "fill": "#dfe9e6", "stroke": "#ffffff", "strokeWidth": 1.6},
+      "mark": {"type": "geoshape", "fill": "#dfe9e6", "stroke": "#ffffff", "strokeWidth": 1.6, "clip": true},
       "encoding": {"tooltip": [{"field": "properties.borough", "title": "Borough"}]}
     },
     {
@@ -31,7 +36,7 @@
         "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/gm_boroughs.geojson",
         "format": {"property": "features"}
       },
-      "mark": {"type": "text", "fontSize": 10, "fontWeight": "bold", "color": "#8aa3a0", "opacity": 0.95},
+      "mark": {"type": "text", "fontSize": 10, "fontWeight": "bold", "color": "#8aa3a0", "opacity": 0.95, "clip": true},
       "encoding": {
         "longitude": {"field": "properties.lon", "type": "quantitative"},
         "latitude": {"field": "properties.lat", "type": "quantitative"},
@@ -49,7 +54,7 @@
           "as": "band"
         }
       ],
-      "mark": {"type": "circle", "size": 95, "stroke": "#ffffff", "strokeWidth": 1, "opacity": 0.95},
+      "mark": {"type": "circle", "size": 95, "stroke": "#ffffff", "strokeWidth": 1, "opacity": 0.95, "clip": true},
       "encoding": {
         "longitude": {"field": "lon", "type": "quantitative"},
         "latitude": {"field": "lat", "type": "quantitative"},
@@ -164,6 +169,45 @@
         "latitude": {"field": "lat", "type": "quantitative"},
         "text": {"field": "station", "type": "nominal"}
       }
+    },
+    {
+      "data": {"values": [{"note": 1}]},
+      "mark": {
+        "type": "text",
+        "text": ["Scroll to zoom, drag to move,", "double-click to reset"],
+        "align": "left",
+        "baseline": "bottom",
+        "dx": 4,
+        "dy": -4,
+        "fontSize": 11,
+        "lineHeight": 14,
+        "color": "#3f566a",
+        "clip": false
+      },
+      "encoding": {"x": {"value": 0}, "y": {"value": {"expr": "height"}}}
+    }
+  ],
+  "params": [
+    {
+      "name": "zoom",
+      "value": 1,
+      "on": [
+        {"events": {"type": "wheel", "consume": true}, "update": "clamp(zoom * pow(1.003, -event.deltaY), 1, 12)"},
+        {"events": "dblclick", "update": "1"}
+      ]
+    },
+    {"name": "downXY", "value": [0, 0], "on": [{"events": "pointerdown", "update": "[x(), y()]"}]},
+    {"name": "panStart", "value": [0, 0], "on": [{"events": "pointerdown", "update": "pan"}]},
+    {
+      "name": "pan",
+      "value": [0, 0],
+      "on": [
+        {
+          "events": "[pointerdown, window:pointerup] > window:pointermove",
+          "update": "[clamp(panStart[0] + x() - downXY[0], -(zoom - 1) * width / 2 - 40, (zoom - 1) * width / 2 + 40), clamp(panStart[1] + y() - downXY[1], -(zoom - 1) * height / 2 - 40, (zoom - 1) * height / 2 + 40)]"
+        },
+        {"events": "dblclick", "update": "[0, 0]"}
+      ]
     }
   ]
 }
