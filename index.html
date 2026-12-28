@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ania Latrofa</title>
+    <meta name="description" content="Data visualisation and public policy projects by Ania Latrofa, MPA in Data Science for Public Policy at LSE.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- This page is self-contained, so it does not load styles.css.
+         Your chart pages (portfolio.html etc.) keep using styles.css as before. -->
+    <style>
+        :root {
+            /* Page colours. To match your chart pages exactly, replace --bg with the
+               background colour used in styles.css. */
+            --bg: #edf3f1;          /* faded teal background */
+            --ink: #1d3445;         /* faded marine blue, main text */
+            --ink-soft: #3f566a;    /* secondary text */
+            --gap: 1rem;
+            --pad: max(1.25rem, calc((100vw - 68rem) / 2));  /* aligns content and tiles */
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { color: inherit; }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--ink);
+            outline-offset: 3px;
+        }
+
+        /* ---------- Top bar (stays visible while scrolling) ---------- */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.9rem var(--pad);
+            background: rgba(237, 243, 241, 0.88);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+        }
+        .site-header .brand {
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            text-decoration: none;
+        }
+        .site-header nav { display: flex; gap: 1.25rem; }
+        .site-header nav a { color: var(--ink-soft); text-decoration: none; }
+        .site-header nav a:hover {
+            color: var(--ink);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* ---------- Intro ---------- */
+        .hero { padding: clamp(3rem, 10vw, 7rem) var(--pad) clamp(2.5rem, 6vw, 4rem); }
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(3.2rem, 10vw, 7.5rem);
+            line-height: 0.95;
+            font-weight: 800;
+            letter-spacing: -0.035em;
+        }
+        .hero p {
+            max-width: 34rem;
+            margin: 1.5rem 0 0;
+            font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+            color: var(--ink-soft);
+        }
+
+        /* ---------- Scroll menu ---------- */
+        .projects-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            padding: 0 var(--pad) 1rem;
+        }
+        .projects-head h2 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        .rail-controls { display: flex; gap: 0.5rem; }
+        .rail-btn {
+            display: grid;
+            place-items: center;
+            width: 2.75rem;
+            height: 2.75rem;
+            border-radius: 50%;
+            border: 1.5px solid var(--ink);
+            background: transparent;
+            color: var(--ink);
+            cursor: pointer;
+        }
+        .rail-btn:hover:not(:disabled) { background: var(--ink); color: var(--bg); }
+        .rail-btn:disabled { opacity: 0.3; cursor: default; }
+        .rail-btn svg { width: 1.1rem; height: 1.1rem; }
+
+        .rail {
+            list-style: none;
+            margin: 0;
+            padding: 0 var(--pad) 1rem;
+            display: flex;
+            gap: var(--gap);
+            overflow-x: auto;
+            scroll-snap-type: x proximity;
+            scroll-padding-inline: var(--pad);
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+        }
+        .rail::-webkit-scrollbar { display: none; }
+        .rail > li { flex: 0 0 auto; scroll-snap-align: start; }
+
+        .tile {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: clamp(16rem, 78vw, 21rem);
+            height: clamp(22rem, 56vh, 28rem);
+            padding: 1.4rem;
+            border-radius: 1.25rem;
+            background: var(--tile-bg);
+            color: var(--ink);
+            text-decoration: none;
+            transition: transform 0.25s ease;
+        }
+        .tile:hover { transform: translateY(-4px); }
+
+        .tile-tag {
+            align-self: flex-start;
+            padding: 0.2rem 0.7rem;
+            border: 1.5px solid currentColor;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .tile-art {
+            align-self: center;
+            width: 100%;
+            height: auto;
+            color: var(--tile-art);
+        }
+        .tile-title {
+            display: block;
+            font-size: 1.65rem;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+        .tile-desc {
+            display: block;
+            margin-top: 0.4rem;
+            font-size: 1rem;
+            color: var(--ink-soft);
+        }
+
+        /* Tile colours (faded versions of your teal, blue and the red used for the South) */
+        .tile--teal { --tile-bg: #cfe3de; --tile-art: #4b8a7e; }
+        .tile--blue { --tile-bg: #d9e3ec; --tile-art: #47698a; }
+        .tile--navy { --tile-bg: #1d3445; --tile-art: #82bab0; color: #edf3f1; }
+        .tile--navy .tile-desc { color: #b9ccd3; }
+        .tile--rose { --tile-bg: #efdcd6; --tile-art: #b0645a; }
+        .tile--empty {
+            --tile-bg: transparent;
+            --tile-art: #8aa3a0;
+            border: 2px dashed #8aa3a0;
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            padding: 3rem var(--pad) 2.5rem;
+            font-size: 0.95rem;
+            color: var(--ink-soft);
+        }
+        .site-footer a { margin-right: 1.25rem; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .tile { transition: none; }
+            .tile:hover { transform: none; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">Ania Latrofa</a>
+        <nav aria-label="Main">
+            <a href="#projects">Projects</a>
+            <a href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
+            <a href="https://www.github.com/ALatrofa">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Ania Latrofa</h1>
+            <p>
+                Hi, I'm Ania, a second-year student on the MPA in Data Science for Public Policy at LSE.
+                Here you'll find my personal projects, including my PP434 portfolio and final project.
+            </p>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-title">
+            <div class="projects-head">
+                <h2 id="projects-title">Explore my work</h2>
+                <div class="rail-controls">
+                    <button class="rail-btn" id="rail-prev" type="button" aria-label="Previous projects">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                    </button>
+                    <button class="rail-btn" id="rail-next" type="button" aria-label="Next projects">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <ul class="rail" id="rail">
+
+                <!-- PP434 portfolio -->
+                <li>
+                    <a class="tile tile--teal" href="portfolio.html">
+                        <span class="tile-tag">PP434</span>
+                        <svg class="tile-art" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 108 L56 106 L106 104 L156 100 L206 98 L234 96" opacity="0.35"/>
+                            <path d="M6 76 L56 70 L106 60 L156 58 L206 40 L234 36" opacity="0.6"/>
+                            <path d="M6 96 L56 88 L106 92 L156 62 L206 52 L234 30"/>
+                        </svg>
+                        <span>
+                            <strong class="tile-title">Portfolio</strong>
+                            <span class="tile-desc">Selected charts and analysis.</span>
+                        </span>
+                    </a>
+                </li>
+
+                <!-- PP434 final project -->
+                <li>
+                    <a class="tile tile--navy" href="final_project.html">
+                        <span class="tile-tag">PP434</span>
+                        <svg class="tile-art" viewBox="0 0 240 120" fill="currentColor" aria-hidden="true">
+                            <rect x="14" y="72" width="30" height="40" rx="3" opacity="0.5"/>
+                            <rect x="62" y="50" width="30" height="62" rx="3" opacity="0.65"/>
+                            <rect x="110" y="62" width="30" height="50" rx="3" opacity="0.8"/>
+                            <rect x="158" y="28" width="30" height="84" rx="3"/>
+                            <rect x="206" y="42" width="30" height="70" rx="3" opacity="0.8"/>
+                        </svg>
+                        <span>
+                            <strong class="tile-title">Final project</strong>
+                            <span class="tile-desc">Migration to the EU from non-EU countries.</span>
+                        </span>
+                    </a>
+                </li>
+
+                <!-- OTHER PROJECTS: personal work outside the course.
+                     To add another project, copy one whole <li>...</li> block, then change the
+                     href, the tag, the title and the description. -->
+                <li>
+                    <a class="tile tile--rose" href="week1.html">
+                        <span class="tile-tag">Personal</span>
+                        <svg class="tile-art" viewBox="0 0 240 120" fill="currentColor" aria-hidden="true">
+                            <circle cx="30" cy="84" r="8" opacity="0.5"/>
+                            <circle cx="70" cy="60" r="10" opacity="0.7"/>
+                            <circle cx="108" cy="92" r="6" opacity="0.5"/>
+                            <circle cx="140" cy="44" r="13"/>
+                            <circle cx="184" cy="70" r="8" opacity="0.7"/>
+                            <circle cx="214" cy="32" r="6" opacity="0.5"/>
+                        </svg>
+                        <span>
+                            <strong class="tile-title">Personal projects</strong>
+                            <span class="tile-desc">Short description of your first project.</span>
+                        </span>
+                    </a>
+                </li>
+
+                <!-- TEMPLATE for a new tile (remove the comment markers to use it):
+                <li>
+                    <a class="tile tile--teal" href="your_page.html">
+                        <span class="tile-tag">Tag</span>
+                        <span>
+                            <strong class="tile-title">Project title</strong>
+                            <span class="tile-desc">One line about it.</span>
+                        </span>
+                    </a>
+                </li>
+                -->
+
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
+        <a href="https://www.github.com/ALatrofa">GitHub</a>
+    </footer>
+
+    <script>
+        // Arrow buttons scroll the tile menu; they switch off at either end.
+        const rail = document.getElementById('rail');
+        const prev = document.getElementById('rail-prev');
+        const next = document.getElementById('rail-next');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function step() {
+            const tile = rail.querySelector('li');
+            return tile.getBoundingClientRect().width + 16;   // tile width + gap
+        }
+        function scrollRail(direction) {
+            rail.scrollBy({ left: direction * step(), behavior: reduceMotion ? 'auto' : 'smooth' });
+        }
+        function updateButtons() {
+            prev.disabled = rail.scrollLeft <= 4;
+            next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4;
+        }
+
+        prev.addEventListener('click', () => scrollRail(-1));
+        next.addEventListener('click', () => scrollRail(1));
+        rail.addEventListener('scroll', updateButtons, { passive: true });
+        window.addEventListener('resize', updateButtons);
+        updateButtons();
+    </script>
+
+</body>
+</html>

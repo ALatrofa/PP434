@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PP434 Portfolio | Ania Latrofa</title>
+
+    <!-- Turns on the scroll effects only when JavaScript works, so content never stays hidden -->
+    <script>document.documentElement.classList.add('js');</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Vega-Lite packages used to draw the charts -->
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <!-- This page is self-contained, so it does not load styles.css -->
+    <style>
+        :root {
+            --bg: #edf3f1;          /* faded teal background (same as the home page) */
+            --ink: #1d3445;         /* faded marine blue, main text */
+            --ink-soft: #3f566a;    /* secondary text */
+            --teal: #82bab0;        /* accent used for the CC labels */
+            --line: rgba(29, 52, 69, 0.14);
+            --header: 3.6rem;       /* height of the top bar */
+            --pad: max(1.25rem, calc((100vw - 76rem) / 2));
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { color: inherit; }
+        a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+        /* ---------- Top bar ---------- */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: var(--header);
+            padding: 0 var(--pad);
+            background: rgba(237, 243, 241, 0.92);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+        }
+        .site-header .brand { font-weight: 800; letter-spacing: -0.01em; text-decoration: none; }
+        .site-header nav { display: flex; gap: 1.25rem; }
+        .site-header nav a { color: var(--ink-soft); text-decoration: none; }
+        .site-header nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+        .site-header .jump { display: none; }   /* shown on phones only, where the side menu is hidden */
+
+        /* ---------- Intro ---------- */
+        .hero { padding: clamp(2.5rem, 7vw, 5rem) var(--pad) clamp(1.5rem, 3vw, 2rem); }
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(2.8rem, 8vw, 6rem);
+            line-height: 0.98;
+            font-weight: 800;
+            letter-spacing: -0.035em;
+        }
+        .hero p {
+            max-width: 36rem;
+            margin: 1.25rem 0 0;
+            font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+            color: var(--ink-soft);
+        }
+
+        /* ---------- Two-column layout: menu + text on the left, chart on the right ---------- */
+        .layout {
+            display: grid;
+            grid-template-columns: minmax(17rem, 25rem) minmax(0, 1fr);
+            gap: clamp(1.5rem, 4vw, 4rem);
+            margin: 0 var(--pad);
+        }
+        .left { min-width: 0; }
+
+        /* Menu: stays at the top of the left column while the text scrolls underneath */
+        .menu {
+            position: sticky;
+            top: var(--header);
+            z-index: 5;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 0;
+            background: var(--bg);
+        }
+        .menu a {
+            padding: 0.25rem 0.9rem;
+            border: 1.5px solid var(--ink);
+            border-radius: 999px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .menu a:hover { background: rgba(29, 52, 69, 0.08); }
+        .menu a.is-active { background: var(--ink); color: var(--bg); }
+        .menu-count { margin-left: auto; font-size: 0.9rem; color: var(--ink-soft); }
+
+        /* Text blocks: one per chart */
+        .step {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 80vh;
+            padding: 2rem 0;
+            scroll-margin-top: calc(var(--header) + 3.5rem);
+        }
+        .js .step { opacity: 0.35; transition: opacity 0.4s ease; }
+        .js .step.is-active { opacity: 1; }
+
+        .step-label {
+            margin: 0 0 0.75rem;
+            font-size: clamp(2.6rem, 5vw, 3.8rem);
+            line-height: 1;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            color: var(--teal);
+            -webkit-text-stroke: 1px var(--ink);
+        }
+        .step h3 {
+            margin: 0;
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+        .step p { margin: 0.75rem 0 0; color: var(--ink-soft); }
+        .step ul { margin: 0.5rem 0 0; padding-left: 1.2rem; color: var(--ink-soft); }
+        .step li { margin-top: 0.35rem; }
+        .step p a { text-decoration: underline; text-underline-offset: 3px; }
+        .step .step-label { margin: 0 0 0.75rem; color: var(--teal); }
+
+        /* Chart area: stays in view on the right; the chart changes as the text scrolls */
+        .stage {
+            position: sticky;
+            top: calc(var(--header) + 1rem);
+            align-self: start;
+            display: grid;
+            align-items: center;
+            height: calc(100vh - var(--header) - 2rem);
+            padding-left: clamp(1rem, 2.5vw, 2rem);
+            border-left: 1px solid var(--line);
+            overflow: auto;
+        }
+        .stage-fig {
+            grid-area: 1 / 1;
+            width: 100%;
+            margin: 0;
+            overflow-x: auto;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+        }
+        .stage-fig.is-active {
+            opacity: 1;
+            visibility: visible;
+            transition-delay: 0s;
+        }
+        .stage-fig .vega-embed { width: 100%; }
+
+        /* ---------- CC4, step 7: the original picture ---------- */
+        .stage-fig img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: calc(100vh - var(--header) - 8rem);
+            object-fit: contain;
+            object-position: left top;
+        }
+        .caption { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
+
+        /* ---------- CC4, step 8: replication and improved version ---------- */
+        /* Side by side when there is room (about 30rem each), stacked when there is not */
+        .duo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+            gap: 1.5rem;
+            align-self: start;
+        }
+        .panel { min-width: 0; }
+        .placeholder {
+            display: grid;
+            place-items: center;
+            min-height: 14rem;
+            margin: 0;
+            padding: 1rem;
+            border: 2px dashed rgba(29, 52, 69, 0.3);
+            border-radius: 1rem;
+            color: var(--ink-soft);
+            text-align: center;
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            padding: 3rem var(--pad) 2.5rem;
+            color: var(--ink-soft);
+            font-size: 0.95rem;
+        }
+        .site-footer a { margin-right: 1.25rem; }
+
+        /* ---------- Phones: chart stays at the top, text scrolls under it ---------- */
+        @media (max-width: 52rem) {
+            .layout { grid-template-columns: 1fr; gap: 0; }
+            .menu { display: none; }
+            .stage {
+                order: -1;
+                top: var(--header);
+                z-index: 6;
+                height: 52vh;
+                padding: 0.5rem 0;
+                background: var(--bg);
+                border-left: 0;
+                border-bottom: 1px solid var(--line);
+            }
+            .step { min-height: 55vh; scroll-margin-top: calc(var(--header) + 52vh + 1rem); }
+            .stage-fig img { max-height: calc(52vh - 4rem); }
+            .duo { grid-template-columns: 1fr; }
+            .site-header .jump { display: inline; }
+            .site-header .ext { display: none; }
+            .site-header nav { gap: 1rem; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .js .step, .stage-fig { transition: none; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">Ania Latrofa</a>
+        <nav aria-label="Main">
+            <a class="jump" href="#step-1">CC1</a>
+            <a class="jump" href="#step-3">CC2</a>
+            <a class="jump" href="#step-5">CC3</a>
+            <a class="jump" href="#step-7">CC4</a>
+            <a class="jump" href="#step-9">CC5</a>
+            <a class="ext" href="index.html">Home</a>
+            <a class="ext" href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
+            <a class="ext" href="https://www.github.com/ALatrofa">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>PP434 Portfolio</h1>
+            <p>
+                Charts and analysis from PP434, made with Python and Vega-Lite.
+                Each chart cites its own data source.
+            </p>
+        </section>
+
+        <div class="layout">
+
+            <!-- ============ LEFT: menu + text ============ -->
+            <div class="left">
+
+                <!-- MENU. Each link jumps to the first text block of that group.
+                     NEW GROUP? Add a link, e.g. <a href="#step-9" data-group="cc5">CC5</a> -->
+                <nav class="menu" aria-label="Chapters">
+                    <a href="#step-1" data-group="cc1">CC1</a>
+                    <a href="#step-3" data-group="cc2">CC2</a>
+                    <a href="#step-5" data-group="cc3">CC3</a>
+                    <a href="#step-7" data-group="cc4">CC4</a>
+                    <a href="#step-9" data-group="cc5">CC5</a>
+                    <span class="menu-count" id="menu-count" aria-live="polite"></span>
+                </nav>
+
+                <!-- TEXT BLOCKS. data-chart must match the id of a chart on the right,
+                     and data-group the group in the menu. -->
+                <section class="step" id="step-1" data-chart="Location1" data-group="cc1">
+                    <p class="step-label">CC1</p>
+                    <h3>GDP and Life Expectancy</h3>
+                    <p>
+                        The first graph looks at the relationship between GDP and life expectancy.
+                        The data is from the World Bank (countries' GDP) and the UN Population Prospects 2022 (life expectancy).
+                    </p>
+                </section>
+
+                <section class="step" id="step-2" data-chart="Location2" data-group="cc1">
+                    <h3>GDP Per Capita in selected countries</h3>
+                    <p>
+                        The following graph shows a time series of GDP per capita in 6 selected countries:
+                        China, DRC, India, Nigeria, UK and US.
+                        The analysis covers each year from 1990 to 2022.
+                    </p>
+                </section>
+
+                <section class="step" id="step-3" data-chart="Location3" data-group="cc2">
+                    <p class="step-label">CC2</p>
+                    <h3>Wine Consumption in Italy</h3>
+                    <p>
+                        The following graph shows the trend of wine consumption in Italy from 2006 to 2022,
+                        as a percentage of the total population over 11.
+                    </p>
+                </section>
+
+                <section class="step" id="step-4" data-chart="Location4" data-group="cc2">
+                    <h3>Japan Exports and Imports</h3>
+                    <p>
+                        The graph shows the trends of exports and imports in Japan, from 2000 to 2024.
+                        As shown by the net trade columns, the country has experienced some fluctuations
+                        in its trade balance over the years, often negative in recent years.
+                    </p>
+                </section>
+
+                <section class="step" id="step-5" data-chart="Location5" data-group="cc3">
+                    <p class="step-label">CC3</p>
+                    <h3>Italy–EU Comparison of Young People's Pay</h3>
+                    <p>
+                        This graph compares the mean hourly earnings of young people (under 30s) in Italy vs in the other 27 EU countries.
+                        The pay has also been adjusted for prices (PPS), and comes from the Eurostat Structure of earnings survey. In 2006 young
+                        Italians used to earn above EU average until 2014, as wages did not grow with the same intensity as they did in most of the EU.
+                        The survey covers young employees of all education levels.
+                    </p>
+                </section>
+
+                <section class="step" id="step-6" data-chart="Location6" data-group="cc3">
+                    <h3>Italian Graduates Emigration</h3>
+                    <p>
+                        The graph shows the percentage of Italian citizens, between the ages of 25 and 34, that emigrate abroad.
+                        The amount increase from 2013 to 2025, with a peak in 2023 (source: ISTAT).
+                        It can be argued that the low wages offered to young graduates in Italy are a push factor for emigration,
+                        especially in light of better opportunities elsewhere in Europe.
+                    </p>
+                </section>
+
+                <!-- CC4, step 7: the original picture -->
+                <section class="step" id="step-7" data-chart="Location7" data-group="cc4">
+                    <p class="step-label">CC4</p>
+                    <h3>Migration Graph</h3>
+                    <p>
+                        This section reviews a chart by Our World in Data on the total number of international immigrants,
+                        (people who live in a country they were not born in), in 2024.
+                        The first graph is an image from Our World in Data's website
+                        (<a href="https://ourworldindata.org/grapher/migrant-stock-total?time=2024" target="_blank" rel="noopener">chart</a>).
+                    </p>
+                </section>
+
+                <!-- CC4, step 8: your two graphs -->
+                <section class="step" id="step-8" data-chart="Location8" data-group="cc4">
+                    <h3>Replication and New Version</h3>
+                    <p>These two are graphs made by me:</p>
+                    <ul>
+                        <li>The graph above replicates the original.</li>
+                        <li>The graph below shows the same data and keeps the overall style, with minor improvements that I believe to be useful: I used the realistic
+                            world map, and I added the option to use arrows to visualize migration flows from one country to another (multiple as well).
+                        </li>
+                    </ul>
+                </section>
+                <section class="step" id="step-9" data-chart="Location9" data-group="cc5">
+    <p class="step-label">CC5</p>
+    <h3>Accessing data: a live API</h3>
+    <p>
+        This chart shows the temperature of Longyearbyen (Svalbard) live from the Open-Meteo API.
+        Svalbard is one of the fastest-warming places on Earth, as the increase in average yearly temperatures show.
+    </p>
+</section>
+
+            </div>
+
+            <!-- ============ RIGHT: charts (one visible at a time) ============ -->
+            <div class="stage" aria-live="polite">
+                <figure class="stage-fig" id="Location1"></figure>
+                <figure class="stage-fig" id="Location2"></figure>
+                <figure class="stage-fig" id="Location3"></figure>
+                <figure class="stage-fig" id="Location4"></figure>
+                <figure class="stage-fig" id="Location5"></figure>
+                <figure class="stage-fig" id="Location6"></figure>
+
+                <!-- Step 7: the original picture -->
+                <figure class="stage-fig" id="Location7">
+                    <a href="cc4/migrant-stock-total.png" target="_blank" rel="noopener">
+    <img src="cc4/migrant-stock-total.png"
+                             alt="Our World in Data chart of the total number of international immigrants in 2024: people living in a country they were not born in">
+                    </a>
+                    <p class="caption">Original: Our World in Data. Data: United Nations Department of Economic and Social Affairs (2024), with minor processing by Our World in Data. Licensed under CC BY. Click the image to open it in full size.</p>
+                </figure>
+
+                <!-- Step 8: your replication and your improved version -->
+                <div class="stage-fig duo" id="Location8">
+                    <div class="panel">
+                        <!-- Your replication. Either a picture made in Python:
+                             <a href="replication.png" target="_blank" rel="noopener"><img src="replication.png" alt="..."></a>
+                             or an Altair chart saved as json (then add it to the "charts" list in the script). -->
+                        <div id="Location8a"><p class="placeholder">My replication will go here.</p></div>
+                        <p class="caption">My replication of the map. Data: United Nations Department of Economic and Social Affairs, International Migrant Stock 2024. Hover over a country for its number.</p>
+                    </div>
+                    <div class="panel">
+                        <div id="Location8b"><p class="placeholder">My improved version will go here.</p></div>
+                        <p class="caption">My improved version: click two or more countries to see how many people born in one live in the other (people living abroad, not yearly moves). Drag to move, zoom with the slider or Ctrl/⌘ + scroll, double-click to reset. Data: United Nations Department of Economic and Social Affairs, International Migrant Stock 2024.</p>
+                    </div>
+                </div>
+                <figure class="stage-fig" id="Location9">
+    <div id="Location9a"></div>
+    <p class="caption"><strong>URL:</strong> <code>https://archive-api.open-meteo.com/v1/archive?latitude=78.22&amp;longitude=15.65&amp;start_date=1950-01-01&amp;end_date=2025-12-31&amp;daily=temperature_2m_mean&amp;timezone=auto</code></p>
+    <p class="caption">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>.</p>
+</figure>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html">Home</a>
+        <a href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
+        <a href="https://www.github.com/ALatrofa">GitHub</a>
+    </footer>
+
+    <script>
+        // 1) Charts: each line is "figure id": "json file next to this page".
+        //    (The picture in step 7 is not listed here: it is placed directly in the HTML above.)
+        const charts = {
+    "Location1": "cc1/wk1_chart1_new.json",
+    "Location2": "cc1/gdp_pc_chart.json",
+    "Location3": "cc2/wine_cons_chart.json",
+    "Location4": "cc2/jpn_ex_im.json",
+    "Location5": "cc3/ita_eu_wages.json",
+    "Location6": "cc3/grad_leaving_ita.json",
+    "Location8a": "cc4/migration_copy.json",
+    "Location8b": "cc4/migration_improved.json",
+    "Location9a": "cc5/longyearbyen_temperature.json"
+};
+
+        for (const [id, spec] of Object.entries(charts)) {
+            const el = document.getElementById(id);
+            if (!el) { continue; }
+            el.textContent = '';   // clears the "will go here" text before the chart is drawn
+            vegaEmbed('#' + id, spec).catch((error) => {
+                console.error('Could not load ' + spec, error);
+                // shows the reason in the box, so you can see what is wrong without opening the console
+                const note = document.createElement('p');
+                note.className = 'placeholder';
+                note.textContent = 'Could not load ' + spec + ': ' + (error && error.message ? error.message : error);
+                el.replaceChildren(note);
+            });
+        }
+
+        // 2) Scrolling: the text block in the middle of the screen decides which chart
+        //    is shown, which menu button is highlighted and the "1 / 7" counter.
+        const steps = [...document.querySelectorAll('.step')];
+        const figs = [...document.querySelectorAll('.stage-fig')];
+        const pills = [...document.querySelectorAll('.menu a[data-group]')];
+        const count = document.getElementById('menu-count');
+
+        function activate(step) {
+            steps.forEach((s) => s.classList.toggle('is-active', s === step));
+            figs.forEach((f) => f.classList.toggle('is-active', f.id === step.dataset.chart));
+            pills.forEach((p) => {
+                const on = p.dataset.group === step.dataset.group;
+                p.classList.toggle('is-active', on);
+                if (on) { p.setAttribute('aria-current', 'true'); } else { p.removeAttribute('aria-current'); }
+            });
+            count.textContent = (steps.indexOf(step) + 1) + ' / ' + steps.length;
+        }
+
+        activate(steps[0]);
+
+        if ('IntersectionObserver' in window) {
+            // On phones the chart covers the top of the screen, so the "reading band" sits lower.
+            const phone = window.matchMedia('(max-width: 52rem)').matches;
+            const band = phone ? '-72% 0px -14% 0px' : '-42% 0px -42% 0px';
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) { activate(entry.target); }
+                });
+            }, { rootMargin: band, threshold: 0 });
+            steps.forEach((s) => observer.observe(s));
+        }
+    </script>
+
+</body>
+</html>

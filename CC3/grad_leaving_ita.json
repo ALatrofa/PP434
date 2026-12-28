@@ -1,0 +1,85 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Young Italians who emigrate are increasingly graduates",
+    "subtitle": [
+      "Share with at least a degree among Italian citizens aged 25-34 leaving Italy, %",
+      "Source: ISTAT, Migrazioni interne e internazionali della popolazione residente",
+      "(reports 2022-23 and 2024-25). 2013-2022: 132,000 graduates among 352,000",
+      "young emigrants; net loss of 87,000 young graduates after returns"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": "container",
+  "height": 300,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "data": {
+    "values": [
+      {"year": 2013, "share": 30.5},
+      {"year": 2014, "share": 31.4},
+      {"year": 2015, "share": 32.9},
+      {"year": 2016, "share": 32.5},
+      {"year": 2017, "share": 32.9},
+      {"year": 2018, "share": 33.3},
+      {"year": 2019, "share": 38.7},
+      {"year": 2020, "share": 45.6},
+      {"year": 2021, "share": 45.7},
+      {"year": 2022, "share": 50.6},
+      {"year": 2023, "share": 50.9},
+      {"year": 2024, "share": 45.9},
+      {"year": 2025, "share": 45.6}
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [2006, 2025], "padding": 26},
+      "axis": {"values": [2006, 2010, 2014, 2018, 2022, 2025], "format": "d", "grid": false, "labelAngle": 0, "ticks": false}
+    },
+    "y": {
+      "field": "share",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [0, 60], "nice": false},
+      "axis": {
+        "format": "d",
+        "labelExpr": "datum.value + '%'",
+        "gridOpacity": 0.4,
+        "tickSize": 3,
+        "labelFontSize": 11,
+        "ticks": false,
+        "labelPadding": 5
+      }
+    }
+  },
+  "layer": [
+    {"mark": {"type": "area", "color": "#5fa89c", "opacity": 0.18, "clip": true}},
+    {
+      "mark": {
+        "type": "line",
+        "color": "#1d3445",
+        "strokeWidth": 3,
+        "point": {"filled": true, "size": 70, "color": "#1d3445"},
+        "clip": true
+      },
+      "encoding": {
+        "tooltip": [
+          {"field": "year", "type": "quantitative", "title": "Year", "format": "d"},
+          {
+            "field": "share",
+            "type": "quantitative",
+            "title": "Graduates among emigrants aged 25-34 (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    }
+  ]
+}
