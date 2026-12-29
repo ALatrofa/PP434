@@ -1,0 +1,71 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Tax revenue as a share of GDP",
+    "subtitle": ["General government tax revenue, % of GDP, 2016 to 2025 (UK to 2024)", "Source: Global Macro Database, scraped"],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black",
+    "frame": "bounds"
+  },
+  "width": "container",
+  "height": 330,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 12, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "data": {
+    "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC5/global_macro_tax_tidy.csv",
+    "format": {"type": "csv", "parse": {"year": "number", "value": "number"}}
+  },
+  "transform": [
+    {
+      "filter": "datum.variable == 'tax_pct_gdp' && lower(toString(datum.is_forecast)) == 'false' && datum.year >= 2016 && datum.year <= 2025"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"domain": [2016, 2025]},
+      "axis": {"format": "d", "grid": false, "labelAngle": 0, "values": [2016, 2018, 2020, 2022, 2024]}
+    },
+    "y": {
+      "field": "value",
+      "type": "quantitative",
+      "title": null,
+      "scale": {"zero": false},
+      "axis": {"labelExpr": "datum.value + '%'", "gridOpacity": 0.4, "ticks": false, "tickCount": 5}
+    },
+    "color": {
+      "field": "country",
+      "type": "nominal",
+      "title": null,
+      "sort": ["Italy", "Germany", "France", "United Kingdom"],
+      "scale": {
+        "domain": ["Italy", "Germany", "France", "United Kingdom"],
+        "range": ["#5fa89c", "#1d3445", "#c98a7f", "#b0a05f"]
+      },
+      "legend": {
+        "orient": "top",
+        "direction": "horizontal",
+        "symbolType": "stroke",
+        "symbolStrokeWidth": 3,
+        "labelFontSize": 12
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {"type": "line", "strokeWidth": 3, "point": {"filled": true, "size": 50}},
+      "encoding": {
+        "tooltip": [
+          {"field": "country", "title": "Country"},
+          {"field": "year", "type": "quantitative", "title": "Year", "format": "d"},
+          {"field": "value", "type": "quantitative", "title": "Tax revenue (% of GDP)", "format": ".1f"}
+        ]
+      }
+    }
+  ]
+}

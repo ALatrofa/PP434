@@ -395,6 +395,13 @@
                     </p>
                 </section>
 
+                <!-- CC5, scraper task: a chart from the scraped data, a comment (25 words at most) and the Colab notebook -->
+                <section class="step" id="step-cc5b" data-chart="LocationCC5b" data-group="CC5">
+                    <h3>Scraping a Website: Tax Revenue</h3>
+                    <p>[Write your comment here: 25 words at most.]</p>
+                    <p><a href="https://colab.research.google.com/drive/1z-fFo2BHNiKRQ1FxHld_RmjvaF6d2_lE?usp=sharing" target="_blank" rel="noopener">Google Colab notebook (public)</a></p>
+                </section>
+
                 <!-- CC6: the dashboard is its own page -->
                 <section class="step" id="step-cc6" data-chart="LocationCC6" data-group="CC6">
                     <p class="step-label">CC6</p>
@@ -465,7 +472,7 @@
                     <h3>Migration Corridors: Machine Learning</h3>
                     <p><strong>Hypothesis:</strong> [Write your hypothesis here: 25 words at most.]</p>
                     <p><strong>What I find:</strong> [Write your comment here: 25 words at most.]</p>
-                    <p><a href="https://colab.research.google.com/drive/1exZNJPoRBZiYEk06cxtVkVnIuFJAIaY7?usp=sharing" target="_blank" rel="noopener">Google Colab notebook (public)</a></p>
+                    <p><a href="YOUR_COLAB_LINK_CC10" target="_blank" rel="noopener">Google Colab notebook (public)</a></p>
                 </section>
 
             </div>
@@ -509,6 +516,9 @@
                     <p class="caption"><strong>Full URL used:</strong> <code>https://archive-api.open-meteo.com/v1/archive?latitude=78.22&amp;longitude=15.65&amp;start_date=1950-01-01&amp;end_date=2025-12-31&amp;daily=temperature_2m_mean&amp;timezone=auto</code></p>
                     <p class="caption">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>.</p>
                 </figure>
+
+                <!-- CC5 scraper: the chart is drawn into this figure -->
+                <figure class="stage-fig" id="LocationCC5b"></figure>
 
                 <!-- Step CC6: a card that opens the dashboard page -->
                 <figure class="stage-fig" id="LocationCC6">
@@ -557,6 +567,7 @@
             "Location8a": "CC4/migration_copy.json",
             "Location8b": "CC4/migration_improved.json",
             "Location9a": "CC5/longyearbyen_temperature.json",
+            "LocationCC5b": "CC5/tax_gdp.json",
             "Location10": "CC7/gm_rail_stations_map.json",
             "Location11": "CC7/uk_unemployment_map.json",
             "Location12": "CC8/bread_price_map.json",
@@ -582,7 +593,7 @@
         }
 
         // 2) Scrolling: the text block in the middle of the screen decides which chart
-        //    is shown, which menu button is highlighted and the "1 / 18" counter.
+        //    is shown, which menu button is highlighted and the "1 / 19" counter.
         const steps = [...document.querySelectorAll('.step')];
         const figs = [...document.querySelectorAll('.stage-fig')];
         const pills = [...document.querySelectorAll('.menu a[data-group]')];
