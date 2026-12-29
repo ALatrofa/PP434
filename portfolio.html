@@ -187,6 +187,13 @@
         .caption { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
         .caption code { word-break: break-all; }
 
+        /* ---------- CC9: the dropdown and the buttons under an interactive chart ---------- */
+        .stage-fig .vega-bindings { margin: 0.6rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+        .stage-fig .vega-bindings .vega-bind { display: block; margin: 0.35rem 0; }
+        .stage-fig .vega-bindings .vega-bind-name { margin-right: 0.5rem; font-weight: 600; }
+        .stage-fig .vega-bindings select, .stage-fig .vega-bindings input { font: inherit; color: var(--ink); }
+        .stage-fig .vega-bindings label { margin-right: 0.8rem; }
+
         /* ---------- CC6: the card that opens the dashboard page ---------- */
         .open-card {
             display: block;
@@ -271,6 +278,7 @@
             <a class="jump" href="#step-cc6">CC6</a>
             <a class="jump" href="#step-10">CC7</a>
             <a class="jump" href="#step-12">CC8</a>
+            <a class="jump" href="#step-14">CC9</a>
             <a class="ext" href="index.html">Home</a>
             <a class="ext" href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
             <a class="ext" href="https://www.github.com/ALatrofa">GitHub</a>
@@ -302,6 +310,7 @@
                     <a href="#step-cc6" data-group="CC6">CC6</a>
                     <a href="#step-10" data-group="CC7">CC7</a>
                     <a href="#step-12" data-group="CC8">CC8</a>
+                    <a href="#step-14" data-group="CC9">CC9</a>
                     <span class="menu-count" id="menu-count" aria-live="polite"></span>
                 </nav>
 
@@ -423,6 +432,23 @@
                     <h3>Bread Prices: Then and Now</h3>
                 </section>
 
+                <!-- CC9: two interactive charts (a dropdown and year buttons; a base-year control and a clickable legend) -->
+                <section class="step" id="step-14" data-chart="Location14" data-group="CC9">
+                    <p class="step-label">CC9</p>
+                    <h3>Where Do Non-EU Migrants Come From?</h3>
+                    <p>
+                        Pick an EU country and a year to see the ten largest groups of people living there who were born outside the EU.
+                        Data: UN DESA, International Migrant Stock 2024.
+                    </p>
+                </section>
+
+                <section class="step" id="step-15" data-chart="Location15" data-group="CC9">
+                    <h3>How Fast Is the Non-EU-Born Population Growing?</h3>
+                    <p>
+                        Choose a base year to re-index each country to 100, and click countries in the legend to compare them.
+                    </p>
+                </section>
+
             </div>
 
             <!-- ============ RIGHT: charts (one visible at a time) ============ -->
@@ -480,6 +506,10 @@
                 <!-- CC8: the two price charts are drawn into these figures -->
                 <figure class="stage-fig" id="Location12"></figure>
                 <figure class="stage-fig" id="Location13"></figure>
+
+                <!-- CC9: the two interactive charts are drawn into these figures -->
+                <figure class="stage-fig" id="Location14"></figure>
+                <figure class="stage-fig" id="Location15"></figure>
             </div>
 
         </div>
@@ -507,7 +537,9 @@
             "Location10": "CC7/gm_rail_stations_map.json",
             "Location11": "CC7/uk_unemployment_map.json",
             "Location12": "CC8/bread_price_map.json",
-            "Location13": "CC8/bread_growth_chart.json"
+            "Location13": "CC8/bread_growth_chart.json",
+            "Location14": "CC9/eu_origins_explorer.json",
+            "Location15": "CC9/eu_nonEU_born_index.json"
         };
 
         for (const [id, spec] of Object.entries(charts)) {
@@ -525,7 +557,7 @@
         }
 
         // 2) Scrolling: the text block in the middle of the screen decides which chart
-        //    is shown, which menu button is highlighted and the "1 / 14" counter.
+        //    is shown, which menu button is highlighted and the "1 / 16" counter.
         const steps = [...document.querySelectorAll('.step')];
         const figs = [...document.querySelectorAll('.stage-fig')];
         const pills = [...document.querySelectorAll('.menu a[data-group]')];
