@@ -1,0 +1,97 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": {"expr": "'People born outside the EU, ' + base + ' = 100'"},
+    "subtitle": [
+      "Ten EU countries. Click a country in the legend; pick the base year below",
+      "Source: UN DESA, International Migrant Stock 2024"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black",
+    "frame": "bounds"
+  },
+  "width": 470,
+  "height": 300,
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "params": [
+    {
+      "name": "base",
+      "value": 2000,
+      "bind": {"input": "radio", "options": [1990, 1995, 2000, 2005, 2010, 2015, 2020], "name": "Base year: "}
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC9/eu_nonEU_born.csv",
+    "format": {"type": "csv", "parse": {"year": "number", "total_non_eu": "number"}}
+  },
+  "transform": [
+    {
+      "filter": "indexof([\"Germany\", \"Spain\", \"France\", \"Italy\", \"Netherlands\", \"Sweden\", \"Poland\", \"Belgium\", \"Greece\", \"Austria\"], datum.destination) >= 0 && datum.year >= base"
+    },
+    {
+      "window": [{"op": "first_value", "field": "total_non_eu", "as": "first"}],
+      "groupby": ["destination"],
+      "sort": [{"field": "year"}],
+      "frame": [null, null]
+    },
+    {"calculate": "datum.total_non_eu / datum.first * 100", "as": "rebased"}
+  ],
+  "layer": [
+    {
+      "mark": {"type": "rule", "strokeDash": [4, 4], "color": "#6f8196", "opacity": 0.6},
+      "encoding": {"y": {"datum": 100}}
+    },
+    {
+      "mark": {"type": "line", "strokeWidth": 2.5, "point": {"filled": true, "size": 45}},
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"nice": false, "padding": 8},
+          "axis": {"format": "d", "grid": false, "labelAngle": 0, "values": [1990, 1995, 2000, 2005, 2010, 2015, 2020, 2024]}
+        },
+        "y": {
+          "field": "rebased",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"zero": false},
+          "axis": {"format": ",.0f", "gridOpacity": 0.4, "ticks": false}
+        },
+        "color": {
+          "field": "destination",
+          "type": "nominal",
+          "title": null,
+          "sort": ["Germany", "Spain", "France", "Italy", "Netherlands", "Sweden", "Poland", "Belgium", "Greece", "Austria"],
+          "scale": {
+            "domain": ["Germany", "Spain", "France", "Italy", "Netherlands", "Sweden", "Poland", "Belgium", "Greece", "Austria"],
+            "range": [
+              "#1d3445",
+              "#5fa89c",
+              "#c98a7f",
+              "#5b8db0",
+              "#8a7fb0",
+              "#b0a05f",
+              "#7a8f6a",
+              "#a05f6e",
+              "#6f8196",
+              "#c9a46a"
+            ]
+          },
+          "legend": {"orient": "right", "symbolType": "stroke", "labelFontSize": 12, "symbolStrokeWidth": 3}
+        },
+        "opacity": {"condition": {"param": "pick", "value": 1}, "value": 0.12},
+        "tooltip": [
+          {"field": "destination", "title": "Country"},
+          {"field": "year", "type": "quantitative", "title": "Year", "format": "d"},
+          {"field": "total_non_eu", "type": "quantitative", "title": "People born outside the EU", "format": ","},
+          {"field": "rebased", "type": "quantitative", "title": "Index", "format": ",.0f"}
+        ]
+      },
+      "params": [{"name": "pick", "select": {"type": "point", "fields": ["destination"]}, "bind": "legend"}]
+    }
+  ]
+}

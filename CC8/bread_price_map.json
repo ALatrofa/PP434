@@ -3,7 +3,7 @@
   "title": {
     "text": "The price of a loaf of bread",
     "subtitle": [
-      "Median price of a large unsliced white loaf, latest year",
+      "Average price of a large unsliced white loaf, latest year",
       "Source: ONS price quotes (LRPD); ONS ITL1 boundaries"
     ],
     "subtitleFontSize": 11,
@@ -11,7 +11,7 @@
     "color": "black"
   },
   "width": 460,
-  "height": 430,
+  "height": 540,
   "autosize": {"type": "fit", "contains": "padding"},
   "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
   "background": null,
@@ -39,12 +39,13 @@
             "titleFontSize": 11,
             "labelFontSize": 11,
             "titleLimit": 260,
-            "labelExpr": "'£' + format(datum.value, '.2f')"
+            "labelExpr": "'£' + format(datum.value, '.2f')",
+            "tickCount": 4
           }
         },
         "tooltip": [
           {"field": "region", "title": "Region"},
-          {"field": "latest_price", "type": "quantitative", "title": "Median loaf (£)", "format": ".2f"},
+          {"field": "latest_price", "type": "quantitative", "title": "Average loaf (£)", "format": ".2f"},
           {"field": "latest_year", "type": "quantitative", "title": "Year", "format": "d"},
           {"field": "n_latest", "type": "quantitative", "title": "Price quotes", "format": ","}
         ]
@@ -83,7 +84,7 @@
     {
       "mark": {
         "type": "text",
-        "fontSize": 11,
+        "fontSize": 10,
         "fontWeight": "bold",
         "color": "#ffffff",
         "stroke": "#ffffff",
@@ -130,7 +131,7 @@
       }
     },
     {
-      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold", "color": "#1d3445", "clip": true},
+      "mark": {"type": "text", "fontSize": 10, "fontWeight": "bold", "color": "#1d3445", "clip": true},
       "transform": [
         {
           "lookup": "properties.code",
@@ -179,7 +180,7 @@
         "baseline": "top",
         "dx": 4,
         "dy": 4,
-        "fontSize": 11,
+        "fontSize": 10,
         "lineHeight": 14,
         "color": "#3f566a",
         "clip": false

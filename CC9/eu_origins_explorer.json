@@ -1,0 +1,124 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": {"expr": "'Non-EU migrants in ' + country + ', ' + yr"},
+    "subtitle": [
+      "Top 10 countries of birth outside the EU. Pick a country and a year below",
+      "Source: UN DESA, International Migrant Stock 2024"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black",
+    "frame": "bounds"
+  },
+  "width": 470,
+  "height": 280,
+  "padding": {"left": 5, "top": 5, "right": 40, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "params": [
+    {
+      "name": "country",
+      "value": "Italy",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Austria",
+          "Belgium",
+          "Bulgaria",
+          "Croatia",
+          "Cyprus",
+          "Czechia",
+          "Denmark",
+          "Estonia",
+          "Finland",
+          "France",
+          "Germany",
+          "Greece",
+          "Hungary",
+          "Ireland",
+          "Italy",
+          "Latvia",
+          "Lithuania",
+          "Luxembourg",
+          "Malta",
+          "Netherlands",
+          "Poland",
+          "Portugal",
+          "Romania",
+          "Slovakia",
+          "Slovenia",
+          "Spain",
+          "Sweden"
+        ],
+        "name": "Country: "
+      }
+    },
+    {
+      "name": "yr",
+      "value": 2024,
+      "bind": {"input": "radio", "options": [1990, 1995, 2000, 2005, 2010, 2015, 2020, 2024], "name": "Year: "}
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC9/eu_origins.csv",
+    "format": {"type": "csv", "parse": {"year": "number", "rank": "number", "migrants": "number", "total_non_eu": "number"}}
+  },
+  "transform": [{"filter": "datum.destination == country && datum.year == yr"}],
+  "encoding": {
+    "y": {
+      "field": "origin",
+      "type": "nominal",
+      "sort": {"field": "rank", "op": "min", "order": "ascending"},
+      "title": null,
+      "axis": {"ticks": false, "domain": false, "labelFontSize": 11, "labelPadding": 6, "labelLimit": 170}
+    },
+    "x": {
+      "field": "migrants",
+      "type": "quantitative",
+      "title": null,
+      "axis": {"format": "~s", "gridOpacity": 0.4, "ticks": false}
+    }
+  },
+  "layer": [
+    {
+      "mark": {"type": "bar", "color": "#5fa89c", "cornerRadiusEnd": 2},
+      "encoding": {
+        "tooltip": [
+          {"field": "origin", "title": "Born in"},
+          {"field": "destination", "title": "Living in"},
+          {"field": "year", "type": "quantitative", "title": "Year", "format": "d"},
+          {"field": "migrants", "type": "quantitative", "title": "People", "format": ","}
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "calculate": "datum.migrants >= 1000000 ? format(datum.migrants / 1000000, '.2f') + 'M' : format(round(datum.migrants / 1000), ',') + 'k'",
+          "as": "label"
+        }
+      ],
+      "mark": {"type": "text", "align": "left", "dx": 4, "fontSize": 11, "color": "#3f566a", "clip": false},
+      "encoding": {"text": {"field": "label", "type": "nominal"}}
+    },
+    {
+      "transform": [
+        {"filter": "datum.rank == 1"},
+        {
+          "calculate": "'All countries outside the EU: ' + format(datum.total_non_eu / 1000000, '.2f') + ' million'",
+          "as": "note"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "bottom",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "color": "#1d3445"
+      },
+      "encoding": {"x": {"value": 470}, "y": {"value": 276}, "text": {"field": "note", "type": "nominal"}}
+    }
+  ]
+}

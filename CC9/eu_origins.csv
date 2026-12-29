@@ -1,0 +1,2148 @@
+destination,year,rank,origin,migrants,total_non_eu
+Austria,1990,1,Bosnia,97482,344334
+Austria,1990,2,Serbia,97183,344334
+Austria,1990,3,Türkiye,82084,344334
+Austria,1990,4,Switzerland,8004,344334
+Austria,1990,5,North Macedonia,7841,344334
+Austria,1990,6,Iran,7699,344334
+Austria,1990,7,Philippines,5375,344334
+Austria,1990,8,Egypt,5316,344334
+Austria,1990,9,China,4884,344334
+Austria,1990,10,India,4665,344334
+Austria,1995,1,Bosnia,116832,415508
+Austria,1995,2,Serbia,110208,415508
+Austria,1995,3,Türkiye,99778,415508
+Austria,1995,4,North Macedonia,10487,415508
+Austria,1995,5,Switzerland,9534,415508
+Austria,1995,6,Iran,9336,415508
+Austria,1995,7,Philippines,6737,415508
+Austria,1995,8,Egypt,6690,415508
+Austria,1995,9,China,6539,415508
+Austria,1995,10,India,5970,415508
+Austria,2000,1,Bosnia,138319,497132
+Austria,2000,2,Serbia,123129,497132
+Austria,2000,3,Türkiye,119611,497132
+Austria,2000,4,North Macedonia,13908,497132
+Austria,2000,5,Iran,11197,497132
+Austria,2000,6,Switzerland,11175,497132
+Austria,2000,7,China,8666,497132
+Austria,2000,8,Egypt,8303,497132
+Austria,2000,9,Philippines,8281,497132
+Austria,2000,10,India,7529,497132
+Austria,2005,1,Türkiye,150522,585415
+Austria,2005,2,Serbia,130253,585415
+Austria,2005,3,Bosnia,130147,585415
+Austria,2005,4,Russia,19865,585415
+Austria,2005,5,North Macedonia,16916,585415
+Austria,2005,6,Switzerland,12694,585415
+Austria,2005,7,China,12622,585415
+Austria,2005,8,Iran,11943,585415
+Austria,2005,9,Egypt,11878,585415
+Austria,2005,10,India,10980,585415
+Austria,2010,1,Türkiye,157722,658564
+Austria,2010,2,Bosnia,149818,658564
+Austria,2010,3,Serbia,145202,658564
+Austria,2010,4,Russia,26030,658564
+Austria,2010,5,North Macedonia,20873,658564
+Austria,2010,6,Switzerland,13664,658564
+Austria,2010,7,China,13612,658564
+Austria,2010,8,Iran,13176,658564
+Austria,2010,9,Egypt,12617,658564
+Austria,2010,10,Philippines,11916,658564
+Austria,2015,1,Bosnia,160538,743636
+Austria,2015,2,Türkiye,160104,743636
+Austria,2015,3,Serbia,135871,743636
+Austria,2015,4,Russia,32379,743636
+Austria,2015,5,Afghanistan,27598,743636
+Austria,2015,6,North Macedonia,23741,743636
+Austria,2015,7,Syria,22831,743636
+Austria,2015,8,Iran,17756,743636
+Austria,2015,9,China,15907,743636
+Austria,2015,10,Switzerland,14501,743636
+Austria,2020,1,Bosnia,171472,849954
+Austria,2020,2,Türkiye,159347,849954
+Austria,2020,3,Serbia,144429,849954
+Austria,2020,4,Syria,50684,849954
+Austria,2020,5,Afghanistan,42160,849954
+Austria,2020,6,Russia,35515,849954
+Austria,2020,7,North Macedonia,28104,849954
+Austria,2020,8,Iran,24919,849954
+Austria,2020,9,China,18120,849954
+Austria,2020,10,Switzerland,15763,849954
+Austria,2024,1,Bosnia,180515,1040834
+Austria,2024,2,Türkiye,161487,1040834
+Austria,2024,3,Serbia,145580,1040834
+Austria,2024,4,Ukraine,100164,1040834
+Austria,2024,5,Syria,90968,1040834
+Austria,2024,6,Afghanistan,54204,1040834
+Austria,2024,7,Russia,42595,1040834
+Austria,2024,8,North Macedonia,31837,1040834
+Austria,2024,9,Iran,29559,1040834
+Austria,2024,10,China,19448,1040834
+Belgium,1990,1,Morocco,85421,312989
+Belgium,1990,2,Türkiye,52855,312989
+Belgium,1990,3,DR Congo,44621,312989
+Belgium,1990,4,United Kingdom,24980,312989
+Belgium,1990,5,United States,12619,312989
+Belgium,1990,6,Algeria,12033,312989
+Belgium,1990,7,Tunisia,6367,312989
+Belgium,1990,8,India,4945,312989
+Belgium,1990,9,Congo,4896,312989
+Belgium,1990,10,Vietnam,4821,312989
+Belgium,1995,1,Morocco,97337,357263
+Belgium,1995,2,Türkiye,59967,357263
+Belgium,1995,3,DR Congo,46158,357263
+Belgium,1995,4,United Kingdom,25678,357263
+Belgium,1995,5,United States,13220,357263
+Belgium,1995,6,Algeria,13115,357263
+Belgium,1995,7,Tunisia,6994,357263
+Belgium,1995,8,India,6650,357263
+Belgium,1995,9,Vietnam,5744,357263
+Belgium,1995,10,China,4750,357263
+Belgium,2000,1,Morocco,110789,413183
+Belgium,2000,2,Türkiye,67990,413183
+Belgium,2000,3,DR Congo,47719,413183
+Belgium,2000,4,United Kingdom,26413,413183
+Belgium,2000,5,Algeria,14281,413183
+Belgium,2000,6,United States,13850,413183
+Belgium,2000,7,India,8946,413183
+Belgium,2000,8,Tunisia,7676,413183
+Belgium,2000,9,Vietnam,6846,413183
+Belgium,2000,10,China,6489,413183
+Belgium,2005,1,Morocco,144604,536728
+Belgium,2005,2,Türkiye,82419,536728
+Belgium,2005,3,DR Congo,65093,536728
+Belgium,2005,4,United Kingdom,25099,536728
+Belgium,2005,5,Algeria,18091,536728
+Belgium,2005,6,United States,14244,536728
+Belgium,2005,7,India,12106,536728
+Belgium,2005,8,China,11250,536728
+Belgium,2005,9,Tunisia,9431,536728
+Belgium,2005,10,Rwanda,9034,536728
+Belgium,2010,1,Morocco,184067,703814
+Belgium,2010,2,Türkiye,95423,703814
+Belgium,2010,3,DR Congo,78953,703814
+Belgium,2010,4,United Kingdom,23687,703814
+Belgium,2010,5,Algeria,23378,703814
+Belgium,2010,6,China,16331,703814
+Belgium,2010,7,India,15994,703814
+Belgium,2010,8,United States,15396,703814
+Belgium,2010,9,Rwanda,12799,703814
+Belgium,2010,10,Tunisia,11744,703814
+Belgium,2015,1,Morocco,209668,836600
+Belgium,2015,2,Türkiye,98267,836600
+Belgium,2015,3,DR Congo,83837,836600
+Belgium,2015,4,Algeria,25852,836600
+Belgium,2015,5,United Kingdom,22370,836600
+Belgium,2015,6,India,20286,836600
+Belgium,2015,7,China,19235,836600
+Belgium,2015,8,Cameroon,16560,836600
+Belgium,2015,9,Afghanistan,16526,836600
+Belgium,2015,10,United States,16025,836600
+Belgium,2020,1,Morocco,227813,985120
+Belgium,2020,2,Türkiye,101992,985120
+Belgium,2020,3,DR Congo,86245,985120
+Belgium,2020,4,Syria,35717,985120
+Belgium,2020,5,Afghanistan,28289,985120
+Belgium,2020,6,Algeria,27831,985120
+Belgium,2020,7,India,27351,985120
+Belgium,2020,8,United Kingdom,22737,985120
+Belgium,2020,9,Cameroon,22683,985120
+Belgium,2020,10,China,21781,985120
+Belgium,2024,1,Morocco,246575,1230721
+Belgium,2024,2,Türkiye,110089,1230721
+Belgium,2024,3,DR Congo,88896,1230721
+Belgium,2024,4,Ukraine,82974,1230721
+Belgium,2024,5,Afghanistan,50906,1230721
+Belgium,2024,6,Syria,50068,1230721
+Belgium,2024,7,India,33480,1230721
+Belgium,2024,8,Cameroon,30634,1230721
+Belgium,2024,9,Algeria,30393,1230721
+Belgium,2024,10,Iraq,24557,1230721
+Bulgaria,1990,1,Russia,6899,16278
+Bulgaria,1990,2,Ukraine,1671,16278
+Bulgaria,1990,3,Armenia,1207,16278
+Bulgaria,1990,4,North Macedonia,1018,16278
+Bulgaria,1990,5,Türkiye,743,16278
+Bulgaria,1990,6,Moldova,582,16278
+Bulgaria,1990,7,Serbia,562,16278
+Bulgaria,1990,8,Syria,473,16278
+Bulgaria,1990,9,China,362,16278
+Bulgaria,1990,10,Vietnam,346,16278
+Bulgaria,1995,1,Russia,8936,23896
+Bulgaria,1995,2,Ukraine,2451,23896
+Bulgaria,1995,3,Türkiye,1377,23896
+Bulgaria,1995,4,North Macedonia,1247,23896
+Bulgaria,1995,5,Armenia,1179,23896
+Bulgaria,1995,6,Serbia,895,23896
+Bulgaria,1995,7,Moldova,821,23896
+Bulgaria,1995,8,United Kingdom,692,23896
+Bulgaria,1995,9,Syria,606,23896
+Bulgaria,1995,10,Azerbaijan,466,23896
+Bulgaria,2000,1,Russia,10972,31440
+Bulgaria,2000,2,Ukraine,3230,31440
+Bulgaria,2000,3,Türkiye,2010,31440
+Bulgaria,2000,4,North Macedonia,1476,31440
+Bulgaria,2000,5,United Kingdom,1324,31440
+Bulgaria,2000,6,Serbia,1227,31440
+Bulgaria,2000,7,Armenia,1150,31440
+Bulgaria,2000,8,Moldova,1059,31440
+Bulgaria,2000,9,Azerbaijan,923,31440
+Bulgaria,2000,10,Syria,738,31440
+Bulgaria,2005,1,Russia,14064,44849
+Bulgaria,2005,2,Ukraine,4311,44849
+Bulgaria,2005,3,Türkiye,2822,44849
+Bulgaria,2005,4,Afghanistan,2320,44849
+Bulgaria,2005,5,United Kingdom,2062,44849
+Bulgaria,2005,6,North Macedonia,1850,44849
+Bulgaria,2005,7,Serbia,1606,44849
+Bulgaria,2005,8,Azerbaijan,1454,44849
+Bulgaria,2005,9,Moldova,1398,44849
+Bulgaria,2005,10,Iraq,1325,44849
+Bulgaria,2010,1,Russia,16970,55937
+Bulgaria,2010,2,Ukraine,5327,55937
+Bulgaria,2010,3,Türkiye,3587,55937
+Bulgaria,2010,4,United Kingdom,2757,55937
+Bulgaria,2010,5,Iraq,2549,55937
+Bulgaria,2010,6,Afghanistan,2450,55937
+Bulgaria,2010,7,North Macedonia,2200,55937
+Bulgaria,2010,8,Serbia,2022,55937
+Bulgaria,2010,9,Azerbaijan,1953,55937
+Bulgaria,2010,10,Moldova,1716,55937
+Bulgaria,2015,1,Russia,21381,90835
+Bulgaria,2015,2,Syria,15502,90835
+Bulgaria,2015,3,Türkiye,8130,90835
+Bulgaria,2015,4,Ukraine,6164,90835
+Bulgaria,2015,5,United Kingdom,5901,90835
+Bulgaria,2015,6,Iraq,4850,90835
+Bulgaria,2015,7,Afghanistan,3438,90835
+Bulgaria,2015,8,North Macedonia,2402,90835
+Bulgaria,2015,9,United States,2129,90835
+Bulgaria,2015,10,Moldova,2070,90835
+Bulgaria,2020,1,Russia,32789,129873
+Bulgaria,2020,2,Syria,17848,129873
+Bulgaria,2020,3,Türkiye,14454,129873
+Bulgaria,2020,4,United Kingdom,11981,129873
+Bulgaria,2020,5,Ukraine,11275,129873
+Bulgaria,2020,6,North Macedonia,4614,129873
+Bulgaria,2020,7,United States,3454,129873
+Bulgaria,2020,8,Serbia,3245,129873
+Bulgaria,2020,9,Moldova,3144,129873
+Bulgaria,2020,10,Kazakhstan,2308,129873
+Bulgaria,2024,1,Ukraine,61074,224167
+Bulgaria,2024,2,Russia,45089,224167
+Bulgaria,2024,3,Syria,24543,224167
+Bulgaria,2024,4,Türkiye,19877,224167
+Bulgaria,2024,5,United Kingdom,16476,224167
+Bulgaria,2024,6,North Macedonia,6345,224167
+Bulgaria,2024,7,United States,4750,224167
+Bulgaria,2024,8,Serbia,4462,224167
+Bulgaria,2024,9,Moldova,4324,224167
+Bulgaria,2024,10,Kazakhstan,3174,224167
+Croatia,1990,1,Bosnia,312821,373942
+Croatia,1990,2,Serbia,37560,373942
+Croatia,1990,3,North Macedonia,12962,373942
+Croatia,1990,4,Montenegro,4497,373942
+Croatia,1990,5,United States,1187,373942
+Croatia,1990,6,Russia,951,373942
+Croatia,1990,7,Australia,694,373942
+Croatia,1990,8,Ukraine,549,373942
+Croatia,1990,9,Canada,473,373942
+Croatia,1990,10,Switzerland,465,373942
+Croatia,1995,1,Bosnia,506365,585218
+Croatia,1995,2,Serbia,53252,585218
+Croatia,1995,3,North Macedonia,11990,585218
+Croatia,1995,4,Montenegro,6377,585218
+Croatia,1995,5,Russia,1349,585218
+Croatia,1995,6,United States,1068,585218
+Croatia,1995,7,Ukraine,779,585218
+Croatia,1995,8,Australia,764,585218
+Croatia,1995,9,Switzerland,622,585218
+Croatia,1995,10,Canada,468,585218
+Croatia,2000,1,Bosnia,430399,498495
+Croatia,2000,2,Serbia,46230,498495
+Croatia,2000,3,North Macedonia,9737,498495
+Croatia,2000,4,Montenegro,5537,498495
+Croatia,2000,5,Russia,1169,498495
+Croatia,2000,6,United States,835,498495
+Croatia,2000,7,Australia,753,498495
+Croatia,2000,8,Switzerland,712,498495
+Croatia,2000,9,Ukraine,675,498495
+Croatia,2000,10,Canada,413,498495
+Croatia,2005,1,Bosnia,416359,463763
+Croatia,2005,2,Serbia,25928,463763
+Croatia,2005,3,North Macedonia,9865,463763
+Croatia,2005,4,Montenegro,3071,463763
+Croatia,2005,5,Switzerland,1851,463763
+Croatia,2005,6,United States,1221,463763
+Croatia,2005,7,Australia,1169,463763
+Croatia,2005,8,Canada,706,463763
+Croatia,2005,9,Russia,652,463763
+Croatia,2005,10,United Kingdom,419,463763
+Croatia,2010,1,Bosnia,402318,483794
+Croatia,2010,2,Serbia,51856,483794
+Croatia,2010,3,North Macedonia,9992,483794
+Croatia,2010,4,Montenegro,6142,483794
+Croatia,2010,5,Switzerland,2990,483794
+Croatia,2010,6,United States,1606,483794
+Croatia,2010,7,Australia,1585,483794
+Croatia,2010,8,Russia,1303,483794
+Croatia,2010,9,Canada,998,483794
+Croatia,2010,10,Ukraine,753,483794
+Croatia,2015,1,Bosnia,404874,485862
+Croatia,2015,2,Serbia,51185,485862
+Croatia,2015,3,North Macedonia,10055,485862
+Croatia,2015,4,Montenegro,6181,485862
+Croatia,2015,5,Switzerland,3009,485862
+Croatia,2015,6,United States,1616,485862
+Croatia,2015,7,Australia,1595,485862
+Croatia,2015,8,Russia,1311,485862
+Croatia,2015,9,Canada,1004,485862
+Croatia,2015,10,Ukraine,758,485862
+Croatia,2020,1,Bosnia,381100,457229
+Croatia,2020,2,Serbia,48170,457229
+Croatia,2020,3,North Macedonia,9462,457229
+Croatia,2020,4,Montenegro,5815,457229
+Croatia,2020,5,Switzerland,2830,457229
+Croatia,2020,6,United States,1519,457229
+Croatia,2020,7,Australia,1499,457229
+Croatia,2020,8,Russia,1231,457229
+Croatia,2020,9,Canada,943,457229
+Croatia,2020,10,Ukraine,711,457229
+Croatia,2024,1,Bosnia,363041,460358
+Croatia,2024,2,Serbia,45887,460358
+Croatia,2024,3,Ukraine,25475,460358
+Croatia,2024,4,North Macedonia,9014,460358
+Croatia,2024,5,Montenegro,5539,460358
+Croatia,2024,6,Switzerland,2696,460358
+Croatia,2024,7,United States,1447,460358
+Croatia,2024,8,Australia,1428,460358
+Croatia,2024,9,Russia,1173,460358
+Croatia,2024,10,Canada,898,460358
+Cyprus,1990,1,United Kingdom,9055,32180
+Cyprus,1990,2,Georgia,3802,32180
+Cyprus,1990,3,Russia,3235,32180
+Cyprus,1990,4,Sri Lanka,2457,32180
+Cyprus,1990,5,Philippines,1793,32180
+Cyprus,1990,6,Egypt,1290,32180
+Cyprus,1990,7,South Africa,1235,32180
+Cyprus,1990,8,Ukraine,815,32180
+Cyprus,1990,9,Syria,810,32180
+Cyprus,1990,10,United States,791,32180
+Cyprus,1995,1,United Kingdom,12804,45534
+Cyprus,1995,2,Georgia,5376,45534
+Cyprus,1995,3,Russia,4574,45534
+Cyprus,1995,4,Sri Lanka,3474,45534
+Cyprus,1995,5,Philippines,2535,45534
+Cyprus,1995,6,Egypt,1824,45534
+Cyprus,1995,7,South Africa,1747,45534
+Cyprus,1995,8,Ukraine,1153,45534
+Cyprus,1995,9,Syria,1146,45534
+Cyprus,1995,10,United States,1119,45534
+Cyprus,2000,1,United Kingdom,16552,58826
+Cyprus,2000,2,Georgia,6950,58826
+Cyprus,2000,3,Russia,5913,58826
+Cyprus,2000,4,Sri Lanka,4491,58826
+Cyprus,2000,5,Philippines,3277,58826
+Cyprus,2000,6,Egypt,2358,58826
+Cyprus,2000,7,South Africa,2258,58826
+Cyprus,2000,8,Ukraine,1490,58826
+Cyprus,2000,9,Syria,1481,58826
+Cyprus,2000,10,United States,1446,58826
+Cyprus,2005,1,United Kingdom,24892,90935
+Cyprus,2005,2,Georgia,10451,90935
+Cyprus,2005,3,Russia,8891,90935
+Cyprus,2005,4,Sri Lanka,6752,90935
+Cyprus,2005,5,Philippines,4927,90935
+Cyprus,2005,6,Egypt,3545,90935
+Cyprus,2005,7,South Africa,3395,90935
+Cyprus,2005,8,Ukraine,2240,90935
+Cyprus,2005,9,Syria,2228,90935
+Cyprus,2005,10,United States,2174,90935
+Cyprus,2010,1,United Kingdom,38224,139445
+Cyprus,2010,2,Georgia,16037,139445
+Cyprus,2010,3,Russia,13644,139445
+Cyprus,2010,4,Sri Lanka,10361,139445
+Cyprus,2010,5,Philippines,7560,139445
+Cyprus,2010,6,Egypt,5441,139445
+Cyprus,2010,7,South Africa,5210,139445
+Cyprus,2010,8,Ukraine,3437,139445
+Cyprus,2010,9,Syria,3418,139445
+Cyprus,2010,10,Palestine,3415,139445
+Cyprus,2015,1,United Kingdom,34762,130773
+Cyprus,2015,2,Georgia,14727,130773
+Cyprus,2015,3,Russia,12530,130773
+Cyprus,2015,4,Sri Lanka,9514,130773
+Cyprus,2015,5,Syria,6949,130773
+Cyprus,2015,6,Philippines,6941,130773
+Cyprus,2015,7,Egypt,4995,130773
+Cyprus,2015,8,South Africa,4784,130773
+Cyprus,2015,9,Ukraine,3156,130773
+Cyprus,2015,10,United States,3063,130773
+Cyprus,2020,1,United Kingdom,35876,142828
+Cyprus,2020,2,Georgia,15201,142828
+Cyprus,2020,3,Russia,12935,142828
+Cyprus,2020,4,Syria,11446,142828
+Cyprus,2020,5,Sri Lanka,9821,142828
+Cyprus,2020,6,Philippines,7165,142828
+Cyprus,2020,7,Egypt,5156,142828
+Cyprus,2020,8,South Africa,4937,142828
+Cyprus,2020,9,Ukraine,3257,142828
+Cyprus,2020,10,United States,3161,142828
+Cyprus,2024,1,United Kingdom,38082,151602
+Cyprus,2024,2,Georgia,16136,151602
+Cyprus,2024,3,Russia,13731,151602
+Cyprus,2024,4,Syria,12150,151602
+Cyprus,2024,5,Sri Lanka,10425,151602
+Cyprus,2024,6,Philippines,7606,151602
+Cyprus,2024,7,Egypt,5473,151602
+Cyprus,2024,8,South Africa,5240,151602
+Cyprus,2024,9,Ukraine,3457,151602
+Cyprus,2024,10,United States,3355,151602
+Czechia,1990,1,Switzerland,48,49
+Czechia,1990,2,Syria,1,49
+Czechia,1995,1,Russia,670,1924
+Czechia,1995,2,Bosnia,607,1924
+Czechia,1995,3,Switzerland,207,1924
+Czechia,1995,4,Syria,195,1924
+Czechia,1995,5,Canada,191,1924
+Czechia,1995,6,Armenia,54,1924
+Czechia,2000,1,Ukraine,26895,63705
+Czechia,2000,2,Vietnam,12310,63705
+Czechia,2000,3,Russia,11932,63705
+Czechia,2000,4,United States,1797,63705
+Czechia,2000,5,Kazakhstan,1549,63705
+Czechia,2000,6,Bosnia,1348,63705
+Czechia,2000,7,United Kingdom,1214,63705
+Czechia,2000,8,Belarus,1114,63705
+Czechia,2000,9,China,1004,63705
+Czechia,2000,10,Armenia,827,63705
+Czechia,2005,1,Ukraine,60468,133660
+Czechia,2005,2,Vietnam,25046,133660
+Czechia,2005,3,Russia,20264,133660
+Czechia,2005,4,United States,3485,133660
+Czechia,2005,5,Kazakhstan,3169,133660
+Czechia,2005,6,United Kingdom,2382,133660
+Czechia,2005,7,China,2200,133660
+Czechia,2005,8,Belarus,2191,133660
+Czechia,2005,9,Moldova,2159,133660
+Czechia,2005,10,Bosnia,1951,133660
+Czechia,2010,1,Ukraine,125560,270514
+Czechia,2010,2,Vietnam,48431,270514
+Czechia,2010,3,Russia,33478,270514
+Czechia,2010,4,Moldova,7951,270514
+Czechia,2010,5,United States,6447,270514
+Czechia,2010,6,Kazakhstan,6110,270514
+Czechia,2010,7,Mongolia,4846,270514
+Czechia,2010,8,China,4488,270514
+Czechia,2010,9,United Kingdom,4427,270514
+Czechia,2010,10,Belarus,4083,270514
+Czechia,2015,1,Ukraine,146067,305800
+Czechia,2015,2,Vietnam,44191,305800
+Czechia,2015,3,Russia,37621,305800
+Czechia,2015,4,Moldova,9450,305800
+Czechia,2015,5,Kazakhstan,7284,305800
+Czechia,2015,6,United States,7129,305800
+Czechia,2015,7,United Kingdom,6256,305800
+Czechia,2015,8,Mongolia,5599,305800
+Czechia,2015,9,Belarus,5388,305800
+Czechia,2015,10,China,4874,305800
+Czechia,2020,1,Ukraine,156128,322713
+Czechia,2020,2,Russia,39953,322713
+Czechia,2020,3,Vietnam,36263,322713
+Czechia,2020,4,Moldova,9545,322713
+Czechia,2020,5,United Kingdom,8495,322713
+Czechia,2020,6,Kazakhstan,8093,322713
+Czechia,2020,7,United States,7315,322713
+Czechia,2020,8,Belarus,6757,322713
+Czechia,2020,9,Mongolia,5543,322713
+Czechia,2020,10,China,4832,322713
+Czechia,2024,1,Ukraine,515214,685944
+Czechia,2024,2,Russia,41778,685944
+Czechia,2024,3,Vietnam,29508,685944
+Czechia,2024,4,United Kingdom,10153,685944
+Czechia,2024,5,Moldova,9622,685944
+Czechia,2024,6,Kazakhstan,8719,685944
+Czechia,2024,7,Belarus,7789,685944
+Czechia,2024,8,United States,7462,685944
+Czechia,2024,9,Serbia,5697,685944
+Czechia,2024,10,India,5675,685944
+Denmark,1990,1,Türkiye,21075,152391
+Denmark,1990,2,Norway,13930,152391
+Denmark,1990,3,United Kingdom,9949,152391
+Denmark,1990,4,Greenland,9538,152391
+Denmark,1990,5,Iran,8606,152391
+Denmark,1990,6,Lebanon,7953,152391
+Denmark,1990,7,Pakistan,7574,152391
+Denmark,1990,8,South Korea,7176,152391
+Denmark,1990,9,United States,6976,152391
+Denmark,1990,10,Faroe Islands,6913,152391
+Denmark,1995,1,Türkiye,25164,205864
+Denmark,1995,2,Norway,14613,205864
+Denmark,1995,3,United Kingdom,12525,205864
+Denmark,1995,4,Lebanon,11416,205864
+Denmark,1995,5,Greenland,10733,205864
+Denmark,1995,6,Faroe Islands,10726,205864
+Denmark,1995,7,Iran,10236,205864
+Denmark,1995,8,Pakistan,8614,205864
+Denmark,1995,9,United States,7722,205864
+Denmark,1995,10,South Korea,7708,205864
+Denmark,2000,1,Türkiye,29379,265821
+Denmark,2000,2,Bosnia,18180,265821
+Denmark,2000,3,Norway,16285,265821
+Denmark,2000,4,Iraq,13740,265821
+Denmark,2000,5,United Kingdom,13621,265821
+Denmark,2000,6,Greenland,12091,265821
+Denmark,2000,7,Lebanon,12044,265821
+Denmark,2000,8,Somalia,11479,265821
+Denmark,2000,9,Iran,11191,265821
+Denmark,2000,10,Faroe Islands,10171,265821
+Denmark,2005,1,Türkiye,30960,307607
+Denmark,2005,2,Iraq,20681,307607
+Denmark,2005,3,Bosnia,17795,307607
+Denmark,2005,4,Norway,17483,307607
+Denmark,2005,5,United Kingdom,14402,307607
+Denmark,2005,6,Greenland,12969,307607
+Denmark,2005,7,Lebanon,12216,307607
+Denmark,2005,8,Iran,11637,307607
+Denmark,2005,9,Somalia,10808,307607
+Denmark,2005,10,Pakistan,10454,307607
+Denmark,2010,1,Türkiye,32303,352926
+Denmark,2010,2,Iraq,21261,352926
+Denmark,2010,3,Norway,18594,352926
+Denmark,2010,4,Bosnia,17938,352926
+Denmark,2010,5,United Kingdom,16392,352926
+Denmark,2010,6,Greenland,14610,352926
+Denmark,2010,7,Lebanon,12159,352926
+Denmark,2010,8,Iran,12157,352926
+Denmark,2010,9,Pakistan,11287,352926
+Denmark,2010,10,United States,10851,352926
+Denmark,2015,1,Türkiye,32210,410343
+Denmark,2015,2,Iraq,21076,410343
+Denmark,2015,3,Norway,19604,410343
+Denmark,2015,4,United Kingdom,18325,410343
+Denmark,2015,5,Syria,17492,410343
+Denmark,2015,6,Bosnia,17263,410343
+Denmark,2015,7,Greenland,16037,410343
+Denmark,2015,8,Iran,15098,410343
+Denmark,2015,9,Pakistan,13418,410343
+Denmark,2015,10,Thailand,12622,410343
+Denmark,2020,1,Syria,35386,474312
+Denmark,2020,2,Türkiye,33006,474312
+Denmark,2020,3,United Kingdom,21899,474312
+Denmark,2020,4,Iraq,21731,474312
+Denmark,2020,5,Norway,20381,474312
+Denmark,2020,6,Iran,17152,474312
+Denmark,2020,7,Greenland,16750,474312
+Denmark,2020,8,Bosnia,16685,474312
+Denmark,2020,9,India,15403,474312
+Denmark,2020,10,China,14577,474312
+Denmark,2024,1,Ukraine,43532,555813
+Denmark,2024,2,Türkiye,35075,555813
+Denmark,2024,3,Syria,34528,555813
+Denmark,2024,4,United Kingdom,23607,555813
+Denmark,2024,5,Iraq,21857,555813
+Denmark,2024,6,Iran,21174,555813
+Denmark,2024,7,India,20963,555813
+Denmark,2024,8,Norway,20886,555813
+Denmark,2024,9,Greenland,17364,555813
+Denmark,2024,10,United States,16584,555813
+Estonia,1990,1,Russia,283457,370517
+Estonia,1990,2,Ukraine,43063,370517
+Estonia,1990,3,Belarus,23870,370517
+Estonia,1990,4,Kazakhstan,7616,370517
+Estonia,1990,5,Uzbekistan,2614,370517
+Estonia,1990,6,Azerbaijan,2211,370517
+Estonia,1990,7,Georgia,2196,370517
+Estonia,1990,8,Moldova,1543,370517
+Estonia,1990,9,Kyrgyzstan,1120,370517
+Estonia,1990,10,Turkmenistan,996,370517
+Estonia,1995,1,Russia,236214,304951
+Estonia,1995,2,Ukraine,33755,304951
+Estonia,1995,3,Belarus,19313,304951
+Estonia,1995,4,Kazakhstan,5712,304951
+Estonia,1995,5,Georgia,1884,304951
+Estonia,1995,6,Uzbekistan,1848,304951
+Estonia,1995,7,Azerbaijan,1824,304951
+Estonia,1995,8,Moldova,1207,304951
+Estonia,1995,9,Kyrgyzstan,843,304951
+Estonia,1995,10,Turkmenistan,684,304951
+Estonia,2000,1,Russia,188970,239388
+Estonia,2000,2,Ukraine,24457,239388
+Estonia,2000,3,Belarus,14756,239388
+Estonia,2000,4,Kazakhstan,3808,239388
+Estonia,2000,5,Georgia,1572,239388
+Estonia,2000,6,Azerbaijan,1437,239388
+Estonia,2000,7,Uzbekistan,1082,239388
+Estonia,2000,8,Moldova,870,239388
+Estonia,2000,9,Armenia,595,239388
+Estonia,2000,10,Kyrgyzstan,565,239388
+Estonia,2005,1,Russia,172571,222573
+Estonia,2005,2,Ukraine,24004,222573
+Estonia,2005,3,Belarus,13834,222573
+Estonia,2005,4,Kazakhstan,3968,222573
+Estonia,2005,5,Georgia,1592,222573
+Estonia,2005,6,Azerbaijan,1525,222573
+Estonia,2005,7,Uzbekistan,1133,222573
+Estonia,2005,8,Moldova,881,222573
+Estonia,2005,9,Armenia,645,222573
+Estonia,2005,10,Kyrgyzstan,581,222573
+Estonia,2010,1,Russia,154721,205027
+Estonia,2010,2,Ukraine,23350,205027
+Estonia,2010,3,Belarus,12796,205027
+Estonia,2010,4,Kazakhstan,4095,205027
+Estonia,2010,5,Azerbaijan,1600,205027
+Estonia,2010,6,Georgia,1599,205027
+Estonia,2010,7,Uzbekistan,1174,205027
+Estonia,2010,8,Moldova,884,205027
+Estonia,2010,9,Armenia,690,205027
+Estonia,2010,10,United States,624,205027
+Estonia,2015,1,Russia,129187,177155
+Estonia,2015,2,Ukraine,21770,177155
+Estonia,2015,3,Belarus,11119,177155
+Estonia,2015,4,Kazakhstan,3752,177155
+Estonia,2015,5,Georgia,1642,177155
+Estonia,2015,6,Azerbaijan,1484,177155
+Estonia,2015,7,Uzbekistan,1091,177155
+Estonia,2015,8,Moldova,905,177155
+Estonia,2015,9,Armenia,687,177155
+Estonia,2015,10,United Kingdom,654,177155
+Estonia,2020,1,Russia,119097,174664
+Estonia,2020,2,Ukraine,24170,174664
+Estonia,2020,3,Belarus,10521,174664
+Estonia,2020,4,Kazakhstan,3754,174664
+Estonia,2020,5,Georgia,1771,174664
+Estonia,2020,6,Azerbaijan,1625,174664
+Estonia,2020,7,United Kingdom,1297,174664
+Estonia,2020,8,United States,1181,174664
+Estonia,2020,9,Moldova,1125,174664
+Estonia,2020,10,Uzbekistan,1096,174664
+Estonia,2024,1,Russia,121354,177968
+Estonia,2024,2,Ukraine,24628,177968
+Estonia,2024,3,Belarus,10721,177968
+Estonia,2024,4,Kazakhstan,3825,177968
+Estonia,2024,5,Georgia,1804,177968
+Estonia,2024,6,Azerbaijan,1656,177968
+Estonia,2024,7,United Kingdom,1322,177968
+Estonia,2024,8,United States,1203,177968
+Estonia,2024,9,Moldova,1146,177968
+Estonia,2024,10,Uzbekistan,1117,177968
+Finland,1990,1,United States,2545,19097
+Finland,1990,2,Russia,1945,19097
+Finland,1990,3,United Kingdom,1738,19097
+Finland,1990,4,Vietnam,1645,19097
+Finland,1990,5,Canada,960,19097
+Finland,1990,6,Norway,904,19097
+Finland,1990,7,Iran,558,19097
+Finland,1990,8,India,549,19097
+Finland,1990,9,Türkiye,457,19097
+Finland,1990,10,Australia,452,19097
+Finland,1995,1,United States,2494,28526
+Finland,1995,2,Russia,2115,28526
+Finland,1995,3,Vietnam,2035,28526
+Finland,1995,4,United Kingdom,2018,28526
+Finland,1995,5,Somalia,1772,28526
+Finland,1995,6,Iraq,1453,28526
+Finland,1995,7,Iran,1160,28526
+Finland,1995,8,Türkiye,1133,28526
+Finland,1995,9,China,1106,28526
+Finland,1995,10,Canada,977,28526
+Finland,2000,1,Somalia,3490,38570
+Finland,2000,2,Iraq,2699,38570
+Finland,2000,3,Russia,2602,38570
+Finland,2000,4,United States,2442,38570
+Finland,2000,5,Vietnam,2424,38570
+Finland,2000,6,United Kingdom,2297,38570
+Finland,2000,7,Türkiye,1808,38570
+Finland,2000,8,China,1783,38570
+Finland,2000,9,Iran,1762,38570
+Finland,2000,10,Thailand,1509,38570
+Finland,2005,1,Somalia,5928,73642
+Finland,2005,2,Iraq,5065,73642
+Finland,2005,3,China,4541,73642
+Finland,2005,4,Russia,4366,73642
+Finland,2005,5,Thailand,4256,73642
+Finland,2005,6,Türkiye,3569,73642
+Finland,2005,7,Vietnam,3535,73642
+Finland,2005,8,United Kingdom,3504,73642
+Finland,2005,9,United States,3335,73642
+Finland,2005,10,Iran,3019,73642
+Finland,2010,1,Russia,7339,97312
+Finland,2010,2,Somalia,7110,97312
+Finland,2010,3,China,6591,97312
+Finland,2010,4,Iraq,6180,97312
+Finland,2010,5,Thailand,6108,97312
+Finland,2010,6,Türkiye,4890,97312
+Finland,2010,7,United Kingdom,4367,97312
+Finland,2010,8,Vietnam,4251,97312
+Finland,2010,9,Iran,3924,97312
+Finland,2010,10,United States,3907,97312
+Finland,2015,1,Iraq,21027,149734
+Finland,2015,2,Russia,11542,149734
+Finland,2015,3,Somalia,9666,149734
+Finland,2015,4,China,9069,149734
+Finland,2015,5,Thailand,8884,149734
+Finland,2015,6,Türkiye,6082,149734
+Finland,2015,7,Vietnam,5754,149734
+Finland,2015,8,Iran,5589,149734
+Finland,2015,9,United Kingdom,5328,149734
+Finland,2015,10,India,5159,149734
+Finland,2020,1,Iraq,18304,195761
+Finland,2020,2,Russia,15212,195761
+Finland,2020,3,Somalia,12070,195761
+Finland,2020,4,China,11614,195761
+Finland,2020,5,Thailand,11110,195761
+Finland,2020,6,Vietnam,8677,195761
+Finland,2020,7,Türkiye,7644,195761
+Finland,2020,8,Iran,7611,195761
+Finland,2020,9,Afghanistan,7019,195761
+Finland,2020,10,India,6954,195761
+Finland,2024,1,Ukraine,63352,290432
+Finland,2024,2,Iraq,21546,290432
+Finland,2024,3,Russia,17907,290432
+Finland,2024,4,Somalia,14208,290432
+Finland,2024,5,China,13671,290432
+Finland,2024,6,Thailand,13078,290432
+Finland,2024,7,Vietnam,10214,290432
+Finland,2024,8,Türkiye,8998,290432
+Finland,2024,9,Iran,8959,290432
+Finland,2024,10,Afghanistan,8262,290432
+France,1990,1,Algeria,1344293,3472919
+France,1990,2,Morocco,648162,3472919
+France,1990,3,Tunisia,357940,3472919
+France,1990,4,Türkiye,171382,3472919
+France,1990,5,Vietnam,112690,3472919
+France,1990,6,Senegal,69964,3472919
+France,1990,7,Switzerland,68922,3472919
+France,1990,8,Madagascar,64444,3472919
+France,1990,9,United Kingdom,62813,3472919
+France,1990,10,Cambodia,58110,3472919
+France,1995,1,Algeria,1291324,3577926
+France,1995,2,Morocco,685147,3577926
+France,1995,3,Tunisia,349040,3577926
+France,1995,4,Türkiye,176383,3577926
+France,1995,5,Vietnam,114250,3577926
+France,1995,6,Senegal,77443,3577926
+France,1995,7,Madagascar,75139,3577926
+France,1995,8,United Kingdom,74935,3577926
+France,1995,9,Switzerland,73241,3577926
+France,1995,10,Cambodia,57007,3577926
+France,2000,1,Algeria,1270907,3823396
+France,2000,2,Morocco,738219,3823396
+France,2000,3,Tunisia,346578,3823396
+France,2000,4,Türkiye,189941,3823396
+France,2000,5,Vietnam,116022,3823396
+France,2000,6,United Kingdom,95822,3823396
+France,2000,7,Madagascar,88703,3823396
+France,2000,8,Senegal,86703,3823396
+France,2000,9,Switzerland,77962,3823396
+France,2000,10,Cambodia,56609,3823396
+France,2005,1,Algeria,1349852,4498842
+France,2005,2,Morocco,841287,4498842
+France,2005,3,Tunisia,364524,4498842
+France,2005,4,Türkiye,234092,4498842
+France,2005,5,United Kingdom,146425,4498842
+France,2005,6,Vietnam,119345,4498842
+France,2005,7,Madagascar,107695,4498842
+France,2005,8,Senegal,101387,4498842
+France,2005,9,Switzerland,85038,4498842
+France,2005,10,Côte d'Ivoire,76803,4498842
+France,2010,1,Algeria,1359784,4886927
+France,2010,2,Morocco,890602,4886927
+France,2010,3,Tunisia,375588,4886927
+France,2010,4,Türkiye,256503,4886927
+France,2010,5,United Kingdom,169427,4886927
+France,2010,6,Vietnam,119051,4886927
+France,2010,7,Madagascar,116848,4886927
+France,2010,8,Senegal,115011,4886927
+France,2010,9,China,96880,4886927
+France,2010,10,Switzerland,91311,4886927
+France,2015,1,Algeria,1380732,5382316
+France,2015,2,Morocco,961153,5382316
+France,2015,3,Tunisia,400786,5382316
+France,2015,4,Türkiye,259457,5382316
+France,2015,5,United Kingdom,166060,5382316
+France,2015,6,Senegal,135054,5382316
+France,2015,7,Madagascar,133839,5382316
+France,2015,8,Vietnam,117595,5382316
+France,2015,9,Côte d'Ivoire,111792,5382316
+France,2015,10,China,110174,5382316
+France,2020,1,Algeria,1407480,5906884
+France,2020,2,Morocco,1027490,5906884
+France,2020,3,Tunisia,429918,5906884
+France,2020,4,Türkiye,259787,5906884
+France,2020,5,United Kingdom,164960,5906884
+France,2020,6,Senegal,160065,5906884
+France,2020,7,Comoros,151438,5906884
+France,2020,8,Madagascar,150882,5906884
+France,2020,9,Côte d'Ivoire,144739,5906884
+France,2020,10,Vietnam,117857,5906884
+France,2024,1,Algeria,1405235,6434049
+France,2024,2,Morocco,1066129,6434049
+France,2024,3,Tunisia,444223,6434049
+France,2024,4,Türkiye,260167,6434049
+France,2024,5,Comoros,231788,6434049
+France,2024,6,Senegal,176632,6434049
+France,2024,7,Côte d'Ivoire,169206,6434049
+France,2024,8,United Kingdom,163042,6434049
+France,2024,9,Madagascar,162751,6434049
+France,2024,10,Cameroon,127995,6434049
+Germany,1990,1,Türkiye,1004022,1956676
+Germany,1990,2,Russia,230622,1956676
+Germany,1990,3,Kazakhstan,215522,1956676
+Germany,1990,4,Ukraine,124109,1956676
+Germany,1990,5,Iran,107679,1956676
+Germany,1990,6,United States,78103,1956676
+Germany,1990,7,Morocco,51179,1956676
+Germany,1990,8,India,32522,1956676
+Germany,1990,9,Bosnia,32000,1956676
+Germany,1990,10,Iraq,26087,1956676
+Germany,1995,1,Türkiye,1428166,2911554
+Germany,1995,2,Bosnia,314000,2911554
+Germany,1995,3,Russia,273531,2911554
+Germany,1995,4,Kazakhstan,228962,2911554
+Germany,1995,5,Ukraine,138900,2911554
+Germany,1995,6,United States,102820,2911554
+Germany,1995,7,Iran,101117,2911554
+Germany,1995,8,Morocco,77959,2911554
+Germany,1995,9,Vietnam,73278,2911554
+Germany,1995,10,India,40100,2911554
+Germany,2000,1,Türkiye,1561548,3357936
+Germany,2000,2,Russia,423106,3357936
+Germany,2000,3,Kazakhstan,348925,3357936
+Germany,2000,4,Ukraine,175431,3357936
+Germany,2000,5,Bosnia,155037,3357936
+Germany,2000,6,Iran,130940,3357936
+Germany,2000,7,United States,113573,3357936
+Germany,2000,8,Morocco,88300,3357936
+Germany,2000,9,Vietnam,87179,3357936
+Germany,2000,10,Iraq,70439,3357936
+Germany,2005,1,Türkiye,1392656,3844484
+Germany,2005,2,Russia,683182,3844484
+Germany,2005,3,Kazakhstan,613145,3844484
+Germany,2005,4,Ukraine,209291,3844484
+Germany,2005,5,Bosnia,157972,3844484
+Germany,2005,6,Iran,125839,3844484
+Germany,2005,7,United States,103815,3844484
+Germany,2005,8,Morocco,90887,3844484
+Germany,2005,9,Iraq,89547,3844484
+Germany,2005,10,Vietnam,88430,3844484
+Germany,2010,1,Türkiye,1354238,4257147
+Germany,2010,2,Russia,857409,4257147
+Germany,2010,3,Kazakhstan,808562,4257147
+Germany,2010,4,Ukraine,212008,4257147
+Germany,2010,5,Bosnia,162323,4257147
+Germany,2010,6,Iran,120737,4257147
+Germany,2010,7,United States,110310,4257147
+Germany,2010,8,Morocco,92469,4257147
+Germany,2010,9,Iraq,92449,4257147
+Germany,2010,10,Vietnam,91671,4257147
+Germany,2015,1,Türkiye,1303078,4846380
+Germany,2015,2,Russia,954413,4846380
+Germany,2015,3,Kazakhstan,849840,4846380
+Germany,2015,4,Ukraine,235921,4846380
+Germany,2015,5,Syria,203711,4846380
+Germany,2015,6,Bosnia,187192,4846380
+Germany,2015,7,Serbia,181469,4846380
+Germany,2015,8,United States,128204,4846380
+Germany,2015,9,China,117274,4846380
+Germany,2015,10,Iraq,114598,4846380
+Germany,2020,1,Türkiye,1326045,6169592
+Germany,2020,2,Russia,1038231,6169592
+Germany,2020,3,Kazakhstan,872932,6169592
+Germany,2020,4,Syria,687147,6169592
+Germany,2020,5,Ukraine,269725,6169592
+Germany,2020,6,Afghanistan,265648,6169592
+Germany,2020,7,Bosnia,252498,6169592
+Germany,2020,8,Iraq,248322,6169592
+Germany,2020,9,Serbia,227380,6169592
+Germany,2020,10,Iran,185393,6169592
+Germany,2024,1,Türkiye,1504743,8378835
+Germany,2024,2,Ukraine,1416521,8378835
+Germany,2024,3,Russia,1137448,8378835
+Germany,2024,4,Kazakhstan,896268,8378835
+Germany,2024,5,Syria,860697,8378835
+Germany,2024,6,Afghanistan,358767,8378835
+Germany,2024,7,Bosnia,320423,8378835
+Germany,2024,8,Serbia,303740,8378835
+Germany,2024,9,Iran,283454,8378835
+Germany,2024,10,India,267343,8378835
+Greece,1990,1,Albania,63963,448268
+Greece,1990,2,United States,43336,448268
+Greece,1990,3,Turkmenistan,40196,448268
+Greece,1990,4,Georgia,36031,448268
+Greece,1990,5,Türkiye,34502,448268
+Greece,1990,6,United Kingdom,34223,448268
+Greece,1990,7,Russia,28345,448268
+Greece,1990,8,Australia,19643,448268
+Greece,1990,9,Canada,14677,448268
+Greece,1990,10,Egypt,12485,448268
+Greece,1995,1,Albania,230218,654204
+Greece,1995,2,Türkiye,54741,654204
+Greece,1995,3,Georgia,53103,654204
+Greece,1995,4,Russia,49780,654204
+Greece,1995,5,United States,32841,654204
+Greece,1995,6,United Kingdom,23503,654204
+Greece,1995,7,Egypt,22258,654204
+Greece,1995,8,Turkmenistan,19982,654204
+Greece,1995,9,Australia,19792,654204
+Greece,1995,10,Kazakhstan,13744,654204
+Greece,2000,1,Albania,400253,870900
+Greece,2000,2,Türkiye,75879,870900
+Greece,2000,3,Russia,72032,870900
+Greece,2000,4,Georgia,71047,870900
+Greece,2000,5,Egypt,32396,870900
+Greece,2000,6,Kazakhstan,24182,870900
+Greece,2000,7,United States,22885,870900
+Greece,2000,8,Australia,20267,870900
+Greece,2000,9,Ukraine,16512,870900
+Greece,2000,10,United Kingdom,13169,870900
+Greece,2005,1,Albania,423598,910467
+Greece,2005,2,Georgia,78132,910467
+Greece,2005,3,Russia,63706,910467
+Greece,2005,4,Türkiye,55051,910467
+Greece,2005,5,Egypt,30642,910467
+Greece,2005,6,Kazakhstan,25878,910467
+Greece,2005,7,United States,23058,910467
+Greece,2005,8,Pakistan,21381,910467
+Greece,2005,9,Australia,20467,910467
+Greece,2005,10,Ukraine,18198,910467
+Greece,2010,1,Albania,463157,989852
+Greece,2010,2,Georgia,88308,989852
+Greece,2010,3,Russia,57389,989852
+Greece,2010,4,Türkiye,35395,989852
+Greece,2010,5,Pakistan,33141,989852
+Greece,2010,6,Egypt,29935,989852
+Greece,2010,7,Kazakhstan,28574,989852
+Greece,2010,8,United States,24186,989852
+Greece,2010,9,Australia,21417,989852
+Greece,2010,10,Ukraine,20604,989852
+Greece,2015,1,Albania,436566,930744
+Greece,2015,2,Georgia,83218,930744
+Greece,2015,3,Russia,54081,930744
+Greece,2015,4,Türkiye,33420,930744
+Greece,2015,5,Pakistan,31230,930744
+Greece,2015,6,Egypt,28209,930744
+Greece,2015,7,Kazakhstan,26926,930744
+Greece,2015,8,United States,22792,930744
+Greece,2015,9,Australia,20182,930744
+Greece,2015,10,Ukraine,19416,930744
+Greece,2020,1,Albania,446614,1021384
+Greece,2020,2,Georgia,85065,1021384
+Greece,2020,3,Russia,55281,1021384
+Greece,2020,4,Afghanistan,45293,1021384
+Greece,2020,5,Syria,42861,1021384
+Greece,2020,6,Türkiye,34081,1021384
+Greece,2020,7,Egypt,28834,1021384
+Greece,2020,8,Kazakhstan,27523,1021384
+Greece,2020,9,United States,23297,1021384
+Greece,2020,10,Australia,20630,1021384
+Greece,2024,1,Albania,474441,1085012
+Greece,2024,2,Georgia,90365,1085012
+Greece,2024,3,Russia,58726,1085012
+Greece,2024,4,Afghanistan,48116,1085012
+Greece,2024,5,Syria,45531,1085012
+Greece,2024,6,Türkiye,36204,1085012
+Greece,2024,7,Egypt,30630,1085012
+Greece,2024,8,Kazakhstan,29238,1085012
+Greece,2024,9,United States,24748,1085012
+Greece,2024,10,Australia,21915,1085012
+Hungary,1990,1,North Macedonia,46027,107450
+Hungary,1990,2,Russia,38081,107450
+Hungary,1990,3,Ukraine,3040,107450
+Hungary,1990,4,United States,2956,107450
+Hungary,1990,5,Iran,1800,107450
+Hungary,1990,6,South Korea,1076,107450
+Hungary,1990,7,India,978,107450
+Hungary,1990,8,China,941,107450
+Hungary,1990,9,Australia,832,107450
+Hungary,1990,10,Iraq,732,107450
+Hungary,1995,1,North Macedonia,23063,94969
+Hungary,1995,2,Russia,20575,94969
+Hungary,1995,3,Ukraine,11454,94969
+Hungary,1995,4,Serbia,8421,94969
+Hungary,1995,5,China,4242,94969
+Hungary,1995,6,United States,3967,94969
+Hungary,1995,7,United Kingdom,2091,94969
+Hungary,1995,8,Iran,1595,94969
+Hungary,1995,9,Vietnam,1499,94969
+Hungary,1995,10,South Korea,953,94969
+Hungary,2000,1,Ukraine,19867,82424
+Hungary,2000,2,Serbia,16841,82424
+Hungary,2000,3,China,7543,82424
+Hungary,2000,4,United States,4977,82424
+Hungary,2000,5,United Kingdom,3661,82424
+Hungary,2000,6,Russia,3069,82424
+Hungary,2000,7,Vietnam,2345,82424
+Hungary,2000,8,Switzerland,1512,82424
+Hungary,2000,9,Türkiye,1452,82424
+Hungary,2000,10,Canada,1422,82424
+Hungary,2005,1,Ukraine,24333,103465
+Hungary,2005,2,Serbia,20672,103465
+Hungary,2005,3,China,9259,103465
+Hungary,2005,4,United States,6109,103465
+Hungary,2005,5,United Kingdom,4494,103465
+Hungary,2005,6,Russia,3768,103465
+Hungary,2005,7,Vietnam,2880,103465
+Hungary,2005,8,Afghanistan,2385,103465
+Hungary,2005,9,Switzerland,1857,103465
+Hungary,2005,10,Türkiye,1782,103465
+Hungary,2010,1,Ukraine,29075,122121
+Hungary,2010,2,Serbia,24689,122121
+Hungary,2010,3,China,11058,122121
+Hungary,2010,4,United States,7295,122121
+Hungary,2010,5,United Kingdom,5367,122121
+Hungary,2010,6,Russia,4500,122121
+Hungary,2010,7,Vietnam,3440,122121
+Hungary,2010,8,Switzerland,2218,122121
+Hungary,2010,9,Türkiye,2128,122121
+Hungary,2010,10,Canada,2084,122121
+Hungary,2015,1,Ukraine,39189,180700
+Hungary,2015,2,Serbia,37115,180700
+Hungary,2015,3,Syria,19083,180700
+Hungary,2015,4,China,13867,180700
+Hungary,2015,5,Afghanistan,9411,180700
+Hungary,2015,6,United Kingdom,7414,180700
+Hungary,2015,7,United States,7273,180700
+Hungary,2015,8,Pakistan,3677,180700
+Hungary,2015,9,Russia,3462,180700
+Hungary,2015,10,Vietnam,3091,180700
+Hungary,2020,1,Ukraine,70944,233397
+Hungary,2020,2,Serbia,48194,233397
+Hungary,2020,3,China,17648,233397
+Hungary,2020,4,United Kingdom,15065,233397
+Hungary,2020,5,United States,9362,233397
+Hungary,2020,6,Vietnam,5272,233397
+Hungary,2020,7,Russia,4583,233397
+Hungary,2020,8,Iran,4125,233397
+Hungary,2020,9,Switzerland,3692,233397
+Hungary,2020,10,Türkiye,3391,233397
+Hungary,2024,1,Ukraine,83688,275319
+Hungary,2024,2,Serbia,56850,275319
+Hungary,2024,3,China,20818,275319
+Hungary,2024,4,United Kingdom,17771,275319
+Hungary,2024,5,United States,11044,275319
+Hungary,2024,6,Vietnam,6219,275319
+Hungary,2024,7,Russia,5406,275319
+Hungary,2024,8,Iran,4866,275319
+Hungary,2024,9,Switzerland,4355,275319
+Hungary,2024,10,Türkiye,4000,275319
+Ireland,1990,1,United Kingdom,174509,209126
+Ireland,1990,2,United States,14625,209126
+Ireland,1990,3,Australia,4510,209126
+Ireland,1990,4,Nigeria,3605,209126
+Ireland,1990,5,South Africa,2904,209126
+Ireland,1990,6,Canada,2760,209126
+Ireland,1990,7,China,1668,209126
+Ireland,1990,8,Philippines,1171,209126
+Ireland,1990,9,Russia,1070,209126
+Ireland,1990,10,India,738,209126
+Ireland,1995,1,United Kingdom,187615,225765
+Ireland,1995,2,United States,15417,225765
+Ireland,1995,3,Australia,4329,225765
+Ireland,1995,4,Nigeria,4081,225765
+Ireland,1995,5,South Africa,3190,225765
+Ireland,1995,6,Canada,2631,225765
+Ireland,1995,7,China,2188,225765
+Ireland,1995,8,Philippines,1603,225765
+Ireland,1995,9,Russia,1275,225765
+Ireland,1995,10,India,1104,225765
+Ireland,2000,1,United Kingdom,239615,312144
+Ireland,2000,2,United States,23490,312144
+Ireland,2000,3,Nigeria,8532,312144
+Ireland,2000,4,Australia,7675,312144
+Ireland,2000,5,South Africa,6468,312144
+Ireland,2000,6,China,5321,312144
+Ireland,2000,7,Canada,4633,312144
+Ireland,2000,8,Philippines,4076,312144
+Ireland,2000,9,India,3069,312144
+Ireland,2000,10,Pakistan,2942,312144
+Ireland,2005,1,United Kingdom,282759,396655
+Ireland,2005,2,United States,31600,396655
+Ireland,2005,3,Nigeria,15083,396655
+Ireland,2005,4,China,10307,396655
+Ireland,2005,5,Philippines,8706,396655
+Ireland,2005,6,India,8174,396655
+Ireland,2005,7,Australia,7978,396655
+Ireland,2005,8,South Africa,7871,396655
+Ireland,2005,9,Pakistan,5353,396655
+Ireland,2005,10,Canada,5290,396655
+Ireland,2010,1,United Kingdom,288432,425672
+Ireland,2010,2,United States,28327,425672
+Ireland,2010,3,Nigeria,19362,425672
+Ireland,2010,4,India,16348,425672
+Ireland,2010,5,Philippines,13192,425672
+Ireland,2010,6,China,11474,425672
+Ireland,2010,7,Brazil,8431,425672
+Ireland,2010,8,South Africa,8116,425672
+Ireland,2010,9,Pakistan,7888,425672
+Ireland,2010,10,Australia,6205,425672
+Ireland,2015,1,United Kingdom,278827,433522
+Ireland,2015,2,United States,28482,433522
+Ireland,2015,3,India,20363,433522
+Ireland,2015,4,Nigeria,16995,433522
+Ireland,2015,5,Philippines,14560,433522
+Ireland,2015,6,Brazil,14425,433522
+Ireland,2015,7,Pakistan,12019,433522
+Ireland,2015,8,China,11276,433522
+Ireland,2015,9,South Africa,8088,433522
+Ireland,2015,10,Australia,6602,433522
+Ireland,2020,1,United Kingdom,285496,517150
+Ireland,2020,2,India,42645,517150
+Ireland,2020,3,United States,32488,517150
+Ireland,2020,4,Brazil,30415,517150
+Ireland,2020,5,Nigeria,19296,517150
+Ireland,2020,6,Philippines,18185,517150
+Ireland,2020,7,China,14712,517150
+Ireland,2020,8,Pakistan,14470,517150
+Ireland,2020,9,South Africa,13073,517150
+Ireland,2020,10,Moldova,12433,517150
+Ireland,2024,1,United Kingdom,293559,718236
+Ireland,2024,2,Ukraine,125016,718236
+Ireland,2024,3,India,70228,718236
+Ireland,2024,4,Brazil,48605,718236
+Ireland,2024,5,United States,36363,718236
+Ireland,2024,6,Nigeria,22078,718236
+Ireland,2024,7,Philippines,21796,718236
+Ireland,2024,8,Moldova,19842,718236
+Ireland,2024,9,South Africa,18857,718236
+Ireland,2024,10,China,18391,718236
+Italy,1990,1,Switzerland,188489,873895
+Italy,1990,2,Albania,60088,873895
+Italy,1990,3,Morocco,59902,873895
+Italy,1990,4,United States,47389,873895
+Italy,1990,5,United Kingdom,41144,873895
+Italy,1990,6,Libya,39187,873895
+Italy,1990,7,Argentina,36435,873895
+Italy,1990,8,Tunisia,34201,873895
+Italy,1990,9,Venezuela,26078,873895
+Italy,1990,10,North Macedonia,22704,873895
+Italy,1995,1,Switzerland,194711,1112609
+Italy,1995,2,Albania,94077,1112609
+Italy,1995,3,Morocco,92931,1112609
+Italy,1995,4,United States,49414,1112609
+Italy,1995,5,United Kingdom,45845,1112609
+Italy,1995,6,Tunisia,44490,1112609
+Italy,1995,7,Argentina,43178,1112609
+Italy,1995,8,Libya,39245,1112609
+Italy,1995,9,Venezuela,30614,1112609
+Italy,1995,10,North Macedonia,30034,1112609
+Italy,2000,1,Switzerland,193999,1414380
+Italy,2000,2,Albania,141643,1414380
+Italy,2000,3,Morocco,138432,1414380
+Italy,2000,4,Tunisia,55575,1414380
+Italy,2000,5,United States,49777,1414380
+Italy,2000,6,Argentina,49381,1414380
+Italy,2000,7,United Kingdom,49372,1414380
+Italy,2000,8,Philippines,43433,1414380
+Italy,2000,9,Brazil,38936,1414380
+Italy,2000,10,North Macedonia,38195,1414380
+Italy,2005,1,Albania,260914,2218050
+Italy,2005,2,Morocco,232975,2218050
+Italy,2005,3,Switzerland,193436,2218050
+Italy,2005,4,Ukraine,83824,2218050
+Italy,2005,5,China,82605,2218050
+Italy,2005,6,Tunisia,71634,2218050
+Italy,2005,7,Philippines,70868,2218050
+Italy,2005,8,Brazil,59125,2218050
+Italy,2005,9,India,58163,2218050
+Italy,2005,10,Argentina,57429,2218050
+Italy,2010,1,Albania,386978,3186594
+Italy,2010,2,Morocco,346197,3186594
+Italy,2010,3,Switzerland,193334,3186594
+Italy,2010,4,Ukraine,171779,3186594
+Italy,2010,5,China,141087,3186594
+Italy,2010,6,Moldova,123348,3186594
+Italy,2010,7,Philippines,102451,3186594
+Italy,2010,8,India,98675,3186594
+Italy,2010,9,Tunisia,90041,3186594
+Italy,2010,10,Peru,89556,3186594
+Italy,2015,1,Albania,418672,3781655
+Italy,2015,2,Morocco,399627,3781655
+Italy,2015,3,Ukraine,212992,3781655
+Italy,2015,4,China,192597,3781655
+Italy,2015,5,Switzerland,189643,3781655
+Italy,2015,6,Moldova,158746,3781655
+Italy,2015,7,Philippines,131756,3781655
+Italy,2015,8,India,130430,3781655
+Italy,2015,9,Peru,106231,3781655
+Italy,2015,10,Egypt,103239,3781655
+Italy,2020,1,Albania,493666,4515132
+Italy,2020,2,Morocco,450791,4515132
+Italy,2020,3,Ukraine,243390,4515132
+Italy,2020,4,China,241671,4515132
+Italy,2020,5,Moldova,200676,4515132
+Italy,2020,6,Switzerland,188643,4515132
+Italy,2020,7,India,167256,4515132
+Italy,2020,8,Philippines,145508,4515132
+Italy,2020,9,Bangladesh,138205,4515132
+Italy,2020,10,Brazil,135965,4515132
+Italy,2024,1,Albania,542638,4997082
+Italy,2024,2,Morocco,472734,4997082
+Italy,2024,3,Ukraine,396128,4997082
+Italy,2024,4,China,240895,4997082
+Italy,2024,5,Moldova,218594,4997082
+Italy,2024,6,India,186967,4997082
+Italy,2024,7,Switzerland,181622,4997082
+Italy,2024,8,Bangladesh,179289,4997082
+Italy,2024,9,Pakistan,158436,4997082
+Italy,2024,10,Egypt,157018,4997082
+Latvia,1990,1,Russia,473207,588189
+Latvia,1990,2,Belarus,60530,588189
+Latvia,1990,3,Ukraine,46572,588189
+Latvia,1990,4,Moldova,1629,588189
+Latvia,1990,5,Armenia,1552,588189
+Latvia,1990,6,Azerbaijan,1399,588189
+Latvia,1990,7,Georgia,697,588189
+Latvia,1990,8,Kyrgyzstan,593,588189
+Latvia,1990,9,Kazakhstan,528,588189
+Latvia,1990,10,Uzbekistan,309,588189
+Latvia,1995,1,Russia,354000,489539
+Latvia,1995,2,Belarus,69060,489539
+Latvia,1995,3,Ukraine,49867,489539
+Latvia,1995,4,Kazakhstan,4627,489539
+Latvia,1995,5,Azerbaijan,2254,489539
+Latvia,1995,6,Moldova,2027,489539
+Latvia,1995,7,Uzbekistan,1614,489539
+Latvia,1995,8,Georgia,1368,489539
+Latvia,1995,9,Armenia,1312,489539
+Latvia,1995,10,Kyrgyzstan,913,489539
+Latvia,2000,1,Russia,234753,390882
+Latvia,2000,2,Belarus,77583,390882
+Latvia,2000,3,Ukraine,53157,390882
+Latvia,2000,4,Kazakhstan,8726,390882
+Latvia,2000,5,Azerbaijan,3109,390882
+Latvia,2000,6,Uzbekistan,2919,390882
+Latvia,2000,7,Moldova,2426,390882
+Latvia,2000,8,Georgia,2039,390882
+Latvia,2000,9,Kyrgyzstan,1233,390882
+Latvia,2000,10,Armenia,1073,390882
+Latvia,2005,1,Russia,201748,340351
+Latvia,2005,2,Belarus,67044,340351
+Latvia,2005,3,Ukraine,47145,340351
+Latvia,2005,4,Kazakhstan,7993,340351
+Latvia,2005,5,Azerbaijan,2806,340351
+Latvia,2005,6,Uzbekistan,2641,340351
+Latvia,2005,7,Moldova,2261,340351
+Latvia,2005,8,Georgia,1850,340351
+Latvia,2005,9,Kyrgyzstan,1124,340351
+Latvia,2005,10,Armenia,1010,340351
+Latvia,2010,1,Russia,163606,281232
+Latvia,2010,2,Belarus,54799,281232
+Latvia,2010,3,Ukraine,39933,281232
+Latvia,2010,4,Kazakhstan,7058,281232
+Latvia,2010,5,Azerbaijan,2433,281232
+Latvia,2010,6,Uzbekistan,2296,281232
+Latvia,2010,7,Moldova,2039,281232
+Latvia,2010,8,Georgia,1614,281232
+Latvia,2010,9,United Kingdom,1369,281232
+Latvia,2010,10,Kyrgyzstan,987,281232
+Latvia,2015,1,Russia,136376,239327
+Latvia,2015,2,Belarus,48588,239327
+Latvia,2015,3,Ukraine,34080,239327
+Latvia,2015,4,Kazakhstan,5931,239327
+Latvia,2015,5,United Kingdom,2218,239327
+Latvia,2015,6,Uzbekistan,2052,239327
+Latvia,2015,7,Azerbaijan,1922,239327
+Latvia,2015,8,Moldova,1705,239327
+Latvia,2015,9,Georgia,1317,239327
+Latvia,2015,10,Kyrgyzstan,809,239327
+Latvia,2020,1,Russia,116771,215839
+Latvia,2020,2,Belarus,42251,215839
+Latvia,2020,3,Ukraine,32262,215839
+Latvia,2020,4,Kazakhstan,5651,215839
+Latvia,2020,5,United Kingdom,3712,215839
+Latvia,2020,6,Uzbekistan,2569,215839
+Latvia,2020,7,Azerbaijan,1953,215839
+Latvia,2020,8,Moldova,1707,215839
+Latvia,2020,9,India,1290,215839
+Latvia,2020,10,Georgia,1285,215839
+Latvia,2024,1,Russia,107529,198757
+Latvia,2024,2,Belarus,38908,198757
+Latvia,2024,3,Ukraine,29708,198757
+Latvia,2024,4,Kazakhstan,5204,198757
+Latvia,2024,5,United Kingdom,3418,198757
+Latvia,2024,6,Uzbekistan,2366,198757
+Latvia,2024,7,Azerbaijan,1798,198757
+Latvia,2024,8,Moldova,1572,198757
+Latvia,2024,9,India,1188,198757
+Latvia,2024,10,Georgia,1183,198757
+Lithuania,1990,1,Russia,158448,314990
+Lithuania,1990,2,Belarus,80249,314990
+Lithuania,1990,3,Ukraine,43228,314990
+Lithuania,1990,4,Kazakhstan,13109,314990
+Lithuania,1990,5,Uzbekistan,4197,314990
+Lithuania,1990,6,Turkmenistan,3341,314990
+Lithuania,1990,7,Azerbaijan,2193,314990
+Lithuania,1990,8,Georgia,2036,314990
+Lithuania,1990,9,Moldova,1763,314990
+Lithuania,1990,10,Tajikistan,1481,314990
+Lithuania,1995,1,Russia,121622,239217
+Lithuania,1995,2,Belarus,71602,239217
+Lithuania,1995,3,Ukraine,25598,239217
+Lithuania,1995,4,Kazakhstan,8354,239217
+Lithuania,1995,5,Uzbekistan,2077,239217
+Lithuania,1995,6,Azerbaijan,1711,239217
+Lithuania,1995,7,United States,1310,239217
+Lithuania,1995,8,Georgia,1144,239217
+Lithuania,1995,9,Moldova,1081,239217
+Lithuania,1995,10,Armenia,870,239217
+Lithuania,2000,1,Russia,95271,187365
+Lithuania,2000,2,Belarus,56088,187365
+Lithuania,2000,3,Ukraine,20051,187365
+Lithuania,2000,4,Kazakhstan,6544,187365
+Lithuania,2000,5,Uzbekistan,1626,187365
+Lithuania,2000,6,Azerbaijan,1340,187365
+Lithuania,2000,7,United States,1026,187365
+Lithuania,2000,8,Georgia,896,187365
+Lithuania,2000,9,Moldova,846,187365
+Lithuania,2000,10,Armenia,681,187365
+Lithuania,2005,1,Russia,88849,177759
+Lithuania,2005,2,Belarus,52280,177759
+Lithuania,2005,3,Ukraine,18521,177759
+Lithuania,2005,4,Kazakhstan,6388,177759
+Lithuania,2005,5,United Kingdom,2224,177759
+Lithuania,2005,6,Uzbekistan,1480,177759
+Lithuania,2005,7,Azerbaijan,1271,177759
+Lithuania,2005,8,United States,936,177759
+Lithuania,2005,9,Georgia,868,177759
+Lithuania,2005,10,Moldova,834,177759
+Lithuania,2010,1,Russia,70305,143970
+Lithuania,2010,2,Belarus,41370,143970
+Lithuania,2010,3,Ukraine,14475,143970
+Lithuania,2010,4,Kazakhstan,5366,143970
+Lithuania,2010,5,United Kingdom,3901,143970
+Lithuania,2010,6,Norway,1142,143970
+Lithuania,2010,7,Uzbekistan,1133,143970
+Lithuania,2010,8,Azerbaijan,1031,143970
+Lithuania,2010,9,Georgia,723,143970
+Lithuania,2010,10,United States,719,143970
+Lithuania,2015,1,Russia,58511,121083
+Lithuania,2015,2,Belarus,33613,121083
+Lithuania,2015,3,Ukraine,12347,121083
+Lithuania,2015,4,Kazakhstan,4477,121083
+Lithuania,2015,5,United Kingdom,4306,121083
+Lithuania,2015,6,Norway,1418,121083
+Lithuania,2015,7,Uzbekistan,945,121083
+Lithuania,2015,8,Azerbaijan,878,121083
+Lithuania,2015,9,Georgia,656,121083
+Lithuania,2015,10,Armenia,579,121083
+Lithuania,2020,1,Russia,51718,127665
+Lithuania,2020,2,Belarus,33813,127665
+Lithuania,2020,3,Ukraine,20566,127665
+Lithuania,2020,4,United Kingdom,6620,127665
+Lithuania,2020,5,Kazakhstan,4248,127665
+Lithuania,2020,6,Norway,2763,127665
+Lithuania,2020,7,Moldova,936,127665
+Lithuania,2020,8,Uzbekistan,809,127665
+Lithuania,2020,9,Azerbaijan,690,127665
+Lithuania,2020,10,United States,588,127665
+Lithuania,2024,1,Russia,54490,156737
+Lithuania,2024,2,Ukraine,43908,156737
+Lithuania,2024,3,Belarus,35625,156737
+Lithuania,2024,4,United Kingdom,6975,156737
+Lithuania,2024,5,Kazakhstan,4475,156737
+Lithuania,2024,6,Norway,2911,156737
+Lithuania,2024,7,Moldova,986,156737
+Lithuania,2024,8,Uzbekistan,852,156737
+Lithuania,2024,9,Azerbaijan,727,156737
+Lithuania,2024,10,United States,619,156737
+Luxembourg,1990,1,Serbia,4602,22051
+Luxembourg,1990,2,United Kingdom,2355,22051
+Luxembourg,1990,3,Bosnia,2334,22051
+Luxembourg,1990,4,Montenegro,2301,22051
+Luxembourg,1990,5,North Macedonia,1957,22051
+Luxembourg,1990,6,Cabo Verde,1148,22051
+Luxembourg,1990,7,United States,1098,22051
+Luxembourg,1990,8,China,1017,22051
+Luxembourg,1990,9,Switzerland,646,22051
+Luxembourg,1990,10,Russia,377,22051
+Luxembourg,1995,1,Montenegro,4925,21856
+Luxembourg,1995,2,United Kingdom,3041,21856
+Luxembourg,1995,3,Serbia,2288,21856
+Luxembourg,1995,4,Bosnia,2220,21856
+Luxembourg,1995,5,Cabo Verde,1278,21856
+Luxembourg,1995,6,North Macedonia,1124,21856
+Luxembourg,1995,7,United States,1066,21856
+Luxembourg,1995,8,China,966,21856
+Luxembourg,1995,9,Switzerland,554,21856
+Luxembourg,1995,10,Russia,358,21856
+Luxembourg,2000,1,Montenegro,5012,21776
+Luxembourg,2000,2,United Kingdom,3760,21776
+Luxembourg,2000,3,Serbia,2507,21776
+Luxembourg,2000,4,Bosnia,2130,21776
+Luxembourg,2000,5,Cabo Verde,1422,21776
+Luxembourg,2000,6,United States,965,21776
+Luxembourg,2000,7,China,927,21776
+Luxembourg,2000,8,Switzerland,468,21776
+Luxembourg,2000,9,Russia,344,21776
+Luxembourg,2000,10,North Macedonia,304,21776
+Luxembourg,2005,1,Montenegro,6563,21624
+Luxembourg,2005,2,United Kingdom,4047,21624
+Luxembourg,2005,3,Serbia,1929,21624
+Luxembourg,2005,4,Bosnia,1848,21624
+Luxembourg,2005,5,Cabo Verde,1234,21624
+Luxembourg,2005,6,United States,836,21624
+Luxembourg,2005,7,China,804,21624
+Luxembourg,2005,8,Switzerland,406,21624
+Luxembourg,2005,9,Russia,298,21624
+Luxembourg,2005,10,North Macedonia,264,21624
+Luxembourg,2010,1,Montenegro,5600,21633
+Luxembourg,2010,2,United Kingdom,4329,21633
+Luxembourg,2010,3,Serbia,3881,21633
+Luxembourg,2010,4,Bosnia,1587,21633
+Luxembourg,2010,5,Cabo Verde,1060,21633
+Luxembourg,2010,6,United States,718,21633
+Luxembourg,2010,7,China,691,21633
+Luxembourg,2010,8,Switzerland,349,21633
+Luxembourg,2010,9,Russia,256,21633
+Luxembourg,2010,10,North Macedonia,227,21633
+Luxembourg,2015,1,Montenegro,8543,32976
+Luxembourg,2015,2,United Kingdom,6604,32976
+Luxembourg,2015,3,Serbia,5920,32976
+Luxembourg,2015,4,Bosnia,2421,32976
+Luxembourg,2015,5,Cabo Verde,1617,32976
+Luxembourg,2015,6,United States,1095,32976
+Luxembourg,2015,7,China,1054,32976
+Luxembourg,2015,8,Switzerland,532,32976
+Luxembourg,2015,9,Russia,390,32976
+Luxembourg,2015,10,North Macedonia,346,32976
+Luxembourg,2020,1,Cabo Verde,7108,79440
+Luxembourg,2020,2,United Kingdom,5633,79440
+Luxembourg,2020,3,China,4295,79440
+Luxembourg,2020,4,Brazil,3722,79440
+Luxembourg,2020,5,Serbia,3682,79440
+Luxembourg,2020,6,United States,2972,79440
+Luxembourg,2020,7,India,2791,79440
+Luxembourg,2020,8,Russia,2780,79440
+Luxembourg,2020,9,Bosnia,2732,79440
+Luxembourg,2020,10,Montenegro,2715,79440
+Luxembourg,2024,1,Cabo Verde,8211,91760
+Luxembourg,2024,2,United Kingdom,6507,91760
+Luxembourg,2024,3,China,4961,91760
+Luxembourg,2024,4,Brazil,4300,91760
+Luxembourg,2024,5,Serbia,4253,91760
+Luxembourg,2024,6,United States,3433,91760
+Luxembourg,2024,7,India,3224,91760
+Luxembourg,2024,8,Russia,3211,91760
+Luxembourg,2024,9,Bosnia,3156,91760
+Luxembourg,2024,10,Montenegro,3136,91760
+Malta,1990,1,United Kingdom,5333,13412
+Malta,1990,2,Australia,3435,13412
+Malta,1990,3,Canada,1385,13412
+Malta,1990,4,United States,832,13412
+Malta,1990,5,Libya,435,13412
+Malta,1990,6,Egypt,255,13412
+Malta,1990,7,Tunisia,161,13412
+Malta,1990,8,China,148,13412
+Malta,1990,9,India,130,13412
+Malta,1990,10,Russia,129,13412
+Malta,1995,1,United Kingdom,6258,15747
+Malta,1995,2,Australia,4022,15747
+Malta,1995,3,Canada,1622,15747
+Malta,1995,4,United States,974,15747
+Malta,1995,5,Libya,509,15747
+Malta,1995,6,Egypt,299,15747
+Malta,1995,7,Tunisia,188,15747
+Malta,1995,8,China,173,15747
+Malta,1995,9,India,152,15747
+Malta,1995,10,Russia,151,15747
+Malta,2000,1,United Kingdom,7313,18234
+Malta,2000,2,Australia,4128,18234
+Malta,2000,3,Canada,1603,18234
+Malta,2000,4,United States,1051,18234
+Malta,2000,5,Libya,645,18234
+Malta,2000,6,Russia,382,18234
+Malta,2000,7,Egypt,379,18234
+Malta,2000,8,Serbia,302,18234
+Malta,2000,9,Tunisia,239,18234
+Malta,2000,10,China,220,18234
+Malta,2005,1,United Kingdom,8005,19970
+Malta,2005,2,Australia,4016,19970
+Malta,2005,3,Canada,1519,19970
+Malta,2005,4,United States,1087,19970
+Malta,2005,5,Libya,755,19970
+Malta,2005,6,Russia,598,19970
+Malta,2005,7,Serbia,472,19970
+Malta,2005,8,Egypt,446,19970
+Malta,2005,9,Tunisia,281,19970
+Malta,2005,10,China,259,19970
+Malta,2010,1,United Kingdom,8482,26415
+Malta,2010,2,Somalia,3723,26415
+Malta,2010,3,Australia,3461,26415
+Malta,2010,4,Canada,1493,26415
+Malta,2010,5,Eritrea,1354,26415
+Malta,2010,6,United States,1053,26415
+Malta,2010,7,Russia,775,26415
+Malta,2010,8,Libya,655,26415
+Malta,2010,9,Serbia,450,26415
+Malta,2010,10,Philippines,391,26415
+Malta,2015,1,United Kingdom,14361,40110
+Malta,2015,2,Australia,6006,40110
+Malta,2015,3,Canada,2440,40110
+Malta,2015,4,Somalia,1882,40110
+Malta,2015,5,Libya,1745,40110
+Malta,2015,6,United States,1667,40110
+Malta,2015,7,Syria,1488,40110
+Malta,2015,8,Russia,1315,40110
+Malta,2015,9,Eritrea,929,40110
+Malta,2015,10,Serbia,764,40110
+Malta,2020,1,United Kingdom,31494,87501
+Malta,2020,2,Australia,13091,87501
+Malta,2020,3,Canada,5317,87501
+Malta,2020,4,Somalia,4101,87501
+Malta,2020,5,Libya,3801,87501
+Malta,2020,6,United States,3632,87501
+Malta,2020,7,Syria,3242,87501
+Malta,2020,8,Russia,2865,87501
+Malta,2020,9,Eritrea,2023,87501
+Malta,2020,10,Serbia,1663,87501
+Malta,2024,1,United Kingdom,54739,152087
+Malta,2024,2,Australia,22753,152087
+Malta,2024,3,Canada,9242,152087
+Malta,2024,4,Somalia,7128,152087
+Malta,2024,5,Libya,6607,152087
+Malta,2024,6,United States,6313,152087
+Malta,2024,7,Syria,5635,152087
+Malta,2024,8,Russia,4980,152087
+Malta,2024,9,Eritrea,3516,152087
+Malta,2024,10,Serbia,2890,152087
+Netherlands,1990,1,Indonesia,188506,811426
+Netherlands,1990,2,Suriname,170264,811426
+Netherlands,1990,3,Türkiye,156544,811426
+Netherlands,1990,4,Morocco,128222,811426
+Netherlands,1990,5,United Kingdom,38450,811426
+Netherlands,1990,6,United States,14784,811426
+Netherlands,1990,7,Russia,12438,811426
+Netherlands,1990,8,China,11645,811426
+Netherlands,1990,9,Pakistan,9069,811426
+Netherlands,1990,10,Vietnam,8919,811426
+Netherlands,1995,1,Suriname,180929,887341
+Netherlands,1995,2,Indonesia,179078,887341
+Netherlands,1995,3,Türkiye,166756,887341
+Netherlands,1995,4,Morocco,140272,887341
+Netherlands,1995,5,United Kingdom,42869,887341
+Netherlands,1995,6,United States,17286,887341
+Netherlands,1995,7,Somalia,16116,887341
+Netherlands,1995,8,China,15660,887341
+Netherlands,1995,9,Iran,13742,887341
+Netherlands,1995,10,Russia,12619,887341
+Netherlands,2000,1,Suriname,185665,986093
+Netherlands,2000,2,Türkiye,179820,986093
+Netherlands,2000,3,Indonesia,166871,986093
+Netherlands,2000,4,Morocco,154195,986093
+Netherlands,2000,5,United Kingdom,44561,986093
+Netherlands,2000,6,Iraq,31854,986093
+Netherlands,2000,7,China,22271,986093
+Netherlands,2000,8,Afghanistan,22120,986093
+Netherlands,2000,9,Somalia,21618,986093
+Netherlands,2000,10,United States,20867,986093
+Netherlands,2005,1,Türkiye,195962,1090758
+Netherlands,2005,2,Suriname,189795,1090758
+Netherlands,2005,3,Morocco,168600,1090758
+Netherlands,2005,4,Indonesia,154419,1090758
+Netherlands,2005,5,United Kingdom,47083,1090758
+Netherlands,2005,6,China,44711,1090758
+Netherlands,2005,7,Iraq,35664,1090758
+Netherlands,2005,8,Afghanistan,32269,1090758
+Netherlands,2005,9,Russia,31095,1090758
+Netherlands,2005,10,Iran,23936,1090758
+Netherlands,2010,1,Türkiye,197120,1128848
+Netherlands,2010,2,Suriname,186582,1128848
+Netherlands,2010,3,Morocco,167568,1128848
+Netherlands,2010,4,Indonesia,139220,1128848
+Netherlands,2010,5,China,53844,1128848
+Netherlands,2010,6,United Kingdom,47223,1128848
+Netherlands,2010,7,Iraq,40977,1128848
+Netherlands,2010,8,Russia,36404,1128848
+Netherlands,2010,9,Afghanistan,31418,1128848
+Netherlands,2010,10,Iran,25769,1128848
+Netherlands,2015,1,Türkiye,191653,1139959
+Netherlands,2015,2,Suriname,180157,1139959
+Netherlands,2015,3,Morocco,168524,1139959
+Netherlands,2015,4,Indonesia,124938,1139959
+Netherlands,2015,5,China,63431,1139959
+Netherlands,2015,6,United Kingdom,49564,1139959
+Netherlands,2015,7,Iraq,40762,1139959
+Netherlands,2015,8,Afghanistan,33051,1139959
+Netherlands,2015,9,Iran,29385,1139959
+Netherlands,2015,10,United States,28357,1139959
+Netherlands,2020,1,Türkiye,199017,1363667
+Netherlands,2020,2,Suriname,178623,1363667
+Netherlands,2020,3,Morocco,172458,1363667
+Netherlands,2020,4,Indonesia,110625,1363667
+Netherlands,2020,5,Syria,94377,1363667
+Netherlands,2020,6,China,73837,1363667
+Netherlands,2020,7,United Kingdom,60377,1363667
+Netherlands,2020,8,India,48706,1363667
+Netherlands,2020,9,Iraq,45677,1363667
+Netherlands,2020,10,Iran,37422,1363667
+Netherlands,2024,1,Türkiye,217388,1706446
+Netherlands,2024,2,Suriname,177165,1706446
+Netherlands,2024,3,Morocco,176423,1706446
+Netherlands,2024,4,Syria,153160,1706446
+Netherlands,2024,5,Ukraine,120222,1706446
+Netherlands,2024,6,Indonesia,100339,1706446
+Netherlands,2024,7,China,82477,1706446
+Netherlands,2024,8,India,76806,1706446
+Netherlands,2024,9,United Kingdom,62657,1706446
+Netherlands,2024,10,Iraq,48412,1706446
+Poland,1990,1,Ukraine,439668,700269
+Poland,1990,2,Belarus,139220,700269
+Poland,1990,3,Russia,98934,700269
+Poland,1990,4,Bosnia,4824,700269
+Poland,1990,5,United States,4615,700269
+Poland,1990,6,Kazakhstan,1967,700269
+Poland,1990,7,United Kingdom,1793,700269
+Poland,1990,8,Serbia,1779,700269
+Poland,1990,9,Canada,1169,700269
+Poland,1990,10,Vietnam,1018,700269
+Poland,1995,1,Ukraine,378964,604309
+Poland,1995,2,Belarus,123303,604309
+Poland,1995,3,Russia,76486,604309
+Poland,1995,4,United States,6144,604309
+Poland,1995,5,Bosnia,4056,604309
+Poland,1995,6,Kazakhstan,2459,604309
+Poland,1995,7,United Kingdom,2106,604309
+Poland,1995,8,Serbia,1578,604309
+Poland,1995,9,Canada,1318,604309
+Poland,1995,10,Vietnam,1224,604309
+Poland,2000,1,Ukraine,326638,525031
+Poland,2000,2,Belarus,109205,525031
+Poland,2000,3,Russia,59131,525031
+Poland,2000,4,United States,8180,525031
+Poland,2000,5,Bosnia,3411,525031
+Poland,2000,6,Kazakhstan,3075,525031
+Poland,2000,7,United Kingdom,2475,525031
+Poland,2000,8,Canada,1485,525031
+Poland,2000,9,Vietnam,1473,525031
+Poland,2000,10,Serbia,1400,525031
+Poland,2005,1,Ukraine,279623,466068
+Poland,2005,2,Belarus,97118,466068
+Poland,2005,3,Russia,49654,466068
+Poland,2005,4,United States,9688,466068
+Poland,2005,5,United Kingdom,5196,466068
+Poland,2005,6,Kazakhstan,3911,466068
+Poland,2005,7,Bosnia,3420,466068
+Poland,2005,8,Vietnam,2194,466068
+Poland,2005,9,Canada,1674,466068
+Poland,2005,10,Armenia,1252,466068
+Poland,2010,1,Ukraine,238636,430391
+Poland,2010,2,Belarus,86532,430391
+Poland,2010,3,Russia,43255,430391
+Poland,2010,4,United Kingdom,15498,430391
+Poland,2010,5,United States,10896,430391
+Poland,2010,6,Kazakhstan,5014,430391
+Poland,2010,7,Bosnia,3705,430391
+Poland,2010,8,Vietnam,3620,430391
+Poland,2010,9,Armenia,2686,430391
+Poland,2010,10,China,2123,430391
+Poland,2015,1,Ukraine,207016,414631
+Poland,2015,2,Belarus,76339,414631
+Poland,2015,3,United Kingdom,41992,414631
+Poland,2015,4,Russia,30954,414631
+Poland,2015,5,United States,16179,414631
+Poland,2015,6,Kazakhstan,6168,414631
+Poland,2015,7,Vietnam,3539,414631
+Poland,2015,8,Canada,2903,414631
+Poland,2015,9,Armenia,2833,414631
+Poland,2015,10,Norway,2800,414631
+Poland,2020,1,Ukraine,180211,461940
+Poland,2020,2,United Kingdom,112768,461940
+Poland,2020,3,Belarus,67289,461940
+Poland,2020,4,United States,25274,461940
+Poland,2020,5,Russia,21433,461940
+Poland,2020,6,Norway,8212,461940
+Poland,2020,7,Kazakhstan,7548,461940
+Poland,2020,8,Canada,4725,461940
+Poland,2020,9,Vietnam,3196,461940
+Poland,2020,10,Armenia,2685,461940
+Poland,2024,1,Ukraine,1102774,1457591
+Poland,2024,2,United Kingdom,184964,1457591
+Poland,2024,3,Belarus,56258,1457591
+Poland,2024,4,United States,29646,1457591
+Poland,2024,5,Russia,15923,1457591
+Poland,2024,6,Norway,13563,1457591
+Poland,2024,7,Kazakhstan,8163,1457591
+Poland,2024,8,Canada,6421,1457591
+Poland,2024,9,Switzerland,4171,1457591
+Poland,2024,10,Vietnam,3330,1457591
+Portugal,1990,1,Angola,141573,337930
+Portugal,1990,2,Mozambique,74609,337930
+Portugal,1990,3,Cabo Verde,30179,337930
+Portugal,1990,4,Brazil,23722,337930
+Portugal,1990,5,Venezuela,14959,337930
+Portugal,1990,6,United Kingdom,6866,337930
+Portugal,1990,7,Guinea-Bissau,6588,337930
+Portugal,1990,8,South Africa,6464,337930
+Portugal,1990,9,Sao Tome,5581,337930
+Portugal,1990,10,United States,5467,337930
+Portugal,1995,1,Angola,154254,408143
+Portugal,1995,2,Mozambique,73598,408143
+Portugal,1995,3,Cabo Verde,36695,408143
+Portugal,1995,4,Brazil,35931,408143
+Portugal,1995,5,Venezuela,18220,408143
+Portugal,1995,6,Guinea-Bissau,13671,408143
+Portugal,1995,7,Sao Tome,8820,408143
+Portugal,1995,8,South Africa,8622,408143
+Portugal,1995,9,United Kingdom,8269,408143
+Portugal,1995,10,Switzerland,8128,408143
+Portugal,2000,1,Angola,173193,495024
+Portugal,2000,2,Mozambique,75573,495024
+Portugal,2000,3,Brazil,49599,495024
+Portugal,2000,4,Cabo Verde,44701,495024
+Portugal,2000,5,Venezuela,22222,495024
+Portugal,2000,6,Guinea-Bissau,21309,495024
+Portugal,2000,7,Switzerland,12821,495024
+Portugal,2000,8,Sao Tome,12417,495024
+Portugal,2000,9,South Africa,11131,495024
+Portugal,2000,10,Ukraine,10882,495024
+Portugal,2005,1,Angola,169591,596640
+Portugal,2005,2,Brazil,91614,596640
+Portugal,2005,3,Mozambique,74985,596640
+Portugal,2005,4,Cabo Verde,53008,596640
+Portugal,2005,5,Ukraine,28315,596640
+Portugal,2005,6,Guinea-Bissau,25289,596640
+Portugal,2005,7,Venezuela,23744,596640
+Portugal,2005,8,Sao Tome,15388,596640
+Portugal,2005,9,Switzerland,14775,596640
+Portugal,2005,10,United Kingdom,14299,596640
+Portugal,2010,1,Angola,137826,599269
+Portugal,2010,2,Brazil,118415,599269
+Portugal,2010,3,Mozambique,61946,599269
+Portugal,2010,4,Cabo Verde,52513,599269
+Portugal,2010,5,Ukraine,41047,599269
+Portugal,2010,6,Guinea-Bissau,25070,599269
+Portugal,2010,7,Venezuela,21323,599269
+Portugal,2010,8,Moldova,17400,599269
+Portugal,2010,9,United Kingdom,16215,599269
+Portugal,2010,10,Sao Tome,15804,599269
+Portugal,2015,1,Angola,156251,679338
+Portugal,2015,2,Brazil,134245,679338
+Portugal,2015,3,Mozambique,70228,679338
+Portugal,2015,4,Cabo Verde,59532,679338
+Portugal,2015,5,Ukraine,46533,679338
+Portugal,2015,6,Guinea-Bissau,28422,679338
+Portugal,2015,7,Venezuela,24174,679338
+Portugal,2015,8,Moldova,19726,679338
+Portugal,2015,9,United Kingdom,18383,679338
+Portugal,2015,10,Sao Tome,17915,679338
+Portugal,2020,1,Angola,179524,789221
+Portugal,2020,2,Brazil,154017,789221
+Portugal,2020,3,Mozambique,80570,789221
+Portugal,2020,4,Cabo Verde,68299,789221
+Portugal,2020,5,Ukraine,53384,789221
+Portugal,2020,6,Guinea-Bissau,32607,789221
+Portugal,2020,7,Venezuela,27732,789221
+Portugal,2020,8,Moldova,22630,789221
+Portugal,2020,9,United Kingdom,21089,789221
+Portugal,2020,10,Sao Tome,20552,789221
+Portugal,2024,1,Angola,201961,887854
+Portugal,2024,2,Brazil,173266,887854
+Portugal,2024,3,Mozambique,90640,887854
+Portugal,2024,4,Cabo Verde,76835,887854
+Portugal,2024,5,Ukraine,60056,887854
+Portugal,2024,6,Guinea-Bissau,36682,887854
+Portugal,2024,7,Venezuela,31198,887854
+Portugal,2024,8,Moldova,25458,887854
+Portugal,2024,9,United Kingdom,23725,887854
+Portugal,2024,10,Sao Tome,23121,887854
+Romania,1990,1,Moldova,59189,84172
+Romania,1990,2,Ukraine,17456,84172
+Romania,1990,3,North Macedonia,3603,84172
+Romania,1990,4,Türkiye,1032,84172
+Romania,1990,5,Iraq,999,84172
+Romania,1990,6,Iran,784,84172
+Romania,1990,7,Albania,633,84172
+Romania,1990,8,United States,443,84172
+Romania,1990,9,United Kingdom,33,84172
+Romania,1995,1,Moldova,50041,74419
+Romania,1995,2,Ukraine,15920,74419
+Romania,1995,3,Türkiye,1821,74419
+Romania,1995,4,North Macedonia,1754,74419
+Romania,1995,5,Iraq,1011,74419
+Romania,1995,6,Russia,915,74419
+Romania,1995,7,United States,880,74419
+Romania,1995,8,Iran,844,74419
+Romania,1995,9,Albania,659,74419
+Romania,1995,10,Israel,263,74419
+Romania,2000,1,Moldova,41905,72539
+Romania,2000,2,Ukraine,14477,72539
+Romania,2000,3,Russia,4533,72539
+Romania,2000,4,Türkiye,2610,72539
+Romania,2000,5,Syria,2452,72539
+Romania,2000,6,United States,1317,72539
+Romania,2000,7,Iraq,1022,72539
+Romania,2000,8,Iran,905,72539
+Romania,2000,9,China,877,72539
+Romania,2000,10,North Macedonia,740,72539
+Romania,2005,1,Moldova,38717,73528
+Romania,2005,2,Ukraine,11610,73528
+Romania,2005,3,Russia,6620,73528
+Romania,2005,4,Syria,4832,73528
+Romania,2005,5,Türkiye,3324,73528
+Romania,2005,6,China,2186,73528
+Romania,2005,7,United States,1710,73528
+Romania,2005,8,Iraq,1033,73528
+Romania,2005,9,Israel,1020,73528
+Romania,2005,10,Iran,964,73528
+Romania,2010,1,Moldova,37617,68688
+Romania,2010,2,Ukraine,8707,68688
+Romania,2010,3,Russia,5132,68688
+Romania,2010,4,Türkiye,4149,68688
+Romania,2010,5,Syria,2516,68688
+Romania,2010,6,China,2232,68688
+Romania,2010,7,United States,2166,68688
+Romania,2010,8,United Kingdom,1907,68688
+Romania,2010,9,Israel,1454,68688
+Romania,2010,10,Iraq,1045,68688
+Romania,2015,1,Moldova,47430,86642
+Romania,2015,2,Ukraine,10487,86642
+Romania,2015,3,United Kingdom,6623,86642
+Romania,2015,4,Türkiye,4692,86642
+Romania,2015,5,Russia,4053,86642
+Romania,2015,6,United States,3626,86642
+Romania,2015,7,Syria,2642,86642
+Romania,2015,8,China,2278,86642
+Romania,2015,9,Israel,1904,86642
+Romania,2015,10,Iran,1086,86642
+Romania,2020,1,Moldova,65456,132752
+Romania,2020,2,United Kingdom,26219,132752
+Romania,2020,3,Ukraine,14868,132752
+Romania,2020,4,United States,6683,132752
+Romania,2020,5,Türkiye,5130,132752
+Romania,2020,6,Syria,3535,132752
+Romania,2020,7,Russia,3221,132752
+Romania,2020,8,China,2323,132752
+Romania,2020,9,Israel,2314,132752
+Romania,2020,10,Iran,1146,132752
+Romania,2024,1,Ukraine,182364,341555
+Romania,2024,2,Moldova,80610,341555
+Romania,2024,3,United Kingdom,48738,341555
+Romania,2024,4,United States,9431,341555
+Romania,2024,5,Türkiye,5484,341555
+Romania,2024,6,Syria,4280,341555
+Romania,2024,7,Israel,2642,341555
+Romania,2024,8,Russia,2566,341555
+Romania,2024,9,China,2359,341555
+Romania,2024,10,Iran,1194,341555
+Slovakia,1990,1,Ukraine,2619,4937
+Slovakia,1990,2,Russia,622,4937
+Slovakia,1990,3,Serbia,383,4937
+Slovakia,1990,4,United States,290,4937
+Slovakia,1990,5,Vietnam,241,4937
+Slovakia,1990,6,Belarus,60,4937
+Slovakia,1990,7,North Macedonia,54,4937
+Slovakia,1990,8,China,49,4937
+Slovakia,1990,9,Bosnia,47,4937
+Slovakia,1990,10,Canada,40,4937
+Slovakia,1995,1,Ukraine,4039,11921
+Slovakia,1995,2,United Kingdom,1426,11921
+Slovakia,1995,3,Russia,1073,11921
+Slovakia,1995,4,United States,743,11921
+Slovakia,1995,5,Vietnam,713,11921
+Slovakia,1995,6,Serbia,709,11921
+Slovakia,1995,7,China,320,11921
+Slovakia,1995,8,North Macedonia,231,11921
+Slovakia,1995,9,Iran,198,11921
+Slovakia,1995,10,Norway,197,11921
+Slovakia,2000,1,Ukraine,6561,22054
+Slovakia,2000,2,United Kingdom,3211,22054
+Slovakia,2000,3,Russia,1819,22054
+Slovakia,2000,4,United States,1402,22054
+Slovakia,2000,5,Vietnam,1381,22054
+Slovakia,2000,6,Serbia,1230,22054
+Slovakia,2000,7,China,681,22054
+Slovakia,2000,8,North Macedonia,473,22054
+Slovakia,2000,9,Norway,447,22054
+Slovakia,2000,10,Switzerland,407,22054
+Slovakia,2005,1,Ukraine,7325,25543
+Slovakia,2005,2,United Kingdom,3601,25543
+Slovakia,2005,3,Russia,2040,25543
+Slovakia,2005,4,United States,1573,25543
+Slovakia,2005,5,Vietnam,1546,25543
+Slovakia,2005,6,Serbia,1380,25543
+Slovakia,2005,7,China,764,25543
+Slovakia,2005,8,North Macedonia,531,25543
+Slovakia,2005,9,Norway,502,25543
+Slovakia,2005,10,Afghanistan,488,25543
+Slovakia,2010,1,Ukraine,8258,27455
+Slovakia,2010,2,United Kingdom,4037,27455
+Slovakia,2010,3,Russia,2287,27455
+Slovakia,2010,4,United States,1764,27455
+Slovakia,2010,5,Vietnam,1737,27455
+Slovakia,2010,6,Serbia,1547,27455
+Slovakia,2010,7,China,856,27455
+Slovakia,2010,8,North Macedonia,595,27455
+Slovakia,2010,9,Norway,563,27455
+Slovakia,2010,10,Switzerland,512,27455
+Slovakia,2015,1,Ukraine,10092,35091
+Slovakia,2015,2,United Kingdom,5501,35091
+Slovakia,2015,3,Russia,2780,35091
+Slovakia,2015,4,United States,2181,35091
+Slovakia,2015,5,Vietnam,2145,35091
+Slovakia,2015,6,Serbia,1917,35091
+Slovakia,2015,7,China,1074,35091
+Slovakia,2015,8,North Macedonia,760,35091
+Slovakia,2015,9,Norway,750,35091
+Slovakia,2015,10,Switzerland,677,35091
+Slovakia,2020,1,Ukraine,11582,44792
+Slovakia,2020,2,United Kingdom,9187,44792
+Slovakia,2020,3,Russia,3098,44792
+Slovakia,2020,4,United States,2646,44792
+Slovakia,2020,5,Serbia,2463,44792
+Slovakia,2020,6,Vietnam,2373,44792
+Slovakia,2020,7,China,1256,44792
+Slovakia,2020,8,Norway,1097,44792
+Slovakia,2020,9,Switzerland,1045,44792
+Slovakia,2020,10,North Macedonia,883,44792
+Slovakia,2024,1,Ukraine,122257,158354
+Slovakia,2024,2,United Kingdom,9987,158354
+Slovakia,2024,3,Russia,3368,158354
+Slovakia,2024,4,United States,2876,158354
+Slovakia,2024,5,Serbia,2677,158354
+Slovakia,2024,6,Vietnam,2580,158354
+Slovakia,2024,7,China,1365,158354
+Slovakia,2024,8,Norway,1193,158354
+Slovakia,2024,9,Switzerland,1136,158354
+Slovakia,2024,10,North Macedonia,960,158354
+Slovenia,1990,1,Bosnia,68549,105478
+Slovenia,1990,2,Serbia,24825,105478
+Slovenia,1990,3,North Macedonia,6720,105478
+Slovenia,1990,4,Montenegro,2646,105478
+Slovenia,1990,5,Switzerland,798,105478
+Slovenia,1990,6,United States,734,105478
+Slovenia,1990,7,Canada,274,105478
+Slovenia,1990,8,Australia,226,105478
+Slovenia,1990,9,Russia,171,105478
+Slovenia,1990,10,Argentina,92,105478
+Slovenia,1995,1,Bosnia,68327,105398
+Slovenia,1995,2,Serbia,24679,105398
+Slovenia,1995,3,North Macedonia,6599,105398
+Slovenia,1995,4,Montenegro,2630,105398
+Slovenia,1995,5,Switzerland,744,105398
+Slovenia,1995,6,United States,564,105398
+Slovenia,1995,7,Russia,372,105398
+Slovenia,1995,8,Canada,246,105398
+Slovenia,1995,9,Australia,220,105398
+Slovenia,1995,10,Ukraine,193,105398
+Slovenia,2000,1,Bosnia,77361,120758
+Slovenia,2000,2,Serbia,29945,120758
+Slovenia,2000,3,North Macedonia,8231,120758
+Slovenia,2000,4,Switzerland,1330,120758
+Slovenia,2000,5,United States,668,120758
+Slovenia,2000,6,Russia,664,120758
+Slovenia,2000,7,Ukraine,438,120758
+Slovenia,2000,8,Canada,345,120758
+Slovenia,2000,9,Australia,303,120758
+Slovenia,2000,10,China,201,120758
+Slovenia,2005,1,Bosnia,79262,128861
+Slovenia,2005,2,Serbia,34154,128861
+Slovenia,2005,3,North Macedonia,8770,128861
+Slovenia,2005,4,Switzerland,1405,128861
+Slovenia,2005,5,Ukraine,943,128861
+Slovenia,2005,6,Russia,804,128861
+Slovenia,2005,7,United States,655,128861
+Slovenia,2005,8,Canada,379,128861
+Slovenia,2005,9,Australia,335,128861
+Slovenia,2005,10,Argentina,328,128861
+Slovenia,2010,1,Bosnia,102915,162315
+Slovenia,2010,2,Serbia,32867,162315
+Slovenia,2010,3,North Macedonia,14333,162315
+Slovenia,2010,4,Montenegro,2763,162315
+Slovenia,2010,5,Switzerland,1386,162315
+Slovenia,2010,6,Ukraine,1382,162315
+Slovenia,2010,7,Russia,928,162315
+Slovenia,2010,8,China,732,162315
+Slovenia,2010,9,United States,666,162315
+Slovenia,2010,10,United Kingdom,524,162315
+Slovenia,2015,1,Bosnia,100880,170069
+Slovenia,2015,2,Serbia,39025,170069
+Slovenia,2015,3,North Macedonia,15637,170069
+Slovenia,2015,4,Montenegro,2843,170069
+Slovenia,2015,5,Russia,2082,170069
+Slovenia,2015,6,Ukraine,1803,170069
+Slovenia,2015,7,Switzerland,980,170069
+Slovenia,2015,8,China,863,170069
+Slovenia,2015,9,United States,702,170069
+Slovenia,2015,10,United Kingdom,559,170069
+Slovenia,2020,1,Bosnia,122235,208779
+Slovenia,2020,2,Serbia,47393,208779
+Slovenia,2020,3,North Macedonia,19133,208779
+Slovenia,2020,4,Russia,3572,208779
+Slovenia,2020,5,Montenegro,3541,208779
+Slovenia,2020,6,Ukraine,2806,208779
+Slovenia,2020,7,China,1113,208779
+Slovenia,2020,8,Switzerland,978,208779
+Slovenia,2020,9,United States,866,208779
+Slovenia,2020,10,United Kingdom,740,208779
+Slovenia,2024,1,Bosnia,138576,236690
+Slovenia,2024,2,Serbia,53729,236690
+Slovenia,2024,3,North Macedonia,21691,236690
+Slovenia,2024,4,Russia,4050,236690
+Slovenia,2024,5,Montenegro,4014,236690
+Slovenia,2024,6,Ukraine,3181,236690
+Slovenia,2024,7,China,1262,236690
+Slovenia,2024,8,Switzerland,1109,236690
+Slovenia,2024,9,United States,982,236690
+Slovenia,2024,10,United Kingdom,839,236690
+Spain,1990,1,Morocco,99697,436354
+Spain,1990,2,United Kingdom,63615,436354
+Spain,1990,3,Argentina,51118,436354
+Spain,1990,4,Venezuela,40749,436354
+Spain,1990,5,Switzerland,39789,436354
+Spain,1990,6,Cuba,22776,436354
+Spain,1990,7,United States,14378,436354
+Spain,1990,8,Colombia,14139,436354
+Spain,1990,9,Brazil,12757,436354
+Spain,1990,10,Mexico,11272,436354
+Spain,1995,1,Morocco,166579,699765
+Spain,1995,2,United Kingdom,80794,699765
+Spain,1995,3,Argentina,70320,699765
+Spain,1995,4,Venezuela,51079,699765
+Spain,1995,5,Switzerland,45330,699765
+Spain,1995,6,Colombia,44549,699765
+Spain,1995,7,Cuba,32592,699765
+Spain,1995,8,Ecuador,24946,699765
+Spain,1995,9,Peru,21904,699765
+Spain,1995,10,Brazil,19613,699765
+Spain,2000,1,Morocco,274151,1243727
+Spain,2000,2,Ecuador,137889,1243727
+Spain,2000,3,Colombia,130058,1243727
+Spain,2000,4,United Kingdom,101178,1243727
+Spain,2000,5,Argentina,95414,1243727
+Spain,2000,6,Venezuela,63341,1243727
+Spain,2000,7,Switzerland,51631,1243727
+Spain,2000,8,Cuba,46180,1243727
+Spain,2000,9,Peru,44357,1243727
+Spain,2000,10,Dominican Republic,35067,1243727
+Spain,2005,1,Morocco,547494,3061343
+Spain,2005,2,Ecuador,458351,3061343
+Spain,2005,3,Colombia,280284,3061343
+Spain,2005,4,Argentina,245634,3061343
+Spain,2005,5,United Kingdom,234133,3061343
+Spain,2005,6,Bolivia,115401,3061343
+Spain,2005,7,Peru,114654,3061343
+Spain,2005,8,Venezuela,112740,3061343
+Spain,2005,9,China,90542,3061343
+Spain,2005,10,Dominican Republic,80317,3061343
+Spain,2010,1,Morocco,766047,4285997
+Spain,2010,2,Ecuador,491821,4285997
+Spain,2010,3,Colombia,376074,4285997
+Spain,2010,4,United Kingdom,318319,4285997
+Spain,2010,5,Argentina,279496,4285997
+Spain,2010,6,Bolivia,208719,4285997
+Spain,2010,7,Peru,198419,4285997
+Spain,2010,8,China,158368,4285997
+Spain,2010,9,Venezuela,149945,4285997
+Spain,2010,10,Dominican Republic,139105,4285997
+Spain,2015,1,Morocco,736479,4076221
+Spain,2015,2,Ecuador,409807,4076221
+Spain,2015,3,Colombia,344064,4076221
+Spain,2015,4,United Kingdom,292177,4076221
+Spain,2015,5,Argentina,249205,4076221
+Spain,2015,6,Peru,183395,4076221
+Spain,2015,7,Venezuela,166705,4076221
+Spain,2015,8,China,162210,4076221
+Spain,2015,9,Dominican Republic,157123,4076221
+Spain,2015,10,Bolivia,156578,4076221
+Spain,2020,1,Morocco,914262,5318118
+Spain,2020,2,Colombia,513451,5318118
+Spain,2020,3,Ecuador,415195,5318118
+Spain,2020,4,Venezuela,398098,5318118
+Spain,2020,5,Argentina,296102,5318118
+Spain,2020,6,United Kingdom,285911,5318118
+Spain,2020,7,Peru,243343,5318118
+Spain,2020,8,China,190373,5318118
+Spain,2020,9,Dominican Republic,183845,5318118
+Spain,2020,10,Bolivia,175328,5318118
+Spain,2024,1,Morocco,1088408,6817974
+Spain,2024,2,Colombia,792228,6817974
+Spain,2024,3,Venezuela,602539,6817974
+Spain,2024,4,Ecuador,432111,6817974
+Spain,2024,5,Argentina,390798,6817974
+Spain,2024,6,Peru,352470,6817974
+Spain,2024,7,United Kingdom,294986,6817974
+Spain,2024,8,Honduras,218548,6817974
+Spain,2024,9,Ukraine,217765,6817974
+Spain,2024,10,Cuba,215409,6817974
+Sweden,1990,1,Norway,52690,327229
+Sweden,1990,2,Bosnia,42924,327229
+Sweden,1990,3,Iran,39569,327229
+Sweden,1990,4,Chile,27540,327229
+Sweden,1990,5,Türkiye,25216,327229
+Sweden,1990,6,Lebanon,15707,327229
+Sweden,1990,7,Ethiopia,13181,327229
+Sweden,1990,8,United States,12959,327229
+Sweden,1990,9,United Kingdom,11189,327229
+Sweden,1990,10,Iraq,9646,327229
+Sweden,1995,1,Iran,48225,400879
+Sweden,1995,2,Norway,45532,400879
+Sweden,1995,3,Bosnia,45326,400879
+Sweden,1995,4,Türkiye,29357,400879
+Sweden,1995,5,Chile,27036,400879
+Sweden,1995,6,Iraq,24127,400879
+Sweden,1995,7,Serbia,22188,400879
+Sweden,1995,8,Lebanon,21073,400879
+Sweden,1995,9,United States,13765,400879
+Sweden,1995,10,Ethiopia,13418,400879
+Sweden,2000,1,Bosnia,51146,472047
+Sweden,2000,2,Iran,50875,472047
+Sweden,2000,3,Iraq,46268,472047
+Sweden,2000,4,Norway,42315,472047
+Sweden,2000,5,Türkiye,31652,472047
+Sweden,2000,6,Serbia,27514,472047
+Sweden,2000,7,Chile,26779,472047
+Sweden,2000,8,Lebanon,20076,472047
+Sweden,2000,9,United Kingdom,14348,472047
+Sweden,2000,10,United States,14296,472047
+Sweden,2005,1,Iraq,71123,548699
+Sweden,2005,2,Bosnia,54587,548699
+Sweden,2005,3,Iran,54136,548699
+Sweden,2005,4,Norway,44840,548699
+Sweden,2005,5,Türkiye,35388,548699
+Sweden,2005,6,Chile,27740,548699
+Sweden,2005,7,Lebanon,21260,548699
+Sweden,2005,8,Thailand,17201,548699
+Sweden,2005,9,United Kingdom,16976,548699
+Sweden,2005,10,Syria,16479,548699
+Sweden,2010,1,Iraq,120037,716564
+Sweden,2010,2,Iran,61064,716564
+Sweden,2010,3,Bosnia,56157,716564
+Sweden,2010,4,Norway,43617,716564
+Sweden,2010,5,Türkiye,41662,716564
+Sweden,2010,6,Somalia,35171,716564
+Sweden,2010,7,Thailand,30107,716564
+Sweden,2010,8,Chile,28359,716564
+Sweden,2010,9,Lebanon,23919,716564
+Sweden,2010,10,China,22704,716564
+Sweden,2015,1,Iraq,130939,920069
+Sweden,2015,2,Syria,81758,920069
+Sweden,2015,3,Iran,68746,920069
+Sweden,2015,4,Somalia,59295,920069
+Sweden,2015,5,Bosnia,57499,920069
+Sweden,2015,6,Türkiye,46256,920069
+Sweden,2015,7,Norway,42161,920069
+Sweden,2015,8,Thailand,38465,920069
+Sweden,2015,9,Afghanistan,29853,920069
+Sweden,2015,10,China,28556,920069
+Sweden,2020,1,Syria,192662,1248386
+Sweden,2020,2,Iraq,146282,1248386
+Sweden,2020,3,Iran,80749,1248386
+Sweden,2020,4,Somalia,70181,1248386
+Sweden,2020,5,Bosnia,60110,1248386
+Sweden,2020,6,Afghanistan,59971,1248386
+Sweden,2020,7,Türkiye,52174,1248386
+Sweden,2020,8,Eritrea,46543,1248386
+Sweden,2020,9,Thailand,43969,1248386
+Sweden,2020,10,India,41743,1248386
+Sweden,2024,1,Syria,243388,1489837
+Sweden,2024,2,Iraq,150470,1489837
+Sweden,2024,3,Iran,89047,1489837
+Sweden,2024,4,Afghanistan,79353,1489837
+Sweden,2024,5,Somalia,74146,1489837
+Sweden,2024,6,India,62598,1489837
+Sweden,2024,7,Bosnia,60819,1489837
+Sweden,2024,8,Eritrea,59751,1489837
+Sweden,2024,9,Türkiye,58113,1489837
+Sweden,2024,10,Thailand,47636,1489837

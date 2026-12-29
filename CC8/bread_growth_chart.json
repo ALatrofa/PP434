@@ -3,7 +3,7 @@
   "title": {
     "text": "Bread prices, by region",
     "subtitle": [
-      "Median price of a large unsliced white loaf (800g)",
+      "Average price of a large unsliced white loaf (800g)",
       "Bars: the price then and now. Line: growth in %. Source: ONS price quotes (LRPD)"
     ],
     "subtitleFontSize": 11,
@@ -67,7 +67,7 @@
         "tooltip": [
           {"field": "region", "title": "Region"},
           {"field": "year_label", "title": "Year"},
-          {"field": "price", "type": "quantitative", "title": "Median loaf (£)", "format": ".2f"}
+          {"field": "price", "type": "quantitative", "title": "Average loaf (£)", "format": ".2f"}
         ]
       }
     },
@@ -117,11 +117,11 @@
             {"filter": "datum.itl1 == 'TLI'"},
             {"calculate": "'All prices (CPI): +' + format(datum.cpi_growth_pct, '.0f') + '%'", "as": "cpi_label"}
           ],
-          "mark": {"type": "text", "align": "right", "baseline": "bottom", "dy": -4, "fontSize": 11, "color": "#1d3445"},
+          "mark": {"type": "text", "align": "left", "baseline": "top", "dy": 4, "fontSize": 11, "color": "#1d3445"},
           "encoding": {
             "y": {"field": "cpi_growth_pct", "type": "quantitative"},
             "text": {"field": "cpi_label", "type": "nominal"},
-            "x": {"value": 560}
+            "x": {"value": 8}
           }
         },
         {
