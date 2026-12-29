@@ -1,0 +1,162 @@
+origin,year,pc1,pc2,cluster,migrants,top_destination,top_share,corridor,rank
+Afghanistan,2000,-0.161,-0.272,3,59253,Netherlands,0.373,Germany and others,46
+Albania,2000,-0.221,-0.092,1,550517,Greece,0.727,Italy and others,8
+Algeria,2000,0.759,0.078,2,1323344,France,0.96,Mainly France,3
+Angola,2000,-0.229,-0.402,0,176349,Portugal,0.982,Mainly Portugal,21
+Argentina,2000,-0.344,0.504,4,150097,Spain,0.636,Mainly Spain,26
+Armenia,2000,0.116,-0.081,1,22803,Greece,0.39,Italy and others,70
+Australia,2000,-0.217,-0.059,1,57045,Greece,0.355,Italy and others,49
+Bangladesh,2000,-0.257,0.047,1,23728,Italy,0.512,Italy and others,67
+Belarus,2000,-0.151,-0.117,1,262238,Poland,0.416,Italy and others,15
+Bosnia,2000,-0.171,-0.163,3,900652,Croatia,0.478,Germany and others,5
+Brazil,2000,-0.085,0.026,1,172671,Portugal,0.287,Italy and others,22
+Cambodia,2000,0.792,0.067,2,57155,France,0.99,Mainly France,47
+Cameroon,2000,0.693,0.06,2,46298,France,0.892,Mainly France,57
+Canada,2000,-0.224,-0.062,1,62484,Italy,0.37,Italy and others,44
+Cape Verde,2000,-0.008,-0.272,0,62758,Portugal,0.712,Mainly Portugal,43
+Chile,2000,-0.263,0.13,1,57124,Sweden,0.469,Italy and others,48
+China,2000,-0.038,-0.016,1,220391,Germany,0.197,Italy and others,17
+Colombia,2000,-0.252,0.51,4,182258,Spain,0.714,Mainly Spain,19
+Comoros,2000,0.801,0.068,2,23325,France,0.999,Mainly France,68
+Congo,2000,0.639,0.038,2,55043,France,0.836,Mainly France,52
+Cuba,2000,-0.359,0.613,4,56178,Spain,0.822,Mainly Spain,51
+Côte d'Ivoire,2000,0.655,0.071,2,59459,France,0.862,Mainly France,45
+DR Congo,2000,0.194,-0.042,1,84172,Belgium,0.567,Italy and others,35
+Dominican Republic,2000,-0.352,0.554,4,49263,Spain,0.712,Mainly Spain,53
+Ecuador,2000,-0.367,0.663,4,153756,Spain,0.897,Mainly Spain,25
+Egypt,2000,-0.023,-0.041,1,113594,Greece,0.285,Italy and others,30
+Ethiopia,2000,-0.236,-0.088,1,37337,Italy,0.333,Italy and others,61
+Georgia,2000,-0.196,-0.154,1,85573,Greece,0.83,Italy and others,34
+Ghana,2000,-0.262,0.016,1,33432,Italy,0.473,Italy and others,63
+Guinea-Bissau,2000,-0.23,-0.404,0,21531,Portugal,0.99,Mainly Portugal,71
+Haiti,2000,0.79,0.068,2,47642,France,0.988,Mainly France,54
+India,2000,-0.03,-0.092,3,171095,Germany,0.236,Germany and others,24
+Indonesia,2000,-0.222,-0.283,1,172141,Netherlands,0.969,Italy and others,23
+Iran,2000,-0.208,-0.283,3,242649,Germany,0.54,Germany and others,16
+Iraq,2000,-0.207,-0.27,3,180130,Germany,0.391,Germany and others,20
+Kazakhstan,2000,-0.209,-0.353,3,398535,Germany,0.876,Germany and others,10
+Laos,2000,0.8,0.068,2,41813,France,0.998,Mainly France,59
+Lebanon,2000,0.257,-0.042,1,80334,France,0.452,Italy and others,37
+Libya,2000,-0.29,0.131,1,40290,Italy,0.94,Italy and others,60
+Madagascar,2000,0.774,0.066,2,91184,France,0.973,Mainly France,32
+Mali,2000,0.731,0.103,2,46594,France,0.939,Mainly France,56
+Mauritius,2000,0.602,0.067,2,43103,France,0.809,Mainly France,58
+Mexico,2000,-0.342,0.546,4,26274,Spain,0.74,Mainly Spain,65
+Moldova,2000,-0.163,-0.083,1,67755,Romania,0.618,Italy and others,40
+Morocco,2000,0.249,0.117,2,1517000,France,0.487,Mainly France,2
+Mozambique,2000,-0.23,-0.405,0,76269,Portugal,0.991,Mainly Portugal,39
+Nigeria,2000,-0.223,0.0,1,30587,Italy,0.443,Italy and others,64
+North Macedonia,2000,-0.222,-0.137,3,124810,Germany,0.371,Germany and others,27
+Norway,2000,-0.195,-0.162,1,63070,Sweden,0.671,Italy and others,42
+Pakistan,2000,-0.068,0.009,1,79470,Italy,0.166,Italy and others,38
+Peru,2000,-0.331,0.435,4,81113,Spain,0.547,Mainly Spain,36
+Philippines,2000,-0.258,0.101,1,102930,Italy,0.422,Italy and others,31
+Russia,2000,-0.163,-0.201,3,1189323,Germany,0.356,Germany and others,4
+Senegal,2000,0.477,0.121,2,122606,France,0.707,Mainly France,28
+Serbia,2000,-0.167,-0.135,1,282500,Austria,0.436,Italy and others,13
+Somalia,2000,-0.21,-0.171,1,56747,Netherlands,0.381,Italy and others,50
+South Africa,2000,-0.206,-0.204,1,47286,Portugal,0.235,Italy and others,55
+South Korea,2000,-0.189,-0.116,1,24891,Sweden,0.365,Italy and others,66
+Sri Lanka,2000,0.18,0.032,1,66844,France,0.402,Italy and others,41
+Suriname,2000,-0.142,-0.261,1,202305,Netherlands,0.918,Italy and others,18
+Switzerland,2000,-0.061,0.172,1,363408,Italy,0.534,Italy and others,12
+Syria,2000,-0.052,-0.212,3,88149,Germany,0.407,Germany and others,33
+Thailand,2000,-0.198,-0.143,1,33751,Sweden,0.296,Italy and others,62
+Tunisia,2000,0.627,0.074,2,413920,France,0.837,Mainly France,9
+Türkiye,2000,-0.124,-0.3,3,2272492,Germany,0.687,Germany and others,1
+Ukraine,2000,-0.167,-0.162,3,744992,Poland,0.438,Germany and others,6
+United Kingdom,2000,-0.068,0.048,1,657707,Ireland,0.364,Italy and others,7
+United States,2000,-0.106,-0.116,3,371008,Germany,0.306,Germany and others,11
+Uruguay,2000,-0.356,0.584,4,22902,Spain,0.769,Mainly Spain,69
+Venezuela,2000,-0.324,0.341,4,122458,Spain,0.517,Mainly Spain,29
+Vietnam,2000,0.24,-0.13,3,265062,France,0.438,Germany and others,14
+Afghanistan,2024,0.056,-0.273,0,769594,Germany,0.466,Germany and others,15
+Albania,2024,-0.036,-0.223,1,1114202,Italy,0.487,Italy and others,9
+Algeria,2024,0.629,0.366,2,1547842,France,0.908,Mainly France,6
+Angola,2024,-0.038,-0.408,4,214523,Portugal,0.941,Mainly Portugal,40
+Argentina,2024,-0.55,0.352,3,494627,Spain,0.79,Mainly Spain,24
+Armenia,2024,0.374,0.095,2,80438,France,0.532,Mainly France,71
+Aruba,2024,-0.041,-0.369,1,23390,Netherlands,1.0,Italy and others,89
+Australia,2024,-0.05,-0.233,1,91079,Malta,0.25,Italy and others,69
+Bangladesh,2024,-0.155,-0.19,1,235149,Italy,0.762,Italy and others,36
+Belarus,2024,-0.039,-0.211,1,171757,Poland,0.328,Italy and others,49
+Benin,2024,0.646,0.316,2,35273,France,0.895,Mainly France,83
+Bolivia,2024,-0.624,0.452,3,205060,Spain,0.921,Mainly Spain,43
+Bosnia,2024,-0.034,-0.283,0,1148395,Croatia,0.316,Germany and others,8
+Brazil,2024,-0.133,-0.038,1,714762,Spain,0.252,Italy and others,16
+Cambodia,2024,0.703,0.359,2,59703,France,0.961,Mainly France,73
+Cameroon,2024,0.5,0.198,2,182939,France,0.7,Mainly France,46
+Canada,2024,-0.054,-0.25,1,91797,Italy,0.254,Italy and others,67
+Cape Verde,2024,0.172,-0.175,4,125810,Portugal,0.611,Mainly Portugal,55
+Chile,2024,-0.422,0.191,3,123314,Spain,0.598,Mainly Spain,56
+China,2024,-0.087,-0.066,1,1004177,Italy,0.24,Italy and others,10
+Colombia,2024,-0.541,0.424,3,932967,Spain,0.849,Mainly Spain,12
+Comoros,2024,0.734,0.382,2,231904,France,0.999,Mainly France,37
+Congo,2024,0.661,0.324,2,104676,France,0.907,Mainly France,61
+Cuba,2024,-0.567,0.373,3,262858,Spain,0.819,Mainly Spain,33
+Côte d'Ivoire,2024,0.56,0.25,2,214203,France,0.79,Mainly France,41
+DR Congo,2024,0.361,0.077,2,237572,France,0.506,Mainly France,35
+Dominican Republic,2024,-0.546,0.346,3,258398,Spain,0.782,Mainly Spain,34
+Ecuador,2024,-0.574,0.385,3,518810,Spain,0.833,Mainly Spain,22
+Egypt,2024,0.017,-0.182,1,300924,Italy,0.522,Italy and others,32
+El Salvador,2024,-0.444,0.208,3,70227,Spain,0.601,Mainly Spain,72
+Equatorial Guinea,2024,-0.66,0.501,3,24701,Spain,0.987,Mainly Spain,86
+Eritrea,2024,-0.043,-0.312,1,114347,Sweden,0.523,Italy and others,58
+Ethiopia,2024,-0.058,-0.295,1,91269,Italy,0.279,Italy and others,68
+Gabon,2024,0.702,0.354,2,38325,France,0.96,Mainly France,79
+Gambia,2024,-0.396,0.138,3,57952,Spain,0.512,Mainly Spain,74
+Georgia,2024,-0.154,-0.12,1,184571,Greece,0.49,Italy and others,44
+Ghana,2024,-0.209,-0.098,1,109455,Italy,0.446,Italy and others,60
+Guinea,2024,0.486,0.179,2,135259,France,0.683,Mainly France,52
+Guinea-Bissau,2024,-0.044,-0.397,4,41781,Portugal,0.878,Mainly Portugal,77
+Haiti,2024,0.725,0.375,2,118324,France,0.989,Mainly France,57
+Honduras,2024,-0.656,0.495,3,223715,Spain,0.977,Mainly Spain,38
+India,2024,-0.04,-0.215,0,922765,Germany,0.29,Germany and others,13
+Indonesia,2024,-0.042,-0.355,1,112950,Netherlands,0.888,Italy and others,59
+Iran,2024,-0.037,-0.367,0,533663,Germany,0.531,Germany and others,21
+Iraq,2024,-0.034,-0.358,0,583879,Germany,0.452,Germany and others,20
+Japan,2024,-0.057,-0.233,1,24078,Italy,0.339,Italy and others,87
+Kazakhstan,2024,-0.032,-0.421,0,968447,Germany,0.925,Germany and others,11
+Laos,2024,0.726,0.376,2,36975,France,0.99,Mainly France,81
+Lebanon,2024,0.273,-0.005,1,127281,France,0.404,Italy and others,54
+Libya,2024,-0.096,-0.246,1,39383,Italy,0.745,Italy and others,78
+Madagascar,2024,0.704,0.359,2,169049,France,0.963,Mainly France,50
+Mali,2024,0.34,0.322,2,180863,France,0.666,Mainly France,47
+Mauritius,2024,0.566,0.254,2,56334,France,0.794,Mainly France,75
+Mexico,2024,-0.536,0.346,3,99839,Spain,0.778,Mainly Spain,64
+Moldova,2024,-0.018,-0.133,1,473160,Italy,0.462,Italy and others,25
+Monaco,2024,0.697,0.354,2,36266,France,0.956,Mainly France,82
+Morocco,2024,-0.005,0.2,1,3239813,Spain,0.336,Italy and others,2
+Mozambique,2024,-0.04,-0.416,4,92519,Portugal,0.98,Mainly Portugal,66
+Nepal,2024,-0.037,-0.277,1,29646,Denmark,0.289,Italy and others,84
+Nicaragua,2024,-0.655,0.495,3,100796,Spain,0.977,Mainly Spain,62
+Nigeria,2024,-0.18,-0.126,1,210363,Italy,0.536,Italy and others,42
+North Macedonia,2024,-0.05,-0.333,0,310089,Germany,0.475,Germany and others,31
+Norway,2024,-0.037,-0.269,1,87706,Sweden,0.455,Italy and others,70
+Pakistan,2024,-0.181,0.009,1,444682,Italy,0.356,Italy and others,26
+Palestine,2024,-0.029,-0.26,1,26504,Sweden,0.355,Italy and others,85
+Paraguay,2024,-0.655,0.495,3,148377,Spain,0.976,Mainly Spain,51
+Peru,2024,-0.505,0.288,3,497684,Spain,0.708,Mainly Spain,23
+Philippines,2024,-0.179,-0.125,1,335182,Italy,0.439,Italy and others,30
+Russia,2024,-0.043,-0.271,0,2077923,Germany,0.547,Germany and others,4
+Sao Tome,2024,-0.039,-0.418,4,23327,Portugal,0.991,Mainly Portugal,90
+Senegal,2024,0.112,0.198,1,418964,France,0.422,Italy and others,27
+Serbia,2024,0.059,-0.23,0,788056,Germany,0.385,Germany and others,14
+Somalia,2024,-0.041,-0.289,1,171907,Sweden,0.431,Italy and others,48
+South Africa,2024,-0.041,-0.296,1,100427,Netherlands,0.309,Italy and others,63
+South Korea,2024,-0.042,-0.259,1,37765,Sweden,0.322,Italy and others,80
+Sri Lanka,2024,0.161,-0.057,1,183195,Italy,0.519,Italy and others,45
+Sudan,2024,0.436,0.131,2,51020,France,0.62,Mainly France,76
+Suriname,2024,0.082,-0.247,1,218208,Netherlands,0.812,Italy and others,39
+Switzerland,2024,0.018,0.003,1,407148,Italy,0.446,Italy and others,28
+Syria,2024,-0.004,-0.343,0,1611850,Germany,0.534,Germany and others,5
+Thailand,2024,-0.041,-0.284,1,131394,Sweden,0.363,Italy and others,53
+Tunisia,2024,0.523,0.222,2,596153,France,0.745,Mainly France,19
+Türkiye,2024,0.049,-0.306,0,2453752,Germany,0.613,Germany and others,3
+Ukraine,2024,-0.051,-0.242,0,4992268,Germany,0.284,Germany and others,1
+United Kingdom,2024,-0.081,-0.009,1,1426708,Spain,0.207,Italy and others,7
+United States,2024,-0.037,-0.153,0,607445,Germany,0.251,Germany and others,18
+Uruguay,2024,-0.623,0.451,3,97137,Spain,0.92,Mainly Spain,65
+Uzbekistan,2024,-0.043,-0.238,1,23770,Greece,0.378,Italy and others,88
+Venezuela,2024,-0.582,0.392,3,707112,Spain,0.852,Mainly Spain,17
+Vietnam,2024,0.2,-0.128,0,381062,Germany,0.37,Germany and others,29

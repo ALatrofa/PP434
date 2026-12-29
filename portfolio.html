@@ -279,6 +279,7 @@
             <a class="jump" href="#step-10">CC7</a>
             <a class="jump" href="#step-12">CC8</a>
             <a class="jump" href="#step-14">CC9</a>
+            <a class="jump" href="#step-16">CC10</a>
             <a class="ext" href="index.html">Home</a>
             <a class="ext" href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
             <a class="ext" href="https://www.github.com/ALatrofa">GitHub</a>
@@ -311,6 +312,7 @@
                     <a href="#step-10" data-group="CC7">CC7</a>
                     <a href="#step-12" data-group="CC8">CC8</a>
                     <a href="#step-14" data-group="CC9">CC9</a>
+                    <a href="#step-16" data-group="CC10">CC10</a>
                     <span class="menu-count" id="menu-count" aria-live="polite"></span>
                 </nav>
 
@@ -449,6 +451,23 @@
                     </p>
                 </section>
 
+                <!-- CC10: an advanced analytics chart (a regression) and a machine learning chart (PCA and K-means) -->
+                <section class="step" id="step-16" data-chart="Location16" data-group="CC10">
+                    <p class="step-label">CC10</p>
+                    <h3>Who Grew Faster Than the Trend?</h3>
+                    <p>
+                        A regression of the number of people living in the EU in 2024 on the number in 2000, for each country of birth outside the EU.
+                        Teal bubbles grew faster than the trend, rose ones slower. Data: UN DESA, International Migrant Stock 2024.
+                    </p>
+                </section>
+
+                <section class="step" id="step-17" data-chart="Location17" data-group="CC10">
+                    <h3>Migration Corridors: Machine Learning</h3>
+                    <p><strong>Hypothesis:</strong> [Write your hypothesis here: 25 words at most.]</p>
+                    <p><strong>What I find:</strong> [Write your comment here: 25 words at most.]</p>
+                    <p><a href="YOUR_COLAB_LINK_CC10" target="_blank" rel="noopener">Google Colab notebook (public)</a></p>
+                </section>
+
             </div>
 
             <!-- ============ RIGHT: charts (one visible at a time) ============ -->
@@ -510,6 +529,10 @@
                 <!-- CC9: the two interactive charts are drawn into these figures -->
                 <figure class="stage-fig" id="Location14"></figure>
                 <figure class="stage-fig" id="Location15"></figure>
+
+                <!-- CC10: the two charts are drawn into these figures -->
+                <figure class="stage-fig" id="Location16"></figure>
+                <figure class="stage-fig" id="Location17"></figure>
             </div>
 
         </div>
@@ -539,7 +562,9 @@
             "Location12": "CC8/bread_price_map.json",
             "Location13": "CC8/bread_growth_chart.json",
             "Location14": "CC9/eu_origins_explorer.json",
-            "Location15": "CC9/eu_nonEU_born_index.json"
+            "Location15": "CC9/eu_nonEU_born_index.json",
+            "Location16": "CC10/eu_growth_regression.json",
+            "Location17": "CC10/eu_corridors_pca.json"
         };
 
         for (const [id, spec] of Object.entries(charts)) {
@@ -557,7 +582,7 @@
         }
 
         // 2) Scrolling: the text block in the middle of the screen decides which chart
-        //    is shown, which menu button is highlighted and the "1 / 16" counter.
+        //    is shown, which menu button is highlighted and the "1 / 18" counter.
         const steps = [...document.querySelectorAll('.step')];
         const figs = [...document.querySelectorAll('.stage-fig')];
         const pills = [...document.querySelectorAll('.menu a[data-group]')];

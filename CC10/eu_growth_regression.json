@@ -1,0 +1,82 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Who grew faster than the trend?",
+    "subtitle": [
+      "People in the EU born in each non-EU country, 2000 and 2024 (log scales)",
+      "Teal: above the trend. Rose: below. Bubble size: people in 2024",
+      "Trend: 2024 = 2000^0.86 (R² 0.75, 91 countries). Source: UN DESA 2024"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black",
+    "frame": "bounds"
+  },
+  "width": 520,
+  "height": 360,
+  "padding": {"left": 5, "top": 5, "right": 20, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "data": {
+    "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC10/eu_growth.csv",
+    "format": {
+      "type": "csv",
+      "parse": {"stock_2000": "number", "stock_2024": "number", "expected_2024": "number", "residual": "number"}
+    }
+  },
+  "encoding": {
+    "x": {
+      "field": "stock_2000",
+      "type": "quantitative",
+      "scale": {"type": "log", "domain": [4000, 6000000]},
+      "title": "People in the EU in 2000",
+      "axis": {"format": "~s", "values": [10000, 100000, 1000000], "gridOpacity": 0.4, "ticks": false}
+    },
+    "y": {
+      "field": "stock_2024",
+      "type": "quantitative",
+      "scale": {"type": "log", "domain": [4000, 8000000]},
+      "title": "People in the EU in 2024",
+      "axis": {"format": "~s", "values": [10000, 100000, 1000000], "gridOpacity": 0.4, "ticks": false}
+    }
+  },
+  "layer": [
+    {
+      "data": {"values": [{"a": 4000, "b": 4000}, {"a": 6000000, "b": 6000000}]},
+      "mark": {"type": "line", "strokeDash": [4, 4], "color": "#8aa3a0"},
+      "encoding": {"x": {"field": "a", "type": "quantitative"}, "y": {"field": "b", "type": "quantitative"}}
+    },
+    {
+      "mark": {"type": "line", "color": "#1d3445", "strokeWidth": 2.5},
+      "transform": [{"window": [{"op": "rank", "as": "r"}], "sort": [{"field": "stock_2000"}]}],
+      "encoding": {
+        "y": {"field": "expected_2024", "type": "quantitative"},
+        "order": {"field": "stock_2000", "type": "quantitative"}
+      }
+    },
+    {
+      "transform": [{"calculate": "exp(datum.residual)", "as": "times"}],
+      "mark": {"type": "circle", "stroke": "#ffffff", "strokeWidth": 0.8, "opacity": 0.8},
+      "encoding": {
+        "size": {
+          "field": "stock_2024",
+          "type": "quantitative",
+          "legend": null,
+          "scale": {"type": "sqrt", "range": [30, 1100]}
+        },
+        "color": {"condition": {"test": "datum.residual > 0", "value": "#5fa89c"}, "value": "#c98a7f"},
+        "tooltip": [
+          {"field": "origin", "title": "Born in"},
+          {"field": "stock_2000", "type": "quantitative", "title": "People in 2000", "format": ","},
+          {"field": "stock_2024", "type": "quantitative", "title": "People in 2024", "format": ","},
+          {"field": "times", "type": "quantitative", "title": "2024 vs trend (x)", "format": ".1f"}
+        ]
+      }
+    },
+    {
+      "transform": [{"filter": "datum.label != null && datum.label != ''"}],
+      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 10, "color": "#1d3445", "clip": false},
+      "encoding": {"text": {"field": "label", "type": "nominal"}}
+    }
+  ]
+}

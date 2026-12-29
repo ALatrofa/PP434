@@ -1,0 +1,82 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": {"expr": "'Corridors of non-EU migration, ' + yr"},
+    "subtitle": [
+      "Machine learning (PCA and K-means) on where each origin's people live in the EU",
+      "Close together: similar settlement. Bubble size: people. Pick the year below"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black",
+    "frame": "bounds"
+  },
+  "width": 520,
+  "height": 340,
+  "padding": {"left": 5, "top": 5, "right": 20, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "params": [{"name": "yr", "value": 2024, "bind": {"input": "radio", "options": [2000, 2024], "name": "Year: "}}],
+  "data": {
+    "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC10/corridors_pca.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "year": "number",
+        "pc1": "number",
+        "pc2": "number",
+        "migrants": "number",
+        "top_share": "number",
+        "rank": "number"
+      }
+    }
+  },
+  "transform": [{"filter": "datum.year == yr"}],
+  "encoding": {
+    "x": {
+      "field": "pc1",
+      "type": "quantitative",
+      "title": "Component 1",
+      "scale": {"padding": 10},
+      "axis": {"labels": false, "ticks": false, "gridOpacity": 0.3}
+    },
+    "y": {
+      "field": "pc2",
+      "type": "quantitative",
+      "title": "Component 2",
+      "scale": {"padding": 10},
+      "axis": {"labels": false, "ticks": false, "gridOpacity": 0.3}
+    }
+  },
+  "layer": [
+    {
+      "mark": {"type": "circle", "stroke": "#ffffff", "strokeWidth": 0.8, "opacity": 0.85},
+      "encoding": {
+        "size": {"field": "migrants", "type": "quantitative", "legend": null, "scale": {"type": "sqrt", "range": [30, 1000]}},
+        "color": {
+          "field": "corridor",
+          "type": "nominal",
+          "title": null,
+          "sort": ["Mainly France", "Mainly Spain", "Mainly Portugal", "Germany and others", "Italy and others"],
+          "scale": {
+            "domain": ["Mainly France", "Mainly Spain", "Mainly Portugal", "Germany and others", "Italy and others"],
+            "range": ["#5b8db0", "#c98a7f", "#b0a05f", "#1d3445", "#5fa89c"]
+          },
+          "legend": {"orient": "bottom", "columns": 3, "symbolType": "circle", "labelFontSize": 11, "symbolSize": 120}
+        },
+        "tooltip": [
+          {"field": "origin", "title": "Born in"},
+          {"field": "corridor", "title": "Corridor"},
+          {"field": "migrants", "type": "quantitative", "title": "People in the EU", "format": ","},
+          {"field": "top_destination", "title": "Main destination"},
+          {"field": "top_share", "type": "quantitative", "title": "Share there", "format": ".0%"}
+        ]
+      }
+    },
+    {
+      "transform": [{"filter": "datum.rank <= 8"}],
+      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 10, "color": "#1d3445", "clip": false},
+      "encoding": {"text": {"field": "origin", "type": "nominal"}}
+    }
+  ]
+}
