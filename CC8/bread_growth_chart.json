@@ -1,0 +1,152 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Bread prices, by region",
+    "subtitle": [
+      "Median price of a large unsliced white loaf (800g)",
+      "Bars: the price then and now. Line: growth in %. Source: ONS price quotes (LRPD)"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "vconcat": [
+    {
+      "width": 560,
+      "height": 200,
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC8/bread_regions.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "start_year": "number",
+            "start_price": "number",
+            "n_start": "number",
+            "latest_year": "number",
+            "latest_price": "number",
+            "n_latest": "number",
+            "growth_pct": "number",
+            "latest_months": "number",
+            "cpi_growth_pct": "number"
+          }
+        }
+      },
+      "transform": [
+        {"fold": ["start_price", "latest_price"], "as": ["key", "price"]},
+        {
+          "calculate": "datum.key == 'start_price' ? toString(datum.start_year) : toString(datum.latest_year)",
+          "as": "year_label"
+        }
+      ],
+      "mark": {"type": "bar", "cornerRadiusEnd": 2},
+      "encoding": {
+        "x": {
+          "field": "region",
+          "type": "nominal",
+          "sort": {"field": "growth_pct", "op": "max", "order": "descending"},
+          "axis": null
+        },
+        "xOffset": {"field": "year_label"},
+        "y": {
+          "field": "price",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"zero": true},
+          "axis": {"labelExpr": "'£' + format(datum.value, '.2f')", "gridOpacity": 0.4, "ticks": false, "tickCount": 5}
+        },
+        "color": {
+          "field": "year_label",
+          "type": "nominal",
+          "title": null,
+          "scale": {"range": ["#9bcdc0", "#1d3445"]},
+          "legend": {"orient": "top", "direction": "horizontal", "symbolType": "square", "labelFontSize": 12}
+        },
+        "tooltip": [
+          {"field": "region", "title": "Region"},
+          {"field": "year_label", "title": "Year"},
+          {"field": "price", "type": "quantitative", "title": "Median loaf (£)", "format": ".2f"}
+        ]
+      }
+    },
+    {
+      "width": 560,
+      "height": 115,
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC8/bread_regions.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "start_year": "number",
+            "start_price": "number",
+            "n_start": "number",
+            "latest_year": "number",
+            "latest_price": "number",
+            "n_latest": "number",
+            "growth_pct": "number",
+            "latest_months": "number",
+            "cpi_growth_pct": "number"
+          }
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "region",
+          "type": "nominal",
+          "sort": {"field": "growth_pct", "op": "max", "order": "descending"},
+          "title": null,
+          "axis": {"labelAngle": -35, "labelFontSize": 11, "ticks": false, "domain": false, "labelLimit": 230}
+        },
+        "y": {
+          "field": "growth_pct",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"zero": false},
+          "axis": {"labelExpr": "datum.value + '%'", "gridOpacity": 0.4, "ticks": false, "tickCount": 4}
+        }
+      },
+      "layer": [
+        {
+          "mark": {"type": "rule", "strokeDash": [5, 4], "color": "#1d3445", "opacity": 0.7},
+          "encoding": {"x": {"value": 0}, "x2": {"value": 560}, "y": {"field": "cpi_growth_pct", "type": "quantitative"}}
+        },
+        {
+          "transform": [
+            {"filter": "datum.itl1 == 'TLI'"},
+            {"calculate": "'All prices (CPI): +' + format(datum.cpi_growth_pct, '.0f') + '%'", "as": "cpi_label"}
+          ],
+          "mark": {"type": "text", "align": "right", "baseline": "bottom", "dy": -4, "fontSize": 11, "color": "#1d3445"},
+          "encoding": {
+            "y": {"field": "cpi_growth_pct", "type": "quantitative"},
+            "text": {"field": "cpi_label", "type": "nominal"},
+            "x": {"value": 560}
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#c98a7f",
+            "strokeWidth": 3,
+            "point": {"filled": true, "color": "#c98a7f", "size": 65}
+          },
+          "encoding": {
+            "tooltip": [
+              {"field": "region", "title": "Region"},
+              {"field": "growth_pct", "type": "quantitative", "title": "Growth (%)", "format": ".1f"},
+              {"field": "start_year", "type": "quantitative", "title": "From", "format": "d"},
+              {"field": "latest_year", "type": "quantitative", "title": "To", "format": "d"}
+            ]
+          }
+        },
+        {
+          "transform": [{"calculate": "'+' + format(datum.growth_pct, '.0f') + '%'", "as": "g_label"}],
+          "mark": {"type": "text", "dy": -13, "fontSize": 11, "fontWeight": "bold", "color": "#a3594c"},
+          "encoding": {"text": {"field": "g_label", "type": "nominal"}}
+        }
+      ]
+    }
+  ],
+  "spacing": 6
+}

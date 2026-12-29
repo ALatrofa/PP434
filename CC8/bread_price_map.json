@@ -1,0 +1,213 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "The price of a loaf of bread",
+    "subtitle": [
+      "Median price of a large unsliced white loaf, latest year",
+      "Source: ONS price quotes (LRPD); ONS ITL1 boundaries"
+    ],
+    "subtitleFontSize": 11,
+    "anchor": "start",
+    "color": "black"
+  },
+  "width": 460,
+  "height": 430,
+  "autosize": {"type": "fit", "contains": "padding"},
+  "padding": {"left": 5, "top": 5, "right": 10, "bottom": 5},
+  "background": null,
+  "view": {"stroke": null},
+  "projection": {
+    "type": "mercator",
+    "center": [-3.45, 55.75],
+    "scale": {"expr": "min(width / 0.1817, height / 0.3402) * 0.94 * zoom"},
+    "translate": {"expr": "[width / 2 + pan[0], height / 2 + pan[1]]"}
+  },
+  "layer": [
+    {
+      "mark": {"type": "geoshape", "strokeJoin": "round", "clip": true, "stroke": "#ffffff", "strokeWidth": 0.9},
+      "encoding": {
+        "fill": {
+          "field": "latest_price",
+          "type": "quantitative",
+          "title": "Price of a loaf (£)",
+          "scale": {"range": ["#d6e9e4", "#9bcdc0", "#5fa89c", "#2f7d74", "#1d3445"], "zero": false},
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "gradientLength": 220,
+            "gradientThickness": 12,
+            "titleFontSize": 11,
+            "labelFontSize": 11,
+            "titleLimit": 260,
+            "labelExpr": "'£' + format(datum.value, '.2f')"
+          }
+        },
+        "tooltip": [
+          {"field": "region", "title": "Region"},
+          {"field": "latest_price", "type": "quantitative", "title": "Median loaf (£)", "format": ".2f"},
+          {"field": "latest_year", "type": "quantitative", "title": "Year", "format": "d"},
+          {"field": "n_latest", "type": "quantitative", "title": "Price quotes", "format": ","}
+        ]
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/itl1_regions.geojson",
+        "format": {"property": "features"}
+      },
+      "transform": [
+        {
+          "lookup": "properties.code",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC8/bread_regions.csv",
+              "format": {
+                "type": "csv",
+                "parse": {
+                  "start_year": "number",
+                  "start_price": "number",
+                  "n_start": "number",
+                  "latest_year": "number",
+                  "latest_price": "number",
+                  "n_latest": "number",
+                  "growth_pct": "number",
+                  "latest_months": "number",
+                  "cpi_growth_pct": "number"
+                }
+              }
+            },
+            "key": "itl1",
+            "fields": ["region", "latest_price", "latest_year", "n_latest"]
+          }
+        }
+      ]
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#ffffff",
+        "stroke": "#ffffff",
+        "strokeWidth": 3.2,
+        "clip": true
+      },
+      "transform": [
+        {
+          "lookup": "properties.code",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC8/bread_regions.csv",
+              "format": {
+                "type": "csv",
+                "parse": {
+                  "start_year": "number",
+                  "start_price": "number",
+                  "n_start": "number",
+                  "latest_year": "number",
+                  "latest_price": "number",
+                  "n_latest": "number",
+                  "growth_pct": "number",
+                  "latest_months": "number",
+                  "cpi_growth_pct": "number"
+                }
+              }
+            },
+            "key": "itl1",
+            "fields": ["region", "latest_price", "latest_year", "n_latest"]
+          }
+        },
+        {"calculate": "datum.properties.code == 'TLJ' ? -0.95 : datum.properties.lon", "as": "lx"},
+        {"calculate": "datum.properties.code == 'TLJ' ? 51.05 : datum.properties.lat", "as": "ly"},
+        {"calculate": "'£' + format(datum.latest_price, '.2f')", "as": "label"}
+      ],
+      "encoding": {
+        "longitude": {"field": "lx", "type": "quantitative"},
+        "latitude": {"field": "ly", "type": "quantitative"},
+        "text": {"field": "label", "type": "nominal"}
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/itl1_regions.geojson",
+        "format": {"property": "features"}
+      }
+    },
+    {
+      "mark": {"type": "text", "fontSize": 11, "fontWeight": "bold", "color": "#1d3445", "clip": true},
+      "transform": [
+        {
+          "lookup": "properties.code",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC8/bread_regions.csv",
+              "format": {
+                "type": "csv",
+                "parse": {
+                  "start_year": "number",
+                  "start_price": "number",
+                  "n_start": "number",
+                  "latest_year": "number",
+                  "latest_price": "number",
+                  "n_latest": "number",
+                  "growth_pct": "number",
+                  "latest_months": "number",
+                  "cpi_growth_pct": "number"
+                }
+              }
+            },
+            "key": "itl1",
+            "fields": ["region", "latest_price", "latest_year", "n_latest"]
+          }
+        },
+        {"calculate": "datum.properties.code == 'TLJ' ? -0.95 : datum.properties.lon", "as": "lx"},
+        {"calculate": "datum.properties.code == 'TLJ' ? 51.05 : datum.properties.lat", "as": "ly"},
+        {"calculate": "'£' + format(datum.latest_price, '.2f')", "as": "label"}
+      ],
+      "encoding": {
+        "longitude": {"field": "lx", "type": "quantitative"},
+        "latitude": {"field": "ly", "type": "quantitative"},
+        "text": {"field": "label", "type": "nominal"}
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/ALatrofa/PP434/main/CC7/itl1_regions.geojson",
+        "format": {"property": "features"}
+      }
+    },
+    {
+      "data": {"values": [{"note": 1}]},
+      "mark": {
+        "type": "text",
+        "text": ["Scroll to zoom,", "drag to move,", "double-click to reset"],
+        "align": "left",
+        "baseline": "top",
+        "dx": 4,
+        "dy": 4,
+        "fontSize": 11,
+        "lineHeight": 14,
+        "color": "#3f566a",
+        "clip": false
+      },
+      "encoding": {"x": {"value": 0}, "y": {"value": 0}}
+    }
+  ],
+  "params": [
+    {
+      "name": "zoom",
+      "value": 1,
+      "on": [
+        {"events": {"type": "wheel", "consume": true}, "update": "clamp(zoom * pow(1.003, -event.deltaY), 1, 12)"},
+        {"events": "dblclick", "update": "1"}
+      ]
+    },
+    {"name": "downXY", "value": [0, 0], "on": [{"events": "pointerdown", "update": "[x(), y()]"}]},
+    {"name": "panStart", "value": [0, 0], "on": [{"events": "pointerdown", "update": "pan"}]},
+    {
+      "name": "pan",
+      "value": [0, 0],
+      "on": [
+        {
+          "events": "[pointerdown, window:pointerup] > window:pointermove",
+          "update": "[clamp(panStart[0] + x() - downXY[0], -(zoom - 1) * width / 2 - 40, (zoom - 1) * width / 2 + 40), clamp(panStart[1] + y() - downXY[1], -(zoom - 1) * height / 2 - 40, (zoom - 1) * height / 2 + 40)]"
+        },
+        {"events": "dblclick", "update": "[0, 0]"}
+      ]
+    }
+  ]
+}

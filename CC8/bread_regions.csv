@@ -1,0 +1,13 @@
+itl1,region,start_year,start_price,n_start,latest_year,latest_price,n_latest,growth_pct,latest_months,cpi_growth_pct
+TLC,North East,2019,1.1,65,2025,1.6,51,45.5,11,28.2
+TLK,South West,2019,1.1,117,2025,1.5,69,36.4,11,28.2
+TLL,Wales,2019,1.1,71,2025,1.5,34,36.4,11,28.2
+TLM,Scotland,2019,1.1,69,2025,1.5,51,36.4,11,28.2
+TLN,Northern Ireland,2019,1.1,35,2025,1.5,41,36.4,11,28.2
+TLD,North West,2019,1.2,109,2025,1.6,60,33.3,11,28.2
+TLE,Yorkshire and The Humber,2019,1.2,90,2025,1.6,82,33.3,11,28.2
+TLF,East Midlands,2019,1.2,106,2025,1.6,75,33.3,11,28.2
+TLI,London,2019,1.2,141,2025,1.55,70,29.2,11,28.2
+TLG,West Midlands,2019,1.2,122,2025,1.5,69,25.0,11,28.2
+TLH,East of England,2019,1.25,122,2025,1.55,64,24.0,11,28.2
+TLJ,South East,2019,1.25,181,2025,1.5,59,20.0,11,28.2

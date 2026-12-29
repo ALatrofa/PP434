@@ -1,25 +1,22 @@
-
-Portfolio
- · HTML
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>PP434 Portfolio | Ania Latrofa</title>
- 
+
     <!-- Turns on the scroll effects only when JavaScript works, so content never stays hidden -->
     <script>document.documentElement.classList.add('js');</script>
- 
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
- 
+
     <!-- Vega-Lite packages used to draw the charts -->
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
- 
+
     <!-- This page is self-contained, so it does not load styles.css -->
     <style>
         :root {
@@ -31,10 +28,10 @@ Portfolio
             --header: 3.6rem;       /* height of the top bar */
             --pad: max(1.25rem, calc((100vw - 76rem) / 2));
         }
- 
+
         * { box-sizing: border-box; }
         html { scroll-behavior: smooth; }
- 
+
         body {
             margin: 0;
             background: var(--bg);
@@ -43,10 +40,10 @@ Portfolio
             line-height: 1.55;
             -webkit-font-smoothing: antialiased;
         }
- 
+
         a { color: inherit; }
         a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
- 
+
         /* ---------- Top bar ---------- */
         .site-header {
             position: sticky;
@@ -66,7 +63,7 @@ Portfolio
         .site-header nav a { color: var(--ink-soft); text-decoration: none; }
         .site-header nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
         .site-header .jump { display: none; }   /* shown on phones only, where the side menu is hidden */
- 
+
         /* ---------- Intro ---------- */
         .hero { padding: clamp(2.5rem, 7vw, 5rem) var(--pad) clamp(1.5rem, 3vw, 2rem); }
         .hero h1 {
@@ -82,7 +79,7 @@ Portfolio
             font-size: clamp(1.05rem, 2.2vw, 1.25rem);
             color: var(--ink-soft);
         }
- 
+
         /* ---------- Two-column layout: menu + text on the left, chart on the right ---------- */
         .layout {
             display: grid;
@@ -91,7 +88,7 @@ Portfolio
             margin: 0 var(--pad);
         }
         .left { min-width: 0; }
- 
+
         /* Menu: stays at the top of the left column while the text scrolls underneath */
         .menu {
             position: sticky;
@@ -115,7 +112,7 @@ Portfolio
         .menu a:hover { background: rgba(29, 52, 69, 0.08); }
         .menu a.is-active { background: var(--ink); color: var(--bg); }
         .menu-count { margin-left: auto; font-size: 0.9rem; color: var(--ink-soft); }
- 
+
         /* Text blocks: one per chart */
         .step {
             display: flex;
@@ -123,11 +120,11 @@ Portfolio
             justify-content: center;
             min-height: 80vh;
             padding: 2rem 0;
-            scroll-margin-top: calc(var(--header) + 3.5rem);
+            scroll-margin-top: calc(var(--header) + 7rem);
         }
         .js .step { opacity: 0.35; transition: opacity 0.4s ease; }
         .js .step.is-active { opacity: 1; }
- 
+
         .step-label {
             margin: 0 0 0.75rem;
             font-size: clamp(2.6rem, 5vw, 3.8rem);
@@ -149,7 +146,7 @@ Portfolio
         .step li { margin-top: 0.35rem; }
         .step p a { text-decoration: underline; text-underline-offset: 3px; }
         .step .step-label { margin: 0 0 0.75rem; color: var(--teal); }
- 
+
         /* Chart area: stays in view on the right; the chart changes as the text scrolls */
         .stage {
             position: sticky;
@@ -177,7 +174,7 @@ Portfolio
             transition-delay: 0s;
         }
         .stage-fig .vega-embed { width: 100%; }
- 
+
         /* ---------- CC4, step 7: the original picture ---------- */
         .stage-fig img {
             display: block;
@@ -189,7 +186,7 @@ Portfolio
         }
         .caption { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
         .caption code { word-break: break-all; }
- 
+
         /* ---------- CC6: the card that opens the dashboard page ---------- */
         .open-card {
             display: block;
@@ -202,7 +199,7 @@ Portfolio
         .open-card:hover { background: rgba(29, 52, 69, 0.08); }
         .open-title { display: block; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
         .open-text { display: block; margin-top: 0.5rem; color: var(--ink-soft); }
- 
+
         /* ---------- CC4, step 8: replication and improved version ---------- */
         /* Side by side when there is room (about 30rem each), stacked when there is not */
         .duo {
@@ -223,7 +220,7 @@ Portfolio
             color: var(--ink-soft);
             text-align: center;
         }
- 
+
         /* ---------- Footer ---------- */
         .site-footer {
             padding: 3rem var(--pad) 2.5rem;
@@ -231,7 +228,7 @@ Portfolio
             font-size: 0.95rem;
         }
         .site-footer a { margin-right: 1.25rem; }
- 
+
         /* ---------- Phones: chart stays at the top, text scrolls under it ---------- */
         @media (max-width: 52rem) {
             .layout { grid-template-columns: 1fr; gap: 0; }
@@ -253,16 +250,16 @@ Portfolio
             .site-header .ext { display: none; }
             .site-header nav { gap: 1rem; }
         }
- 
+
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
             .js .step, .stage-fig { transition: none; }
         }
     </style>
 </head>
- 
+
 <body>
- 
+
     <header class="site-header">
         <a class="brand" href="index.html">Ania Latrofa</a>
         <nav aria-label="Main">
@@ -273,12 +270,13 @@ Portfolio
             <a class="jump" href="#step-9">CC5</a>
             <a class="jump" href="#step-cc6">CC6</a>
             <a class="jump" href="#step-10">CC7</a>
+            <a class="jump" href="#step-12">CC8</a>
             <a class="ext" href="index.html">Home</a>
             <a class="ext" href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
             <a class="ext" href="https://www.github.com/ALatrofa">GitHub</a>
         </nav>
     </header>
- 
+
     <main>
         <section class="hero">
             <h1>PP434 Portfolio</h1>
@@ -287,12 +285,12 @@ Portfolio
                 Each chart cites its own data source.
             </p>
         </section>
- 
+
         <div class="layout">
- 
+
             <!-- ============ LEFT: menu + text ============ -->
             <div class="left">
- 
+
                 <!-- MENU. Each link jumps to the first text block of that group.
                      NEW GROUP? Add a link, e.g. <a href="#step-cc7" data-group="CC7">CC7</a> -->
                 <nav class="menu" aria-label="Chapters">
@@ -303,9 +301,10 @@ Portfolio
                     <a href="#step-9" data-group="CC5">CC5</a>
                     <a href="#step-cc6" data-group="CC6">CC6</a>
                     <a href="#step-10" data-group="CC7">CC7</a>
+                    <a href="#step-12" data-group="CC8">CC8</a>
                     <span class="menu-count" id="menu-count" aria-live="polite"></span>
                 </nav>
- 
+
                 <!-- TEXT BLOCKS. data-chart must match the id of a chart on the right,
                      and data-group the group in the menu. -->
                 <section class="step" id="step-1" data-chart="Location1" data-group="CC1">
@@ -316,7 +315,7 @@ Portfolio
                         The data is from the World Bank (countries' GDP) and the UN Population Prospects 2022 (life expectancy).
                     </p>
                 </section>
- 
+
                 <section class="step" id="step-2" data-chart="Location2" data-group="CC1">
                     <h3>GDP Per Capita in selected countries</h3>
                     <p>
@@ -325,7 +324,7 @@ Portfolio
                         The analysis covers each year from 1990 to 2022.
                     </p>
                 </section>
- 
+
                 <section class="step" id="step-3" data-chart="Location3" data-group="CC2">
                     <p class="step-label">CC2</p>
                     <h3>Wine Consumption in Italy</h3>
@@ -334,7 +333,7 @@ Portfolio
                         as a percentage of the total population over 11.
                     </p>
                 </section>
- 
+
                 <section class="step" id="step-4" data-chart="Location4" data-group="CC2">
                     <h3>Japan Exports and Imports</h3>
                     <p>
@@ -343,7 +342,7 @@ Portfolio
                         in its trade balance over the years, often negative in recent years.
                     </p>
                 </section>
- 
+
                 <!-- CC3: a policy topic (max 25 words) and a comment on each chart (max 25 words each) -->
                 <section class="step" id="step-5" data-chart="Location5" data-group="CC3">
                     <p class="step-label">CC3</p>
@@ -351,12 +350,12 @@ Portfolio
                     <p><strong>Policy debate:</strong> Should Italy do more to raise young people's pay and keep graduates from emigrating?</p>
                     <p>Young Italians earned more per hour than the EU average in 2006, but less by 2022: the gap opened after 2014.</p>
                 </section>
- 
+
                 <section class="step" id="step-6" data-chart="Location6" data-group="CC3">
                     <h3>Italian Graduates Emigration</h3>
                     <p>Graduates rose from 30.5% of Italians aged 25-34 who emigrate in 2013 to about 46% in 2025, peaking at 50.9% in 2023.</p>
                 </section>
- 
+
                 <!-- CC4, step 7: the original picture -->
                 <section class="step" id="step-7" data-chart="Location7" data-group="CC4">
                     <p class="step-label">CC4</p>
@@ -368,13 +367,13 @@ Portfolio
                         (<a href="https://ourworldindata.org/grapher/migrant-stock-total?time=2024" target="_blank" rel="noopener">chart</a>).
                     </p>
                 </section>
- 
+
                 <!-- CC4, step 8: your two graphs (explanation: max 25 words) -->
                 <section class="step" id="step-8" data-chart="Location8" data-group="CC4">
                     <h3>Replication and New Version</h3>
                     <p>The first map replicates the original. The second uses an equal-area projection, softer colours and clickable arrows showing migration between countries.</p>
                 </section>
- 
+
                 <!-- CC5: API -->
                 <section class="step" id="step-9" data-chart="Location9" data-group="CC5">
                     <p class="step-label">CC5</p>
@@ -384,7 +383,7 @@ Portfolio
                         Svalbard is one of the fastest-warming places on Earth, as the increase in average yearly temperatures shows.
                     </p>
                 </section>
- 
+
                 <!-- CC6: the dashboard is its own page -->
                 <section class="step" id="step-cc6" data-chart="LocationCC6" data-group="CC6">
                     <p class="step-label">CC6</p>
@@ -394,7 +393,7 @@ Portfolio
                         It has its own page: <a href="DevolutionDashboard.html">open the dashboard</a>.
                     </p>
                 </section>
- 
+
                 <!-- CC7: two maps. Map 1: coordinates map. Map 2: choropleth -->
                 <section class="step" id="step-10" data-chart="Location10" data-group="CC7">
                     <p class="step-label">CC7</p>
@@ -404,7 +403,7 @@ Portfolio
                         coloured by distance from Piccadilly. No station lies inside Bury and only one inside Oldham: Metrolink trams, not shown, serve them instead.
                     </p>
                 </section>
- 
+
                 <section class="step" id="step-11" data-chart="Location11" data-group="CC7">
                     <h3>Unemployment Across the UK Nations and Regions</h3>
                     <p>
@@ -412,9 +411,20 @@ Portfolio
                         The three devolved nations have a thick outline; Greater Manchester sits in the North West.
                     </p>
                 </section>
- 
+
+                <!-- CC8: big data. Two charts from the AutoCPI menu prices. The explanation (50 words at most) is yours to write -->
+                <section class="step" id="step-12" data-chart="Location12" data-group="CC8">
+                    <p class="step-label">CC8</p>
+                    <h3>The Price of a Loaf of Bread</h3>
+                    <p>[Write your explanation here: 50 words at most.]</p>
+                </section>
+
+                <section class="step" id="step-13" data-chart="Location13" data-group="CC8">
+                    <h3>Bread Prices: Then and Now</h3>
+                </section>
+
             </div>
- 
+
             <!-- ============ RIGHT: charts (one visible at a time) ============ -->
             <div class="stage" aria-live="polite">
                 <figure class="stage-fig" id="Location1"></figure>
@@ -423,7 +433,7 @@ Portfolio
                 <figure class="stage-fig" id="Location4"></figure>
                 <figure class="stage-fig" id="Location5"></figure>
                 <figure class="stage-fig" id="Location6"></figure>
- 
+
                 <!-- Step 7: the original picture -->
                 <figure class="stage-fig" id="Location7">
                     <a href="CC4/migrant-stock-total.png" target="_blank" rel="noopener">
@@ -432,7 +442,7 @@ Portfolio
                     </a>
                     <p class="caption">Original: Our World in Data. Data: United Nations Department of Economic and Social Affairs (2024), with minor processing by Our World in Data. Licensed under CC BY. Click the image to open it in full size.</p>
                 </figure>
- 
+
                 <!-- Step 8: your replication and your improved version -->
                 <div class="stage-fig duo" id="Location8">
                     <div class="panel">
@@ -444,7 +454,7 @@ Portfolio
                         <p class="caption">My improved version: click two or more countries to see arrows. Drag to move, Ctrl/⌘ + scroll to zoom, double-click to reset. Data: United Nations Department of Economic and Social Affairs, International Migrant Stock 2024.</p>
                     </div>
                 </div>
- 
+
                 <!-- Step 9: the API chart and its functional description -->
                 <figure class="stage-fig" id="Location9">
                     <div id="Location9a"></div>
@@ -454,7 +464,7 @@ Portfolio
                     <p class="caption"><strong>Full URL used:</strong> <code>https://archive-api.open-meteo.com/v1/archive?latitude=78.22&amp;longitude=15.65&amp;start_date=1950-01-01&amp;end_date=2025-12-31&amp;daily=temperature_2m_mean&amp;timezone=auto</code></p>
                     <p class="caption">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>.</p>
                 </figure>
- 
+
                 <!-- Step CC6: a card that opens the dashboard page -->
                 <figure class="stage-fig" id="LocationCC6">
                     <a class="open-card" href="DevolutionDashboard.html">
@@ -462,21 +472,25 @@ Portfolio
                         <span class="open-text">Six time-series charts on one page. Open the dashboard &rarr;</span>
                     </a>
                 </figure>
- 
+
                 <!-- CC7: the two maps are drawn into these figures -->
                 <figure class="stage-fig" id="Location10"></figure>
                 <figure class="stage-fig" id="Location11"></figure>
+
+                <!-- CC8: the two price charts are drawn into these figures -->
+                <figure class="stage-fig" id="Location12"></figure>
+                <figure class="stage-fig" id="Location13"></figure>
             </div>
- 
+
         </div>
     </main>
- 
+
     <footer class="site-footer">
         <a href="index.html">Home</a>
         <a href="https://www.linkedin.com/in/ania-latrofa/">LinkedIn</a>
         <a href="https://www.github.com/ALatrofa">GitHub</a>
     </footer>
- 
+
     <script>
         // 1) Charts: each line is "figure id": "json file next to this page".
         //    (The picture in step 7 is not listed here: it is placed directly in the HTML above.)
@@ -491,9 +505,11 @@ Portfolio
             "Location8b": "CC4/migration_improved.json",
             "Location9a": "CC5/longyearbyen_temperature.json",
             "Location10": "CC7/gm_rail_stations_map.json",
-            "Location11": "CC7/uk_unemployment_map.json"
+            "Location11": "CC7/uk_unemployment_map.json",
+            "Location12": "CC8/bread_price_map.json",
+            "Location13": "CC8/bread_growth_chart.json"
         };
- 
+
         for (const [id, spec] of Object.entries(charts)) {
             const el = document.getElementById(id);
             if (!el) { continue; }
@@ -507,14 +523,14 @@ Portfolio
                 el.replaceChildren(note);
             });
         }
- 
+
         // 2) Scrolling: the text block in the middle of the screen decides which chart
-        //    is shown, which menu button is highlighted and the "1 / 12" counter.
+        //    is shown, which menu button is highlighted and the "1 / 14" counter.
         const steps = [...document.querySelectorAll('.step')];
         const figs = [...document.querySelectorAll('.stage-fig')];
         const pills = [...document.querySelectorAll('.menu a[data-group]')];
         const count = document.getElementById('menu-count');
- 
+
         function activate(step) {
             steps.forEach((s) => s.classList.toggle('is-active', s === step));
             figs.forEach((f) => f.classList.toggle('is-active', f.id === step.dataset.chart));
@@ -525,9 +541,9 @@ Portfolio
             });
             count.textContent = (steps.indexOf(step) + 1) + ' / ' + steps.length;
         }
- 
+
         activate(steps[0]);
- 
+
         if ('IntersectionObserver' in window) {
             // On phones the chart covers the top of the screen, so the "reading band" sits lower.
             const phone = window.matchMedia('(max-width: 52rem)').matches;
@@ -540,7 +556,6 @@ Portfolio
             steps.forEach((s) => observer.observe(s));
         }
     </script>
- 
+
 </body>
 </html>
- 
