@@ -4,8 +4,8 @@
     "text": "Who grew faster than the trend?",
     "subtitle": [
       "People in the EU born in each non-EU country, 2000 and 2024 (log scales)",
-      "Teal: above the trend. Rose: below. Bubble size: people in 2024",
-      "Trend: 2024 = 2000^0.86 (R² 0.75, 91 countries). Source: UN DESA 2024"
+      "Trend: 2024 = 2000^0.86 (R² 0.75, 91 countries). Source: UN DESA 2024",
+      "Scroll to zoom, drag to move, double-click to reset. Click the legend to highlight"
     ],
     "subtitleFontSize": 11,
     "anchor": "start",
@@ -13,7 +13,7 @@
     "frame": "bounds"
   },
   "width": 520,
-  "height": 360,
+  "height": 340,
   "padding": {"left": 5, "top": 5, "right": 20, "bottom": 5},
   "background": null,
   "view": {"stroke": null},
@@ -43,11 +43,11 @@
   "layer": [
     {
       "data": {"values": [{"a": 4000, "b": 4000}, {"a": 6000000, "b": 6000000}]},
-      "mark": {"type": "line", "strokeDash": [4, 4], "color": "#8aa3a0"},
+      "mark": {"type": "line", "strokeDash": [4, 4], "color": "#8aa3a0", "clip": true},
       "encoding": {"x": {"field": "a", "type": "quantitative"}, "y": {"field": "b", "type": "quantitative"}}
     },
     {
-      "mark": {"type": "line", "color": "#1d3445", "strokeWidth": 2.5},
+      "mark": {"type": "line", "color": "#1d3445", "strokeWidth": 2.5, "clip": true},
       "transform": [{"window": [{"op": "rank", "as": "r"}], "sort": [{"field": "stock_2000"}]}],
       "encoding": {
         "y": {"field": "expected_2024", "type": "quantitative"},
@@ -55,8 +55,11 @@
       }
     },
     {
-      "transform": [{"calculate": "exp(datum.residual)", "as": "times"}],
-      "mark": {"type": "circle", "stroke": "#ffffff", "strokeWidth": 0.8, "opacity": 0.8},
+      "transform": [
+        {"calculate": "exp(datum.residual)", "as": "times"},
+        {"calculate": "datum.residual > 0 ? 'Above the trend' : 'Below the trend'", "as": "group"}
+      ],
+      "mark": {"type": "circle", "stroke": "#ffffff", "strokeWidth": 0.8, "clip": true},
       "encoding": {
         "size": {
           "field": "stock_2024",
@@ -64,19 +67,43 @@
           "legend": null,
           "scale": {"type": "sqrt", "range": [30, 1100]}
         },
-        "color": {"condition": {"test": "datum.residual > 0", "value": "#5fa89c"}, "value": "#c98a7f"},
+        "color": {
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "sort": ["Above the trend", "Below the trend"],
+          "scale": {"domain": ["Above the trend", "Below the trend"], "range": ["#5fa89c", "#c98a7f"]},
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "symbolType": "circle",
+            "symbolSize": 140,
+            "labelFontSize": 12
+          }
+        },
         "tooltip": [
           {"field": "origin", "title": "Born in"},
           {"field": "stock_2000", "type": "quantitative", "title": "People in 2000", "format": ","},
           {"field": "stock_2024", "type": "quantitative", "title": "People in 2024", "format": ","},
           {"field": "times", "type": "quantitative", "title": "2024 vs trend (x)", "format": ".1f"}
-        ]
-      }
+        ],
+        "opacity": {"condition": {"param": "pick", "value": 0.85}, "value": 0.1}
+      },
+      "params": [
+        {"name": "zoom", "select": {"type": "interval", "encodings": ["x", "y"]}, "bind": "scales"},
+        {"name": "pick", "select": {"type": "point", "fields": ["group"]}, "bind": "legend"}
+      ]
     },
     {
-      "transform": [{"filter": "datum.label != null && datum.label != ''"}],
-      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 10, "color": "#1d3445", "clip": false},
-      "encoding": {"text": {"field": "label", "type": "nominal"}}
+      "transform": [
+        {"filter": "datum.label != null && datum.label != ''"},
+        {"calculate": "datum.residual > 0 ? 'Above the trend' : 'Below the trend'", "as": "group"}
+      ],
+      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 10, "color": "#1d3445", "clip": true},
+      "encoding": {
+        "text": {"field": "label", "type": "nominal"},
+        "opacity": {"condition": {"param": "pick", "value": 1}, "value": 0.15}
+      }
     }
   ]
 }

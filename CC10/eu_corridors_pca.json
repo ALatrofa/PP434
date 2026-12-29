@@ -3,8 +3,10 @@
   "title": {
     "text": {"expr": "'Corridors of non-EU migration, ' + yr"},
     "subtitle": [
-      "Machine learning (PCA and K-means) on where each origin's people live in the EU",
-      "Close together: similar settlement. Bubble size: people. Pick the year below"
+      "Machine learning (PCA and K-means) on where each origin's people live",
+      "Close together: similar settlement. Bubble size: people. Pick the year below",
+      "Click a corridor in the legend to highlight it (shift-click for several)",
+      "Scroll to zoom, drag to move, double-click to reset"
     ],
     "subtitleFontSize": 11,
     "anchor": "start",
@@ -12,7 +14,7 @@
     "frame": "bounds"
   },
   "width": 520,
-  "height": 340,
+  "height": 330,
   "padding": {"left": 5, "top": 5, "right": 20, "bottom": 5},
   "background": null,
   "view": {"stroke": null},
@@ -50,7 +52,7 @@
   },
   "layer": [
     {
-      "mark": {"type": "circle", "stroke": "#ffffff", "strokeWidth": 0.8, "opacity": 0.85},
+      "mark": {"type": "circle", "stroke": "#ffffff", "strokeWidth": 0.8, "clip": true},
       "encoding": {
         "size": {"field": "migrants", "type": "quantitative", "legend": null, "scale": {"type": "sqrt", "range": [30, 1000]}},
         "color": {
@@ -70,13 +72,21 @@
           {"field": "migrants", "type": "quantitative", "title": "People in the EU", "format": ","},
           {"field": "top_destination", "title": "Main destination"},
           {"field": "top_share", "type": "quantitative", "title": "Share there", "format": ".0%"}
-        ]
-      }
+        ],
+        "opacity": {"condition": {"param": "pick", "value": 0.9}, "value": 0.1}
+      },
+      "params": [
+        {"name": "zoom", "select": {"type": "interval", "encodings": ["x", "y"]}, "bind": "scales"},
+        {"name": "pick", "select": {"type": "point", "fields": ["corridor"]}, "bind": "legend"}
+      ]
     },
     {
       "transform": [{"filter": "datum.rank <= 8"}],
-      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 10, "color": "#1d3445", "clip": false},
-      "encoding": {"text": {"field": "origin", "type": "nominal"}}
+      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 10, "color": "#1d3445", "clip": true},
+      "encoding": {
+        "text": {"field": "origin", "type": "nominal"},
+        "opacity": {"condition": {"param": "pick", "value": 1}, "value": 0.12}
+      }
     }
   ]
 }
