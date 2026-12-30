@@ -88,7 +88,3 @@ img {
     }
   }
 }
-
-// instead of "color", can use "strokeDash" – cooler views
-// for colors, can use: "scale":{"scheme":"pastel2"}
-// or, to have the exact order of the exact colors: "scale":{"range":["#fdcdac", "#cbd5e8", "#f4cae4"]} – otherwise, # pastel2 works as well, in the order they're displayed
